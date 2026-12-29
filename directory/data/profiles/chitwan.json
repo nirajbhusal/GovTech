@@ -1,0 +1,210 @@
+{
+ "district": "Chitwan",
+ "read_on": "2026-12-28",
+ "local_levels": [
+  {
+   "id": "lg-khairahanimun",
+   "name_ne": "खैरहनी नगरपालिका",
+   "wards": 13,
+   "population": {
+    "total": 67385,
+    "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/",
+    "year": "census 2078 BS",
+    "male": 32331,
+    "female": 35053,
+    "households": 16395,
+    "note": "Male and female add up to 67,384, one less than the total the municipality gives."
+   },
+   "area_sq_km": 85.57,
+   "details": "khairahani.json"
+  },
+  {
+   "id": "bharatpur",
+   "name_ne": "भरतपुर महानगरपालिका",
+   "website": "https://bharatpur.gov.np/",
+   "office_address": "नगर कार्यपालिकाको कार्यालय, भरतपुर, चितवन, बागमती प्रदेश, नेपाल",
+   "population": null,
+   "population_note": "Not given on the pages read."
+  },
+  {
+   "id": "lg-ratnanagarmun",
+   "name_ne": "रत्ननगर नगरपालिका",
+   "website": "https://ratnanagarmun.gov.np/",
+   "office_address": "बकुलहर, चितवन, बागमती प्रदेश, नेपाल",
+   "wards": 16,
+   "population": null,
+   "population_note": "Not given on the pages read.",
+   "ward_offices": [
+    {
+     "ward": 1,
+     "address": "बकुलहर, चितवन",
+     "email": "ratnanagarward1@gmail.com"
+    },
+    {
+     "ward": 2,
+     "address": "टाँडी",
+     "email": "ratnanagarward2@gmail.com"
+    },
+    {
+     "ward": 3,
+     "address": "बेल्सी, चितवन",
+     "email": "ratnanagarward3office@gmail.com"
+    },
+    {
+     "ward": 4,
+     "address": "भोकाहा",
+     "email": "ratnanagarward4@gmail.com"
+    },
+    {
+     "ward": 5,
+     "address": "झुवानी",
+     "email": "ratnanagarward5@gmail.com"
+    },
+    {
+     "ward": 6,
+     "address": "बछौली",
+     "email": "ratnanagarward6@gmail.com"
+    },
+    {
+     "ward": 7,
+     "address": "चरा चोक, सौराहा",
+     "email": "ratnanagarward7@gmail.com"
+    },
+    {
+     "ward": 8,
+     "address": "टार, मोहना",
+     "email": "ratnanagarnagarpalikawardno8@gmail.com"
+    },
+    {
+     "ward": 9,
+     "address": "सिचाई गेट",
+     "email": "ratnanagarward9@gmail.com"
+    },
+    {
+     "ward": 10,
+     "address": "सौराहा चोक",
+     "email": "ratnanagar10@gmail.com"
+    },
+    {
+     "ward": 11,
+     "address": "",
+     "email": "ratnanagarward11@gmail.com"
+    },
+    {
+     "ward": 12,
+     "address": "",
+     "email": "ratnanagarward12@gmail.com"
+    },
+    {
+     "ward": 13,
+     "address": "",
+     "email": "ranapaward13@gmail.com"
+    },
+    {
+     "ward": 14,
+     "address": "पिठुवा",
+     "email": "wardoffice14@gmail.com"
+    },
+    {
+     "ward": 15,
+     "address": "माधवपुर",
+     "email": "ratnanagarward15@gmail.com"
+    },
+    {
+     "ward": 16,
+     "address": "",
+     "email": "ratnanagarward16@gmail.com"
+    }
+   ]
+  },
+  {
+   "id": "lg-kalikamunchitwan",
+   "name_ne": "कालिका नगरपालिका",
+   "website": "https://kalikamunchitwan.gov.np/",
+   "office_address": "रेडक्रसग्राम, चितवन, बागमती प्रदेश, नेपाल",
+   "wards": 11,
+   "population": {
+    "total": 52164,
+    "male": 25491,
+    "female": 26673,
+    "households": 12258,
+    "year": "census 2078 BS"
+   },
+   "area_sq_km": 149.08,
+   "note": "The page's side box gives 52,116 people and 149.80 sq km; the text's figures are used, and male and female add up to its total.",
+   "source": "https://kalikamunchitwan.gov.np/local-level-profile"
+  },
+  {
+   "id": "lg-raptimun",
+   "name_ne": "राप्ती नगरपालिका",
+   "website": "https://raptimun.gov.np/",
+   "office_address": "भण्डारा-०५, चितवन",
+   "wards": 13,
+   "population": null,
+   "population_note": "Not given on the pages read."
+  },
+  {
+   "id": "lg-madimunchitwan",
+   "name_ne": "माडी नगरपालिका",
+   "website": "https://madimunchitwan.gov.np/",
+   "office_address": "बसन्तपुर, चितवन",
+   "wards": 9,
+   "population": null,
+   "population_note": "Not given on the pages read."
+  },
+  {
+   "id": "lg-ichchhakamanamun",
+   "name_ne": "इच्छाकामना गाउँपालिका",
+   "website": "https://ichchhakamanamun.gov.np/",
+   "office_address": "कुरिनटार, चितवन",
+   "wards": 7,
+   "population": {
+    "total": 27643,
+    "male": 14007,
+    "female": 13636,
+    "year": "census 2078 BS"
+   },
+   "area_sq_km": 166.67,
+   "note": "The page's side box gives 13,634 women and 166.73 sq km; the text's figures are used.",
+   "source": "https://ichchhakamanamun.gov.np/local-level-profile",
+   "ward_offices": [
+    {
+     "ward": 1,
+     "address": "हात्तीबाङ्ग, चितवन",
+     "email": "ward1ichchhakamana@gmail.com"
+    },
+    {
+     "ward": 2,
+     "address": "हपनी काउले, चितवन",
+     "email": "ward2ichchhakamana@gmail.com"
+    },
+    {
+     "ward": 3,
+     "address": "चुम्लिङ्गटार, चितवन",
+     "email": "ichchhakamanaruralmun3@gmail.com"
+    },
+    {
+     "ward": 4,
+     "address": "कुरिनटार, चितवन",
+     "email": "ward4ichchhakamana@gmail.com"
+    },
+    {
+     "ward": 5,
+     "address": "मुग्लिङ्ग बजार, चितवन",
+     "email": "ichchhakamanaruralmun5@gmail.com"
+    },
+    {
+     "ward": 6,
+     "address": "जलविरे, चितवन",
+     "email": "ichchhakamana6@gmail.com"
+    },
+    {
+     "ward": 7,
+     "address": "सिमलढाप, चितवन",
+     "email": "ichchhakamanaward7@gmail.com"
+    }
+   ]
+  }
+ ],
+ "missing": "Schools, colleges, health institutions and land use are recorded only for Khairahani so far. Rapti and Madi name no leader or officer on their own sites."
+}
