@@ -1,0 +1,122 @@
+{
+ "id": "lg-khairahanimun",
+ "name_ne": "खैरहनी नगरपालिका, चितवन",
+ "read_on": "2026-12-28",
+ "wards": 13,
+ "population": {
+  "total": 67385,
+  "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/",
+  "year": "census 2078 BS"
+ },
+ "area_sq_km": 85.57,
+ "education": {
+  "community_schools": 27,
+  "private_schools": 21,
+  "schools_total": 48,
+  "montessori_centres": 5,
+  "colleges_and_campuses": 4,
+  "year": "2081 BS",
+  "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)",
+  "second_source": "https://khairahanimun.gov.np/content/26/city-education-plan-khairhani-municipality-2083-2092/ (27 community, 21 private, 4 campuses; 2082 BS data)",
+  "list": "khairahani-schools.csv",
+  "note": "The education plan also counts one religious or special school. It says ward 2 has no private school; the profile lists Little Heaven there."
+ },
+ "health": {
+  "government_hospital": 1,
+  "private_hospital_or_nursing_home": 1,
+  "health_posts": 3,
+  "basic_health_service_centres": 9,
+  "birthing_centre": 1,
+  "ambulance": 1,
+  "year": "2081/82 BS",
+  "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (table 4.8, printed page 97)"
+ },
+ "police": {
+  "wards_with_a_police_office_or_post": 4,
+  "year": "census 2078 BS community data",
+  "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (table 7.5, printed page 129)",
+  "offices": [
+   {
+    "name_ne": "ईलाका प्रहरी कार्यालय, खैरहनी",
+    "phones": [
+     "056-582099",
+     "9855066665"
+    ],
+    "source": "https://bagmati.nepalpolice.gov.np/contact/subordinates-office-contact-number/"
+   },
+   {
+    "name_ne": "प्रहरी चौकी, चैनपुर",
+    "phones": [
+     "9855015099"
+    ],
+    "source": "https://bagmati.nepalpolice.gov.np/contact/subordinates-office-contact-number/"
+   }
+  ],
+  "note": "The number counts wards, not offices."
+ },
+ "fire": {
+  "fire_engine_phone": "9855082650",
+  "source": "https://khairahanimun.gov.np/contact-us/",
+  "note": "The municipality lists one fire engine. No page read gives a number of fire stations."
+ },
+ "land_use": {
+  "parts": [
+   {
+    "key": "agriculture",
+    "name_ne": "कृषि क्षेत्र",
+    "percent": 68.8,
+    "sq_km_calculated": 58.87
+   },
+   {
+    "key": "forest",
+    "name_ne": "वन जंगल",
+    "percent": 9.8,
+    "sq_km_calculated": 8.39
+   },
+   {
+    "key": "shrub",
+    "name_ne": "झाडी क्षेत्र",
+    "percent": 7.4,
+    "sq_km_calculated": 6.33
+   },
+   {
+    "key": "grassland",
+    "name_ne": "घाँसे मैदान",
+    "percent": 1.0,
+    "sq_km_calculated": 0.86
+   },
+   {
+    "key": "water",
+    "name_ne": "पानीखोलाले ढाकेको क्षेत्र",
+    "percent": 2.4,
+    "sq_km_calculated": 2.05
+   },
+   {
+    "key": "rock_and_sand",
+    "name_ne": "ढुङ्गा तथा बालुवाले ढाकेको क्षेत्र",
+    "percent": 10.5,
+    "sq_km_calculated": 8.98
+   }
+  ],
+  "percent_sum": 99.9,
+  "farming_households": 10022,
+  "farmed_land_hectares": 4163.8,
+  "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (printed page 1)",
+  "note": "The source gives percentages and no year; sq km is calculated here from 85.57."
+ },
+ "other_government_offices_to_read": [
+  {
+   "name_ne": "मालपोत कार्यालय, खैरहनी",
+   "website": "https://khairahani.dolma.gov.np/office/khairahani"
+  },
+  {
+   "name_ne": "नापी कार्यालय, खैरहनी",
+   "listed_on": "https://molcfaga.gov.np/pages/details-of-information-officers-and-grievance-hearing-survey-department-1192610532/"
+  },
+  {
+   "name_ne": "हुलाक कार्यालय, खैरहनी नगरपालिका, पर्सा",
+   "listed_on": "https://chitwan.nepalpost.gov.np/pages/our-offices/"
+  }
+ ],
+ "other_offices_note": "Found by search; the pages did not open on the read date, so no contact is recorded."
+}
