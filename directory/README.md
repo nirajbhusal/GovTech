@@ -89,6 +89,20 @@ python3 -m http.server 8000   # then open http://localhost:8000
 - Contacts of 6 area administration offices whose own sites did not open. The district coordination committees of 5 districts, whose sites answer with an error: Arghakhanchi, Bajhang, Kapilvastu, Rukum West, Sunsari.
 - English names of local levels. They are listed with the Nepali name the official list gives.
 
+## Check local government cards
+
+Run these from the repository root with Python 3. They read the exported files offline.
+
+```
+python3 directory/scripts/check_local.py
+python3 directory/scripts/check_local.py --district Kathmandu
+python3 -m unittest discover -s directory/scripts -p test_check_local.py
+```
+
+The check fails if a card ID is blank or repeated, or if the local cards in `cards.csv` and the local levels in `districts.json` disagree on membership, province, district or kind. It checks the whole index even when you select a district.
+
+The summary counts generic English names such as "Municipality in Kathmandu district" and shows how many cards share one of those names. These labels are expected when a specific English name is unavailable. Use `--district` to see the IDs and Nepali names to review. Include the office's own page with any suggested name.
+
 ## Corrections
 
 Officers change often. If a name or number is out of date, open an issue or a pull request with the page on the office's own site that shows the current one.
