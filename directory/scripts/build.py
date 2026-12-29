@@ -460,8 +460,7 @@ def main():
 <span class="pill p-listed">{ICON["list"]}From official list</span><span>address, and sometimes phone and email, as an official page gives them; own site not read yet ({n_listed})</span>
 <span class="pill p-unconfirmed">{ICON["alert"]}Not confirmed</span><span>site did not open, so no contact is shown ({n_unc})</span></div>
 
-<div class="wrap" id="cards">{"".join(sections)}
-<p class="empty" id="empty" hidden>Nothing matches. Try a shorter word, or clear the filters.</p></div>
+<div class="wrap" id="cards">{"".join(sections)}</div>
 
 <section class="wrap phones-view" id="phones">
   <h2>Phone list <span lang="ne">टेलिफोन निर्देशिका</span></h2>
@@ -469,6 +468,7 @@ def main():
   <div class="tblwrap"><table><thead><tr><th scope="col">Office</th><th scope="col">Line</th><th scope="col">Number</th><th scope="col">Type</th></tr></thead>
   <tbody>{"".join(prows)}</tbody></table></div>
 </section>
+<p class="wrap empty" id="empty" hidden>Nothing matches. Try a shorter word, or clear the filters.</p>
 
 {POLL}
 

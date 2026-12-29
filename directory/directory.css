@@ -52,7 +52,7 @@ ul{padding:0;list-style:none}
 .lnk{color:var(--text);text-decoration:none;font-weight:500;font-size:.98rem;white-space:nowrap}
 .lnk:hover{text-decoration:underline}
 .theme-btn{width:2.3rem;height:2.3rem;display:inline-flex;align-items:center;justify-content:center;background:none;border:1px solid var(--line);border-radius:999px;color:var(--text);cursor:pointer}
-@media (max-width:620px){.lnk{display:none}}
+@media (max-width:620px){.bar{flex-wrap:wrap;gap:.5rem 1rem;padding-top:.7rem;padding-bottom:.6rem}.tools{flex-wrap:wrap;width:100%}.theme-btn{margin-left:auto}}
 
 /* hero */
 .hero{background:#0B1530;color:#F7F5F0;padding:2.4rem 0 0;position:relative;overflow:hidden;
@@ -116,6 +116,7 @@ ul{padding:0;list-style:none}
 .vbtn{font:inherit;font-size:.92rem;font-weight:500;padding:.3rem .85rem;border:0;background:none;color:var(--text);cursor:pointer}
 .vbtn.on{background:var(--navy);color:#fff}
 :root[data-theme=dark] .vbtn.on{background:var(--primary);color:var(--on-primary)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .vbtn.on{background:var(--primary);color:var(--on-primary)}}
 .count{font-size:.9rem;color:var(--muted);margin-top:.45rem}
 html:not(.js) .view,html:not(.js) .count{display:none}
 
@@ -149,6 +150,8 @@ html:not(.js) .view,html:not(.js) .count{display:none}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:1rem 1rem .9rem;box-shadow:var(--shadow);min-width:0;
   border-top:3px solid var(--line)}
 .card.s-live{border-top-color:#1E9E5A}.card.s-listed{border-top-color:#6C8FD8}.card.s-unconfirmed{border-top-color:#E0A83A}
+/* keep a linked card clear of the sticky search bar */
+.card{scroll-margin-top:18rem}
 .card:target{outline:3px solid var(--focus);outline-offset:2px}
 .card header{display:flex;gap:.75rem;align-items:flex-start}
 .names{min-width:0}
@@ -204,7 +207,7 @@ html:not(.js) .view,html:not(.js) .count{display:none}
 .src{font-size:.8rem;color:var(--muted);margin-top:.65rem}
 .card.compact{padding:.8rem .9rem .75rem}
 .card.compact h4{font-size:1.02rem}
-.empty{padding:2.5rem 0;text-align:center;color:var(--muted)}
+.empty{padding-top:2.5rem;padding-bottom:2.5rem;text-align:center;color:var(--muted)}
 
 /* phone list */
 .phones-view{padding-top:2rem}
