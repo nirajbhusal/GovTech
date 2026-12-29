@@ -119,7 +119,9 @@ def contacts(office):
         email = field == "emails"
         for index, item in enumerate(office[field]):
             value = item["email"].lower() if email else phone(item["number"])
-            if listed and ("email" if email else "phone") in listed[1]:
+            if office.get("matched") is False and not listed:
+                value = None  # unclear which fields came directly from this office
+            elif listed and ("email" if email else "phone") in listed[1]:
                 value = None
             if email and value and not EMAIL.fullmatch(value):
                 value = None
@@ -167,7 +169,10 @@ def verify(office, read=fetch):
             result["fields"][field] = found[field]
         else:
             result["fields"][field] = "inconclusive" if incomplete else "not seen"
-    if len(found) == len(expected):
+    if len(found) == len(expected) and office.get("matched") is False:
+        result["status"] = "review"
+        result["reason"] = "card still contains information from a list"
+    elif len(found) == len(expected):
         result["status"] = "matched"
     elif "inconclusive" in result["fields"].values():
         result["status"] = "inconclusive"

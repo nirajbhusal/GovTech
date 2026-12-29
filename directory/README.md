@@ -61,7 +61,7 @@ The script reads only the selected offices' recorded HTTPS sources on their own 
 Each output line is a JSON object. The `fields` keys use zero-based positions in the office record. A matching field points to the page where the value appeared.
 
 - `matched` means all office contacts checked appeared in the HTML text. A match alone cannot establish who answers the number or whether the information is current.
-- `review` means a value was absent or needs manual review, such as a short code or a phone taken from a parent list.
+- `review` means a value was absent, needs manual review (such as a short code), or the card is partly based on a list. If the note does not identify which fields came from a list, the script skips the partial card.
 - `inconclusive` means a source was unavailable or unsuitable and at least one comparable value is still unconfirmed.
 - `skipped` means the office has no eligible source or comparable contact, or has yet to be read directly.
 

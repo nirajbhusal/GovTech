@@ -57,13 +57,20 @@ class ContactTests(unittest.TestCase):
         self.assertEqual(set(result["fields"].values()), {"not seen"})
 
     def test_manual_review_for_list_values_and_short_codes(self):
-        row = office(note="The phone on this card comes from the official list.",
+        row = office(matched=False, note="The phone on this card comes from the official list.",
                      toll_free=[{"number": "1234"}])
         result = check.verify(row, lambda _: "066520133, 1234, info@example.gov.np")
         self.assertEqual(result["status"], "review")
         self.assertEqual(result["fields"]["phones[0]"], "manual")
         self.assertEqual(result["fields"]["toll_free[0]"], "manual")
         self.assertEqual(result["fields"]["emails[0]"], URL)
+
+    def test_partial_cards_stay_partial(self):
+        read = Mock(return_value="066520133, info@example.gov.np")
+        self.assertEqual(check.verify(office(matched=False), read)["status"], "skipped")
+        read.assert_not_called()
+        row = office(matched=False, note="The office head on this card comes from the parent office's list.")
+        self.assertEqual(check.verify(row, read)["status"], "review")
 
     def test_unavailable_pages_are_inconclusive(self):
         for read in (Mock(side_effect=TimeoutError), Mock(return_value="<p>Please sign in</p>")):
