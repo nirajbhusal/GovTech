@@ -931,6 +931,27 @@ def digits_of(s):
     return re.sub(r"\D", "", clean(s).translate(DEV))
 
 
+def apply_local_names(offices):
+    """Fill only generic labels, after all own-site reads and before building cards."""
+    with open(os.path.join(R, "local", "english-names.csv"), encoding="utf-8", newline="") as f:
+        names = {}
+        for row in csv.DictReader(f):
+            if row["id"] in names or row["source"] not in ("site", "post", "atlas"):
+                raise ValueError("Check English name evidence for " + row["id"])
+            names[row["id"]] = row
+    for o in offices:
+        if o["cat"] != "local" or o["name_en_source"] != "translation":
+            continue
+        if o["name_en"] != o["group"] + " in " + o["district"] + " district":
+            continue
+        row = names.get(o["id"])
+        if not row or any(row[k] != o[k] for k in ("district", "group", "name_ne")):
+            continue  # review a renamed or reclassified office before reusing an old label
+        o["name_en"] = row["name_en"] + ", " + o["district"]
+        if row["source"] == "site":
+            o["name_en_source"] = "site"
+
+
 def finalize(offices):
     """Apply the second read, add the committee and area office contacts, fix merged and moved offices,
     and give every office the same card. Returns (offices, changes, check)."""
@@ -1213,6 +1234,7 @@ def finalize(offices):
     by = {o["id"]: o for o in offices}
     # 4d. offices known from a list only, read on their own website since
     own_site.apply(by, changes, base, area_of, tel_href)
+    apply_local_names(offices)
 
     # 5. one card for every office: the same keys in the same order, empty where nothing is confirmed
     def who(o, role):

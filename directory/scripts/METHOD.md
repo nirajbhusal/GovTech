@@ -46,3 +46,13 @@ The directory is for people who will phone and write to these contacts, so accur
 35. A sample of 32 local levels was compared again with their live pages by a second reader: every number, email and officer taken from a site stood on it. Name spellings differ here and there; the card keeps the official list's name and finds the site's spelling too.
 
 Elected heads (mayors, deputy mayors) are left out on purpose. The directory lists focal persons: spokesperson, information officer, complaints officer, chief administrative officer and other named contact persons.
+
+## English names for local governments
+
+When a local level has only a generic district label, `merge.py` checks
+`data/research/local/english-names.csv` after the office reads. The ID,
+district, type and Nepali name must still match. Each row names its evidence.
+
+- `site` uses the office’s own English wording. For `read-2026-12-29.jsonl`, look up the ID in the `key` field. Some sites publish a name without usable contacts.
+- `post` uses the local level in the government postal code list. `atlas` uses the National Statistics Office’s Population Atlas where the postal list gives only a district post office. Look up the code within the linked document. The two publications use different codes.
+- Both list-based renderings keep the translation star. The district suffix distinguishes names shared across districts. The evidence applies to names only. Existing contact sources, read dates and verification statuses stay as recorded.

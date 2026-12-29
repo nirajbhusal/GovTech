@@ -164,6 +164,8 @@ def viber_text(v):
 def card(o, read_on):
     st_label, st_icon = STATUS[st(o)]
     tr = "" if o["name_en_source"] == "site" or not o["name_en"] else '<abbr class="tr" title="Unofficial English translation. The office\'s site shows no English name.">*</abbr>'
+    if tr and o["cat"] == "local":
+        tr = '<abbr class="tr" title="English rendering, not confirmed as the office’s own wording.">*</abbr>'
     parts = []
     w = safe_href(o["website"])
     if w:
@@ -507,7 +509,7 @@ def render(units):
 <section class="about" id="about"><div class="wrap cols">
   <div><h2>How this directory was made</h2>
   <p>Each contact here was copied from the office's own website, opened live on {read_on}. Nothing was filled in from memory or from unofficial directories. Where an office's site did not open, the office is still listed, marked <b>Not confirmed</b>, and shows no contact.</p>
-  <p>Names in Nepali are as the office writes them. An English name with a star is our own translation, because the office's site shows none.</p>
+  <p>Names in Nepali are as the office writes them. An English name with a star is {"our own translation, because the office's site shows none." if units else "an English rendering. For local governments this can come from the postal or census list."}</p>
   <p>Offices of ministries and departments in the districts come from the parent body's own list, named on each card. Where the office has its own site or page and it opened, its contacts were read there, and the card says so.</p>
   <p>Ministry names follow the national portal, nepal.gov.np, as read on {read_on}. District offices follow the Ministry of Home Affairs list, and each was read on its own staff page. Entries marked <b>From official list</b> come from an official page named on the card: a district office, a province or a ministry.</p></div>
   <div><h2>What is not in yet</h2>
