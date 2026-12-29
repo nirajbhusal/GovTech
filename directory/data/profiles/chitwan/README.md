@@ -4,12 +4,12 @@ Public data on Chitwan district, Nepal, with one folder for each of its seven lo
 
 | Folder | Name | People | Ward offices | Schools | Colleges | Health facilities (hospitals) |
 |---|---|---|---|---|---|---|
-| bharatpur/ | भरतपुर महानगरपालिका | 4 | none yet | 187 of about 222 | 37 | 68 (30) |
-| ichchhakamana/ | इच्छाकामना गाउँपालिका | 11 | 7 | 47 of about 53 | 1 | 13 (1) |
+| bharatpur/ | भरतपुर महानगरपालिका | 4 | none yet | 215 of about 222 | 37 | 68 (30) |
+| ichchhakamana/ | इच्छाकामना गाउँपालिका | 11 | 7 | 56 | 1 | 13 (1) |
 | kalika/ | कालिका नगरपालिका | 5 | none yet | 46 | 1 | 11 (1) |
 | khairahani/ | खैरहनी नगरपालिका | 67 | 13 | 48 | 4 | 15 (2) |
 | madi/ | माडी नगरपालिका | none yet | none yet | 37 | 1 | 16 (1) |
-| rapti/ | राप्ती नगरपालिका | none yet | none yet | 58 | 1 | 20 (1) |
+| rapti/ | राप्ती नगरपालिका | none yet | none yet | 60 | 1 | 20 (1) |
 | ratnanagar/ | रत्ननगर नगरपालिका | 20 | 16 | 52 | 6 | 19 (5) |
 
 Ichchhakamana is a rural municipality (गाउँपालिका) and Bharatpur is a metropolitan city. The other five are municipalities.
@@ -37,7 +37,10 @@ The CSV files open in Excel or Google Sheets. An empty cell means the source doe
 ## Where the schools, colleges and health data come from
 
 - Schools with an `iemis_code` are from the education ministry's list for school year 2079 (about 2022/23). Student numbers are for that year. `up_to_class` is the highest class band with students that year, and 0 means pre-school only.
-- That list leaves out some schools. For Ratnanagar, Madi and Kalika the missing ones come from Edusanjal, an education website, and have no code or student numbers. `type` (public or private) also comes from there, so it is empty for Bharatpur, Rapti and Ichchhakamana. The "about" totals above are the ministry totals that Edusanjal quotes.
+- That list leaves out some schools. The missing ones (104) come from Edusanjal, an education website, and have no code or student numbers. Bharatpur is still about 7 short of the ministry total that Edusanjal quotes.
+- `type` (public, private, religious or private nonprofit) comes from Edusanjal. It is empty where that site does not show it, which is most of Rapti.
+- Technical institutes and training centres are left out, and so are two entries whose address is outside Chitwan.
+- Population, households and area for Bharatpur, Ratnanagar, Rapti and Madi are 2021 census figures, read from DataNepal and Edusanjal, not from the census office directly. They leave out people living in institutions. The other three come from the local levels' own sites.
 - Colleges come from Edusanjal. No official list was found.
 - Health facilities come from the Ministry of Health's National Health Facility Registry, read on 28 December 2026. Private clinics, dental clinics, laboratories and NGOs in the registry are left out. In the names, HP means health post.
 

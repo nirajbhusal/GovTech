@@ -13,14 +13,14 @@
     "website": "https://bharatpur.gov.np/",
     "facebook": "https://www.facebook.com/Bharatpurmetro/",
     "wards": "",
-    "population": "",
-    "male": "",
-    "female": "",
-    "households": "",
-    "area_sq_km": "",
+    "population": "369268",
+    "male": "178897",
+    "female": "190371",
+    "households": "96591",
+    "area_sq_km": "432.95",
     "read_on": "2026-12-28",
     "note": "The office's site is now bharatpur.gov.np; the older address did not open. 056-525879 comes from the official list, not the office's own site.",
-    "sources": "https://bharatpur.gov.np/ https://ocmcm.bagamati.gov.np/pages/local-level-details/"
+    "sources": "https://bharatpur.gov.np/ https://ocmcm.bagamati.gov.np/pages/local-level-details/ https://datanepal.org/np/bagmati/chitawan/ https://edusanjal.com/school/local_level/bharatpur/"
    },
    "people": [
     {
@@ -72,7 +72,7 @@
     {
      "iemis_code": "350380003",
      "name": "Aa.Vi.Bayarghari",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 25,
      "place": "Bayerghari",
@@ -88,7 +88,7 @@
     {
      "iemis_code": "350050011",
      "name": "Aadharbhut Nadikinar bharatpur",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 1,
      "place": "Nadikinar",
@@ -120,7 +120,7 @@
     {
      "iemis_code": "350050053",
      "name": "Aadikabi Bhanubhakta Secondary School Bharatpur-1",
-     "type": "",
+     "type": "public",
      "up_to_class": 12,
      "ward": 1,
      "place": "Narayanghat",
@@ -136,7 +136,7 @@
     {
      "iemis_code": "350110009",
      "name": "Adarsha Ma VI,Bharatpur-26",
-     "type": "",
+     "type": "public",
      "up_to_class": 12,
      "ward": 26,
      "place": "Dibyanagar",
@@ -152,7 +152,7 @@
     {
      "iemis_code": "350050051",
      "name": "Adarsha Public English School,Bharatpur-4",
-     "type": "",
+     "type": "public",
      "up_to_class": 10,
      "ward": 4,
      "place": "Baidik Nagar",
@@ -168,7 +168,7 @@
     {
      "iemis_code": "350360002",
      "name": "Adharbhut Bidhyalaya(1-8) Hanumannagar,Bharatpur-14",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 14,
      "place": "Hanuman Nagar",
@@ -184,7 +184,7 @@
     {
      "iemis_code": "350340002",
      "name": "Adharbhut Vidhyalaya Simaltandi",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 20,
      "place": "Saradanagar Simaltadi",
@@ -200,7 +200,7 @@
     {
      "iemis_code": "350290011",
      "name": "Adharbhut vidyalaya Kanchan Basti",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 21,
      "place": "Kanchan Basti",
@@ -216,7 +216,7 @@
     {
      "iemis_code": "350180008",
      "name": "Adharbhut Vidyalaya Chauki, Bharatpur-29",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 29,
      "place": "Chauki",
@@ -232,7 +232,7 @@
     {
      "iemis_code": "350260003",
      "name": "Adharbhut Vidyalaya Saranpur, Bharatpur-16",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 16,
      "place": "Saranpur",
@@ -248,7 +248,7 @@
     {
      "iemis_code": "350360004",
      "name": "Adharbhut Vidyalaya Suryanagar,Bharatpur-15",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 15,
      "place": "Suryanagar",
@@ -280,7 +280,7 @@
     {
      "iemis_code": "350140008",
      "name": "AMAR JYOTI ENGLISH BOARDING SEC. SCHOOL,BHARATPUR-6",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 6,
      "place": "Amar Basti",
@@ -296,7 +296,7 @@
     {
      "iemis_code": "350300008",
      "name": "Amar Ma Vi, bharatpur-22",
-     "type": "",
+     "type": "public",
      "up_to_class": 12,
      "ward": 22,
      "place": "Padam Pokhori",
@@ -312,7 +312,7 @@
     {
      "iemis_code": "350050055",
      "name": "Amber Everest Ebs,Baratpur-10",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 10,
      "place": "Bharatpur Np",
@@ -328,7 +328,7 @@
     {
      "iemis_code": "350050021",
      "name": "Ankuram Academy,Bharatpur-7",
-     "type": "",
+     "type": "private",
      "up_to_class": 12,
      "ward": 7,
      "place": "Krishnapur",
@@ -344,7 +344,7 @@
     {
      "iemis_code": "350290007",
      "name": "Annapurna Secondary School,Baratpur-21",
-     "type": "",
+     "type": "public",
      "up_to_class": 12,
      "ward": 21,
      "place": "Bharatpur",
@@ -360,7 +360,7 @@
     {
      "iemis_code": "350050079",
      "name": "Apex Academy secondary school,Bharatpur-2",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 2,
      "place": "khetrapur",
@@ -376,7 +376,7 @@
     {
      "iemis_code": "350140003",
      "name": "Arunodaya Secondary School,Bharatpur-6",
-     "type": "",
+     "type": "public",
      "up_to_class": 12,
      "ward": 6,
      "place": "Gitanagar",
@@ -392,7 +392,7 @@
     {
      "iemis_code": "350260018",
      "name": "Babylon English School,Baratpur-16",
-     "type": "",
+     "type": "private",
      "up_to_class": 8,
      "ward": 16,
      "place": "Mangalpur",
@@ -408,7 +408,7 @@
     {
      "iemis_code": "350050096",
      "name": "Baken Bal Batika School",
-     "type": "",
+     "type": "private",
      "up_to_class": 8,
      "ward": 2,
      "place": "Bharatpur",
@@ -424,7 +424,7 @@
     {
      "iemis_code": "350050066",
      "name": "Bal Kumari Kanya Secondary School,Bharatpur-2",
-     "type": "",
+     "type": "public",
      "up_to_class": 12,
      "ward": 2,
      "place": "Milan Road",
@@ -440,7 +440,7 @@
     {
      "iemis_code": "350050054",
      "name": "Bal Kumari Secondary School, Bharatpur-2",
-     "type": "",
+     "type": "public",
      "up_to_class": 12,
      "ward": 2,
      "place": "Bharatpur Np",
@@ -456,7 +456,7 @@
     {
      "iemis_code": "350300012",
      "name": "Bal Vidhyashram English Boarding School",
-     "type": "",
+     "type": "private",
      "up_to_class": 8,
      "ward": 22,
      "place": "Patlahara",
@@ -472,7 +472,7 @@
     {
      "iemis_code": "350050112",
      "name": "Balkumari Susta Manasthiti Kalyan Vidhayalaya Narayangarth",
-     "type": "",
+     "type": "public",
      "up_to_class": 0,
      "ward": 1,
      "place": "Narayangadh",
@@ -504,7 +504,7 @@
     {
      "iemis_code": "350300002",
      "name": "Basic School (1-8) Sundarbasti, Bharatpur-14",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 14,
      "place": "Sundar Basti",
@@ -520,7 +520,7 @@
     {
      "iemis_code": "350150006",
      "name": "Basic School Lagaunta",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 17,
      "place": "Lagaunta",
@@ -536,7 +536,7 @@
     {
      "iemis_code": "350290003",
      "name": "Basic School Rangila",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 21,
      "place": "Rangeela, Bharatpur",
@@ -552,7 +552,7 @@
     {
      "iemis_code": "350050004",
      "name": "Bhadra Kumari Pra V",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 5,
      "place": "Gulafbag",
@@ -568,7 +568,7 @@
     {
      "iemis_code": "350290006",
      "name": "Bhanu Ma Vi,Baratpur-21",
-     "type": "",
+     "type": "public",
      "up_to_class": 10,
      "ward": 8,
      "place": "Paharilotar",
@@ -584,7 +584,7 @@
     {
      "iemis_code": "350150007",
      "name": "Bhimnagar Secondary School,Baratpur-20",
-     "type": "",
+     "type": "public",
      "up_to_class": 12,
      "ward": 20,
      "place": "Bhimnagar",
@@ -600,7 +600,7 @@
     {
      "iemis_code": "350050016",
      "name": "Bhrikuti boarding School, Bharatpur-3",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 3,
      "place": "Kamalnagar",
@@ -616,7 +616,7 @@
     {
      "iemis_code": "350360008",
      "name": "Bishwa Jyoti Shikshya Sadan ,Bharatpur-14",
-     "type": "",
+     "type": "private",
      "up_to_class": 8,
      "ward": 14,
      "place": "Radhapur",
@@ -632,7 +632,7 @@
     {
      "iemis_code": "350260009",
      "name": "Bishwa Prakash secondary school,Bharatpur-15",
-     "type": "",
+     "type": "public",
      "up_to_class": 12,
      "ward": 15,
      "place": "Bharatpur-15,Mangalpur,chitwan",
@@ -648,7 +648,7 @@
     {
      "iemis_code": "350160006",
      "name": "Blue Bird English School,Bharatpur-23",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 23,
      "place": "Jagatpur",
@@ -664,7 +664,7 @@
     {
      "iemis_code": "350300007",
      "name": "Bright Star Secondary Boarding School, Bharatpur-22",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 22,
      "place": "Kumiya Patihani",
@@ -680,7 +680,7 @@
     {
      "iemis_code": "350050023",
      "name": "Central English Boarding School,Bharatpur-3",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 3,
      "place": "Aanandmarg",
@@ -696,7 +696,7 @@
     {
      "iemis_code": "350050015",
      "name": "Chameli Devi Piya Secondary School,Bharatpur-3",
-     "type": "",
+     "type": "public",
      "up_to_class": 10,
      "ward": 3,
      "place": "Bhaaratpur",
@@ -712,7 +712,7 @@
     {
      "iemis_code": "350050026",
      "name": "Chitrasen Pra V",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 10,
      "place": "Chitrasen Tole",
@@ -728,7 +728,7 @@
     {
      "iemis_code": "350050064",
      "name": "Chitwan Ma Vi,Bharatpur-10",
-     "type": "",
+     "type": "public",
      "up_to_class": 10,
      "ward": 10,
      "place": "Bharatpur Np",
@@ -744,7 +744,7 @@
     {
      "iemis_code": "350050073",
      "name": "Dawn Academy,Baratpur-9",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 9,
      "place": "sharadpur",
@@ -760,7 +760,7 @@
     {
      "iemis_code": "350140004",
      "name": "Dev Jyoti Adharvhut Vidhyalaya,Bharatpur-6",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 6,
      "place": "Devnagar",
@@ -776,7 +776,7 @@
     {
      "iemis_code": "350260006",
      "name": "Durga Sheshkanta Adhikari Ma Vi,Bharatpur-16",
-     "type": "",
+     "type": "public",
      "up_to_class": 12,
      "ward": 16,
      "place": "Vijaynagar",
@@ -792,7 +792,7 @@
     {
      "iemis_code": "350050033",
      "name": "Eden Garden English Secondary School,Bharatpur-10",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 10,
      "place": "Balmandir Tole",
@@ -808,7 +808,7 @@
     {
      "iemis_code": "350300013",
      "name": "Everest Academy",
-     "type": "",
+     "type": "private",
      "up_to_class": 8,
      "ward": 22,
      "place": "Bharatpur",
@@ -824,7 +824,7 @@
     {
      "iemis_code": "350050042",
      "name": "Glorious Academy Chitwan,Bharatpur-4",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 4,
      "place": "Bharatpur-4,Lanku,Chitwan",
@@ -840,7 +840,7 @@
     {
      "iemis_code": "350340007",
      "name": "Grandee English School, Bharatpur-17",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 17,
      "place": "Bharatpur",
@@ -856,7 +856,7 @@
     {
      "iemis_code": "350150008",
      "name": "GUNJANAGAR SECONDARY SCHOOL,BHARATPUR-18",
-     "type": "",
+     "type": "public",
      "up_to_class": 12,
      "ward": 18,
      "place": "Gunjanagar",
@@ -872,7 +872,7 @@
     {
      "iemis_code": "350050092",
      "name": "Gurukul Secondary School,Baratpur-9",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 9,
      "place": "Bharatpur-9",
@@ -888,7 +888,7 @@
     {
      "iemis_code": "350360007",
      "name": "Gyan Jyoti English School, Bharatpur-14",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 5,
      "place": "Sibanagar",
@@ -904,7 +904,7 @@
     {
      "iemis_code": "350050056",
      "name": "Gyandarshan English Boarding School",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 11,
      "place": "Bharatpur",
@@ -920,7 +920,7 @@
     {
      "iemis_code": "350050040",
      "name": "Hill Bird aawasiya ma vi, Bharatpur-12",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 12,
      "place": "Bharatpur",
@@ -936,7 +936,7 @@
     {
      "iemis_code": "350050006",
      "name": "Himalaya Basic School ,Bharatpur-11",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 11,
      "place": "Jagritichowk",
@@ -952,7 +952,7 @@
     {
      "iemis_code": "350140009",
      "name": "Himalaya Dandpani Neupane Ma vi ,Bharatpur-13",
-     "type": "",
+     "type": "public",
      "up_to_class": 12,
      "ward": 13,
      "place": "Champanagar",
@@ -968,7 +968,7 @@
     {
      "iemis_code": "350150016",
      "name": "HIMALAYAN ENGLISH BOARDING SCHOOL BHARATPUR-18",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 18,
      "place": "Gunjanagar",
@@ -984,7 +984,7 @@
     {
      "iemis_code": "350050030",
      "name": "Holy Vision Public School, Bharatpur-4",
-     "type": "",
+     "type": "private",
      "up_to_class": 12,
      "ward": 4,
      "place": "Dharma Chowk Lanku",
@@ -1000,7 +1000,7 @@
     {
      "iemis_code": "350050012",
      "name": "Jakhadi Mai Pra V",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 11,
      "place": "Jakhadimai",
@@ -1016,7 +1016,7 @@
     {
      "iemis_code": "350110004",
      "name": "Jaman Singh Smriti Adharbhut bidhyalaya Pra V",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 26,
      "place": "Jyotinagar",
@@ -1032,7 +1032,7 @@
     {
      "iemis_code": "350380006",
      "name": "Janajyoti Padmanarayan-Dharmakumari Mall Secondary",
-     "type": "",
+     "type": "public",
      "up_to_class": 12,
      "ward": 25,
      "place": "Amritnagar",
@@ -1048,7 +1048,7 @@
     {
      "iemis_code": "350270012",
      "name": "Janaki Ma Vi , Bharatpur-27",
-     "type": "",
+     "type": "public",
      "up_to_class": 12,
      "ward": 5,
      "place": "Meghuli",
@@ -1064,7 +1064,7 @@
     {
      "iemis_code": "350150011",
      "name": "JanaPriya Public School,Baratpur-19",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 19,
      "place": "Gunganagar",
@@ -1080,7 +1080,7 @@
     {
      "iemis_code": "350180018",
      "name": "Kabilas Samudayik English School, Bharatpur-29",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 29,
      "place": "Bharatpur",
@@ -1096,7 +1096,7 @@
     {
      "iemis_code": "350160002",
      "name": "Kadam Basic School Khadgauli,Baratpur-23",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 23,
      "place": "Khadgauli",
@@ -1112,7 +1112,7 @@
     {
      "iemis_code": "350050024",
      "name": "Kailashnagar Secondary School,Bharatpur-5",
-     "type": "",
+     "type": "public",
      "up_to_class": 10,
      "ward": 5,
      "place": "Kailashnagar",
@@ -1128,7 +1128,7 @@
     {
      "iemis_code": "350270001",
      "name": "Kajiman Adharbhut Vidyalaya, Bharatpur-27",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 8,
      "place": "Parshadhap",
@@ -1144,7 +1144,7 @@
     {
      "iemis_code": "350180014",
      "name": "Kavilash Secondary School, bharatpur-29",
-     "type": "",
+     "type": "public",
      "up_to_class": 12,
      "ward": 29,
      "place": "Jugedi",
@@ -1160,7 +1160,7 @@
     {
      "iemis_code": "350150014",
      "name": "Lali Gurans Secondary school,Bharatpur-20",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 20,
      "place": "Bhimnagar",
@@ -1176,7 +1176,7 @@
     {
      "iemis_code": "350160009",
      "name": "LAXMI MA VI JAGATPUR,BHARATPUR-23",
-     "type": "",
+     "type": "public",
      "up_to_class": 12,
      "ward": 23,
      "place": "JAGPATPUR",
@@ -1192,7 +1192,7 @@
     {
      "iemis_code": "350050061",
      "name": "Laxmi Ma Vi Lanku,Bharatpur-4",
-     "type": "",
+     "type": "public",
      "up_to_class": 12,
      "ward": 4,
      "place": "Lanku",
@@ -1208,7 +1208,7 @@
     {
      "iemis_code": "350050077",
      "name": "Little Flower School,Baratpur-3",
-     "type": "",
+     "type": "private",
      "up_to_class": 12,
      "ward": 3,
      "place": "Bharatpur",
@@ -1224,7 +1224,7 @@
     {
      "iemis_code": "350050081",
      "name": "Lotus Academy Bharatpur-11",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 11,
      "place": "Pragati Path",
@@ -1240,7 +1240,7 @@
     {
      "iemis_code": "350050032",
      "name": "Ma Vi Lanku Bahraghare Bharatpur-4",
-     "type": "",
+     "type": "public",
      "up_to_class": 10,
      "ward": 4,
      "place": "Barhaghare",
@@ -1256,7 +1256,7 @@
     {
      "iemis_code": "350140005",
      "name": "Ma Vi Indrapuri,Bharatpur-6",
-     "type": "",
+     "type": "public",
      "up_to_class": 10,
      "ward": 6,
      "place": "Indrapuri",
@@ -1272,7 +1272,7 @@
     {
      "iemis_code": "350150013",
      "name": "Ma Vi Shasinagar,Baratpur-18",
-     "type": "",
+     "type": "public",
      "up_to_class": 10,
      "ward": 18,
      "place": "shashinagar",
@@ -1288,7 +1288,7 @@
     {
      "iemis_code": "350050043",
      "name": "Man Shiksha Mandir, Bharatpur-11",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 11,
      "place": "Baseni",
@@ -1304,7 +1304,7 @@
     {
      "iemis_code": "350150004",
      "name": "Milan English Secondary School Bharatpur-18",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 18,
      "place": "Bharatpur-18,Milanchowk",
@@ -1320,7 +1320,7 @@
     {
      "iemis_code": "350270008",
      "name": "Milly Jully Aawasiya Ma Vi, Bharatpur-27",
-     "type": "",
+     "type": "private",
      "up_to_class": 12,
      "ward": 27,
      "place": "Parsadhap",
@@ -1336,7 +1336,7 @@
     {
      "iemis_code": "350050008",
      "name": "Mohan Ma Vi,Bharatpur-12",
-     "type": "",
+     "type": "public",
      "up_to_class": 10,
      "ward": 12,
      "place": "Basanta Chowk",
@@ -1352,7 +1352,7 @@
     {
      "iemis_code": "350050098",
      "name": "Moonlight English Boarding School, Bharatpur-3",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 3,
      "place": "Bharatpur",
@@ -1368,7 +1368,7 @@
     {
      "iemis_code": "350380007",
      "name": "Motherland English Secondary Boarding School, Bharatpur-25",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 3,
      "place": "Sukranagar",
@@ -1384,7 +1384,7 @@
     {
      "iemis_code": "350270002",
      "name": "Namuna English Boarding School, Bharatpur-27",
-     "type": "",
+     "type": "private",
      "up_to_class": 8,
      "ward": 27,
      "place": "Gautamnagar",
@@ -1400,7 +1400,7 @@
     {
      "iemis_code": "350110003",
      "name": "Narayani Basic School Khayarghari",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 26,
      "place": "Khayarghari",
@@ -1416,7 +1416,7 @@
     {
      "iemis_code": "350050058",
      "name": "Narayani English Public School",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 11,
      "place": "Bharatpur",
@@ -1432,7 +1432,7 @@
     {
      "iemis_code": "350050060",
      "name": "Narayani Model Secondary School",
-     "type": "",
+     "type": "public",
      "up_to_class": 10,
      "ward": 10,
      "place": "Bharatpur Np",
@@ -1448,7 +1448,7 @@
     {
      "iemis_code": "350360005",
      "name": "Narayani Vidya Mandir Ma V,Shivanagar,Bharatpur-14",
-     "type": "",
+     "type": "public",
      "up_to_class": 12,
      "ward": 14,
      "place": "Shivanagar",
@@ -1464,7 +1464,7 @@
     {
      "iemis_code": "350260005",
      "name": "NARAYANI VIDYA MANDIR MA VI,BHARATPUR-16",
-     "type": "",
+     "type": "private",
      "up_to_class": 12,
      "ward": 16,
      "place": "Mangalpur",
@@ -1480,7 +1480,7 @@
     {
      "iemis_code": "350180011",
      "name": "National Basic School Dhodeni",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 29,
      "place": "Dhodeni",
@@ -1512,7 +1512,7 @@
     {
      "iemis_code": "350050014",
      "name": "Nawa Jyoti Adharbhut Vidyalaya",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 4,
      "place": "Baidik Nagar",
@@ -1528,7 +1528,7 @@
     {
      "iemis_code": "350140013",
      "name": "Nawayug English School,Bharatpur-6",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 6,
      "place": "Gitanagar",
@@ -1544,7 +1544,7 @@
     {
      "iemis_code": "350050045",
      "name": "Nayakiran Kamalkusum Ma.Vi.",
-     "type": "",
+     "type": "public",
      "up_to_class": 10,
      "ward": 11,
      "place": "Bhojad",
@@ -1560,7 +1560,7 @@
     {
      "iemis_code": "350050080",
      "name": "Nepal English School, Bharatpur-11",
-     "type": "",
+     "type": "private",
      "up_to_class": 8,
      "ward": 11,
      "place": "Bharatpur",
@@ -1576,7 +1576,7 @@
     {
      "iemis_code": "350360010",
      "name": "Nepal Police School Shantipur Chitwan",
-     "type": "",
+     "type": "private nonprofit",
      "up_to_class": 8,
      "ward": 14,
      "place": "Shantipur",
@@ -1592,7 +1592,7 @@
     {
      "iemis_code": "350050068",
      "name": "New Horizon English School, Bharatpur-2",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 2,
      "place": "Miteri Tole",
@@ -1608,7 +1608,7 @@
     {
      "iemis_code": "350150005",
      "name": "New Vision Academy, Baratpur-19",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 19,
      "place": "Sharadanagar Town",
@@ -1624,7 +1624,7 @@
     {
      "iemis_code": "350150012",
      "name": "Nobel Boarding School",
-     "type": "",
+     "type": "private",
      "up_to_class": 5,
      "ward": 19,
      "place": "shantichowk",
@@ -1640,7 +1640,7 @@
     {
      "iemis_code": "350050082",
      "name": "Om Shanti Academy,Baratpur-10",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 10,
      "place": "Katahar Chowk",
@@ -1656,7 +1656,7 @@
     {
      "iemis_code": "350050089",
      "name": "Orbit Unique English School,Baratpur-5",
-     "type": "",
+     "type": "private",
      "up_to_class": 12,
      "ward": 5,
      "place": "Bikas Chowk",
@@ -1672,7 +1672,7 @@
     {
      "iemis_code": "350050075",
      "name": "Orchid Secondary School,Baratpur-10",
-     "type": "",
+     "type": "private",
      "up_to_class": 12,
      "ward": 10,
      "place": "Bharatpur",
@@ -1688,7 +1688,7 @@
     {
      "iemis_code": "350290008",
      "name": "Paradise English School,Bharatpur-21",
-     "type": "",
+     "type": "private",
      "up_to_class": 0,
      "ward": 21,
      "place": "Bharatput metropolitian city",
@@ -1704,7 +1704,7 @@
     {
      "iemis_code": "350140010",
      "name": "Parijat Secondary English Boarding School,Bharatpur-6",
-     "type": "",
+     "type": "private",
      "up_to_class": 12,
      "ward": 6,
      "place": "Chook Bazar",
@@ -1720,7 +1720,7 @@
     {
      "iemis_code": "350050074",
      "name": "Peace Zone English School, Bharatpur-8",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 8,
      "place": "Gaurijung",
@@ -1736,7 +1736,7 @@
     {
      "iemis_code": "350180002",
      "name": "Pra V Kamalpur",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 29,
      "place": "Kamalpur",
@@ -1752,7 +1752,7 @@
     {
      "iemis_code": "350110005",
      "name": "Pra V Bhagadi",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 26,
      "place": "Bhagadi",
@@ -1768,7 +1768,7 @@
     {
      "iemis_code": "350300003",
      "name": "Pra V Bhramapuri",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 7,
      "place": "Bramha Puri",
@@ -1784,7 +1784,7 @@
     {
      "iemis_code": "350300010",
      "name": "Pra V Birendra Nagar",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 22,
      "place": "Birendranagar",
@@ -1800,7 +1800,7 @@
     {
      "iemis_code": "350160003",
      "name": "Pra V Dhurbnagar",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 24,
      "place": "Bharatpur",
@@ -1816,7 +1816,7 @@
     {
      "iemis_code": "350180013",
      "name": "Pra V Dumre",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 6,
      "place": "Dumre",
@@ -1832,7 +1832,7 @@
     {
      "iemis_code": "350160005",
      "name": "Pra V Gailaghari",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 23,
      "place": "Bha.Ma.Na.Pa",
@@ -1848,7 +1848,7 @@
     {
      "iemis_code": "350180001",
      "name": "Pra V Kusumtar",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 29,
      "place": "Kusumtar",
@@ -1880,7 +1880,7 @@
     {
      "iemis_code": "350380001",
      "name": "Pra V Lebournagar",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 24,
      "place": "Lebarnagar",
@@ -1896,7 +1896,7 @@
     {
      "iemis_code": "350180006",
      "name": "Pra V Ratemate",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 29,
      "place": "Ratomate",
@@ -1912,7 +1912,7 @@
     {
      "iemis_code": "350050013",
      "name": "Pra V Sano Yagyapuri",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 6,
      "place": "Sano Yagyapuri",
@@ -1928,7 +1928,7 @@
     {
      "iemis_code": "350180005",
      "name": "Pra V Syaule",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 2,
      "place": "Syauli",
@@ -1944,7 +1944,7 @@
     {
      "iemis_code": "350180004",
      "name": "Pra V Tangdrang",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 2,
      "place": "Tandrang",
@@ -1960,7 +1960,7 @@
     {
      "iemis_code": "350050002",
      "name": "Pra V Thimura",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 1,
      "place": "Thimura",
@@ -1976,7 +1976,7 @@
     {
      "iemis_code": "350140002",
      "name": "Pra V Ujjwoli Nagar",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 13,
      "place": "Ujjwal Nagar",
@@ -1992,7 +1992,7 @@
     {
      "iemis_code": "350260011",
      "name": "Pragati Sikshya Sadan,Bharatpur-15",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 15,
      "place": "Bharatpur Metropolita City",
@@ -2008,7 +2008,7 @@
     {
      "iemis_code": "350270013",
      "name": "Pragya Academy, Bharatpur-27",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 8,
      "place": "Parshadap",
@@ -2024,7 +2024,7 @@
     {
      "iemis_code": "350050062",
      "name": "Prem Basti Ma Vi,Bharatpur-7",
-     "type": "",
+     "type": "public",
      "up_to_class": 12,
      "ward": 7,
      "place": "Prem Basti",
@@ -2040,7 +2040,7 @@
     {
      "iemis_code": "350050041",
      "name": "Prerana Secondary English Boarding School, Bharatpur-12",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 12,
      "place": "Chetana Tole",
@@ -2056,7 +2056,7 @@
     {
      "iemis_code": "350050019",
      "name": "Ramnagar Secondary School,Bharatpur-1",
-     "type": "",
+     "type": "public",
      "up_to_class": 12,
      "ward": 1,
      "place": "Ramnagar",
@@ -2072,7 +2072,7 @@
     {
      "iemis_code": "350260007",
      "name": "Rampur Ma Vi, Bharatpur-15",
-     "type": "",
+     "type": "public",
      "up_to_class": 10,
      "ward": 15,
      "place": "Rampur",
@@ -2088,7 +2088,7 @@
     {
      "iemis_code": "350050029",
      "name": "Rashtriya Ma Vi Krishnapur, Bharatpur-7",
-     "type": "",
+     "type": "public",
      "up_to_class": 10,
      "ward": 7,
      "place": "Krishnapur",
@@ -2120,7 +2120,7 @@
     {
      "iemis_code": "350110001",
      "name": "Rastriya Adharbhut Bidhyalaya Majadiha",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 26,
      "place": "Majadiha",
@@ -2136,7 +2136,7 @@
     {
      "iemis_code": "350140001",
      "name": "Sahid Smriti Secondary School, Bharatpur-6",
-     "type": "",
+     "type": "public",
      "up_to_class": 12,
      "ward": 6,
      "place": "Parasnagar",
@@ -2152,7 +2152,7 @@
     {
      "iemis_code": "350270009",
      "name": "Sajhapur Secondary School, Bharatpur-28",
-     "type": "",
+     "type": "public",
      "up_to_class": 12,
      "ward": 28,
      "place": "Sajhapur",
@@ -2168,7 +2168,7 @@
     {
      "iemis_code": "350050099",
      "name": "Samata Shiksha Niketan, Bharatpur-2",
-     "type": "",
+     "type": "religious",
      "up_to_class": 10,
      "ward": 2,
      "place": "Anptari",
@@ -2184,7 +2184,7 @@
     {
      "iemis_code": "350160007",
      "name": "Saraswati Ma Vi,Baratpur-23",
-     "type": "",
+     "type": "public",
      "up_to_class": 10,
      "ward": 23,
      "place": "Madhupuri",
@@ -2200,7 +2200,7 @@
     {
      "iemis_code": "350270011",
      "name": "Saraswati Ma. Vi, Bharatpur-28",
-     "type": "",
+     "type": "public",
      "up_to_class": 12,
      "ward": 28,
      "place": "Jitpur",
@@ -2216,7 +2216,7 @@
     {
      "iemis_code": "350360006",
      "name": "Saraswati Sadan English Boarding School Bharatpur, -14",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 14,
      "place": "Shivanagar",
@@ -2232,7 +2232,7 @@
     {
      "iemis_code": "350340006",
      "name": "Sarvodaya English Boarding School, Bharatpur-19",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 19,
      "place": "Sharadanagar",
@@ -2248,7 +2248,7 @@
     {
      "iemis_code": "350300005",
      "name": "Secondary School Ganganagar",
-     "type": "",
+     "type": "public",
      "up_to_class": 12,
      "ward": 13,
      "place": "Bharatpur",
@@ -2264,7 +2264,7 @@
     {
      "iemis_code": "350360001",
      "name": "SHAKTI BASIC SCHOOL, BHARATPUR-14",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 14,
      "place": "Sibanagar Radhapur",
@@ -2280,7 +2280,7 @@
     {
      "iemis_code": "350050102",
      "name": "Shanti Balbatika Ebs",
-     "type": "",
+     "type": "private",
      "up_to_class": 5,
      "ward": 10,
      "place": "Bharatpur",
@@ -2296,7 +2296,7 @@
     {
      "iemis_code": "350050039",
      "name": "Shanti Vidya Mandir English Boarding School, Bharatpur-11",
-     "type": "",
+     "type": "private",
      "up_to_class": 12,
      "ward": 11,
      "place": "Bharatpur Np",
@@ -2312,7 +2312,7 @@
     {
      "iemis_code": "350340005",
      "name": "Sharada Secondary School,Baratpur-19",
-     "type": "",
+     "type": "public",
      "up_to_class": 12,
      "ward": 19,
      "place": "Saradanagar",
@@ -2328,7 +2328,7 @@
     {
      "iemis_code": "350050046",
      "name": "Sharadpur Ma Vi,Bharatpur-8",
-     "type": "",
+     "type": "public",
      "up_to_class": 12,
      "ward": 8,
      "place": "Gauriganj",
@@ -2344,7 +2344,7 @@
     {
      "iemis_code": "350260001",
      "name": "Shree Aadharbhut Bidhyalaya Bramhapur, Bharatpur-16",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 16,
      "place": "Mangalpur Bramhapur",
@@ -2360,7 +2360,7 @@
     {
      "iemis_code": "350260002",
      "name": "Shree Aadharvut vidhyalaya Mohanpur, Bharatpur-16",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 16,
      "place": "Mohanpur",
@@ -2376,7 +2376,7 @@
     {
      "iemis_code": "350150009",
      "name": "Shree Adharbhut Bidhyalaya Bhuwanbasti, Baratpur-18",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 18,
      "place": "Bhuwanbasti",
@@ -2392,7 +2392,7 @@
     {
      "iemis_code": "350110007",
      "name": "Shree Adharbhut Vidyalaya Koilaha, Bharatpur-26",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 26,
      "place": "Koilaha",
@@ -2408,7 +2408,7 @@
     {
      "iemis_code": "350300001",
      "name": "Shree Basic School Dhanauji,Bharatpur-22",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 22,
      "place": "Dhanugi",
@@ -2424,7 +2424,7 @@
     {
      "iemis_code": "350270006",
      "name": "Shree Basic School sisabas,Bharatpur-28",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 28,
      "place": "Parsa Bazar",
@@ -2440,7 +2440,7 @@
     {
      "iemis_code": "350120001",
      "name": "Shree Gautam Aadharbhut Bidyalaya, Bharatpur-15",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 15,
      "place": "Phoolbari",
@@ -2456,7 +2456,7 @@
     {
      "iemis_code": "350340004",
      "name": "Shree Kiran Amar Jung Gurung Secondary School,Baratpur-19",
-     "type": "",
+     "type": "public",
      "up_to_class": 10,
      "ward": 19,
      "place": "Kirangunj",
@@ -2488,7 +2488,7 @@
     {
      "iemis_code": "350150019",
      "name": "Shree Paramananda Smriti Baidik Bidya Bhawan",
-     "type": "",
+     "type": "religious",
      "up_to_class": 10,
      "ward": 18,
      "place": "Gunjanagar",
@@ -2504,7 +2504,7 @@
     {
      "iemis_code": "350380005",
      "name": "Shree Prabhat Ma. Vi. Bharatpur-25, Chitwan",
-     "type": "",
+     "type": "public",
      "up_to_class": 12,
      "ward": 25,
      "place": "Sukranagar",
@@ -2520,7 +2520,7 @@
     {
      "iemis_code": "350160004",
      "name": "Shree Rastriya Adharbhut Vidhyalaya (1-5) Pragatichkok",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 24,
      "place": "Pragatichok",
@@ -2536,7 +2536,7 @@
     {
      "iemis_code": "350180003",
      "name": "Shree Rastriya Adharbhut Vidhyalaya Bharlang",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 29,
      "place": "Bharlang",
@@ -2552,7 +2552,7 @@
     {
      "iemis_code": "350270005",
      "name": "Shree Rastriya Basic School Andrauli",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 28,
      "place": "Andrauli",
@@ -2568,7 +2568,7 @@
     {
      "iemis_code": "350110002",
      "name": "Shree Rastriya Basic School Khadrauli, Bharatpur-26",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 26,
      "place": "Khadrauli",
@@ -2584,7 +2584,7 @@
     {
      "iemis_code": "350270003",
      "name": "Shree Rastriya Basic School Laukhari",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 28,
      "place": "Laukhari",
@@ -2600,7 +2600,7 @@
     {
      "iemis_code": "350260008",
      "name": "Shree Rastriya Basic School(1-8),Mangalpur,Bharatpur-15",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 15,
      "place": "Mangalpur",
@@ -2616,7 +2616,7 @@
     {
      "iemis_code": "350380002",
      "name": "Shree Rastriya Secondary School Shosi, Bharatpur-25",
-     "type": "",
+     "type": "public",
      "up_to_class": 10,
      "ward": 25,
      "place": "Shosi",
@@ -2632,7 +2632,7 @@
     {
      "iemis_code": "350050005",
      "name": "Shree Rastriya Secondary School Torikhet, Bharatpur-5",
-     "type": "",
+     "type": "public",
      "up_to_class": 10,
      "ward": 5,
      "place": "Torikhet",
@@ -2648,7 +2648,7 @@
     {
      "iemis_code": "350110008",
      "name": "Shree Ratapur Adharbhut Vidyalaya, Bharatpur-26",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 26,
      "place": "Ratapur",
@@ -2664,7 +2664,7 @@
     {
      "iemis_code": "350260010",
      "name": "Shree Secondary School Dhaddaghari , Bharatpur-16",
-     "type": "",
+     "type": "public",
      "up_to_class": 10,
      "ward": 16,
      "place": "KAMANA TOLE",
@@ -2680,7 +2680,7 @@
     {
      "iemis_code": "350120003",
      "name": "Shree Shreepur Secondary School,Bharatpur-15",
-     "type": "",
+     "type": "public",
      "up_to_class": 10,
      "ward": 15,
      "place": "Shreepur",
@@ -2696,7 +2696,7 @@
     {
      "iemis_code": "350050101",
      "name": "Shreeramjanaki Gargi Kanya Gurukul Bharatpur-1",
-     "type": "",
+     "type": "religious",
      "up_to_class": 10,
      "ward": 1,
      "place": "Bharatpur 1, chitwan",
@@ -2712,7 +2712,7 @@
     {
      "iemis_code": "350140011",
      "name": "Siddeshwar Pra V",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 6,
      "place": "Geetanagar",
@@ -2728,7 +2728,7 @@
     {
      "iemis_code": "350050035",
      "name": "Siddhartha English Secondary Boarding School,Bharatpur-3",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 3,
      "place": "Belchowk",
@@ -2744,7 +2744,7 @@
     {
      "iemis_code": "350160008",
      "name": "Siddhartha Ma Vi, Baratpur-24",
-     "type": "",
+     "type": "public",
      "up_to_class": 10,
      "ward": 24,
      "place": "Siddhartha",
@@ -2760,7 +2760,7 @@
     {
      "iemis_code": "350050027",
      "name": "Siddhi Binayak Ma Vi, Bharatpur-11",
-     "type": "",
+     "type": "public",
      "up_to_class": 12,
      "ward": 11,
      "place": "Baseni",
@@ -2776,7 +2776,7 @@
     {
      "iemis_code": "350050003",
      "name": "Siddi Jana Kalyan Pra V",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 11,
      "place": "Ganesh Sthan",
@@ -2792,7 +2792,7 @@
     {
      "iemis_code": "350050001",
      "name": "Sirjana English Secondary School,Bharatpur-9",
-     "type": "",
+     "type": "private",
      "up_to_class": 12,
      "ward": 9,
      "place": "Sharadpur",
@@ -2808,7 +2808,7 @@
     {
      "iemis_code": "350050048",
      "name": "Sitaram Sanskrit Secondary School,Bharatpur-1",
-     "type": "",
+     "type": "public",
      "up_to_class": 12,
      "ward": 1,
      "place": "Bharatpur-1, Chitwan",
@@ -2824,7 +2824,7 @@
     {
      "iemis_code": "350050084",
      "name": "Small Heaven Model School, Bharatpur-2",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 2,
      "place": "Aanptari. Jaldevi",
@@ -2840,7 +2840,7 @@
     {
      "iemis_code": "350050025",
      "name": "Small Heaven School, Bharatpur-5",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 5,
      "place": "Kalyanpur",
@@ -2856,7 +2856,7 @@
     {
      "iemis_code": "350160001",
      "name": "Somang Jib Academy, Bharatpur-23",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 2,
      "place": "Jagatpur",
@@ -2872,7 +2872,7 @@
     {
      "iemis_code": "350050071",
      "name": "Sos Hermann Gmeiner School, Bharatpur-8",
-     "type": "",
+     "type": "private nonprofit",
      "up_to_class": 12,
      "ward": 8,
      "place": "Gaurigunj",
@@ -2888,7 +2888,7 @@
     {
      "iemis_code": "350050087",
      "name": "St Paul children home",
-     "type": "",
+     "type": "private",
      "up_to_class": 5,
      "ward": 11,
      "place": "Baseni",
@@ -2904,7 +2904,7 @@
     {
      "iemis_code": "350050067",
      "name": "Step By Step English Secondary School,Baratpur-9",
-     "type": "",
+     "type": "private",
      "up_to_class": 12,
      "ward": 9,
      "place": "Bharatpur Np",
@@ -2920,7 +2920,7 @@
     {
      "iemis_code": "350050037",
      "name": "Sunflower English secondary boarding school,Bharatpur-2",
-     "type": "",
+     "type": "private",
      "up_to_class": 12,
      "ward": 2,
      "place": "Narayangarh",
@@ -2936,7 +2936,7 @@
     {
      "iemis_code": "350120004",
      "name": "Susta Manasthiti Kalyan School",
-     "type": "",
+     "type": "public",
      "up_to_class": 0,
      "ward": 15,
      "place": "Shreepur",
@@ -2968,7 +2968,7 @@
     {
      "iemis_code": "350050020",
      "name": "Udayashree English School",
-     "type": "",
+     "type": "private",
      "up_to_class": 8,
      "ward": 11,
      "place": "Bharatpur",
@@ -2984,7 +2984,7 @@
     {
      "iemis_code": "350260004",
      "name": "USHA ENGLISH BOARDING SCHOOL,BHARATPUR-15",
-     "type": "",
+     "type": "private",
      "up_to_class": 12,
      "ward": 15,
      "place": "BHARATPUR",
@@ -3000,7 +3000,7 @@
     {
      "iemis_code": "350050059",
      "name": "VALMIKI SHIKSHA SADAN SECONDARY SCHOOL,BHARATPUR-4",
-     "type": "",
+     "type": "private",
      "up_to_class": 12,
      "ward": 4,
      "place": "Baidiknagar",
@@ -3016,7 +3016,7 @@
     {
      "iemis_code": "350260012",
      "name": "Vijaya English Boarding School, Bharatpur-16",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 16,
      "place": "Bharatpur",
@@ -3032,7 +3032,7 @@
     {
      "iemis_code": "350110006",
      "name": "YOUWA MA VI JYOTI JUNELI, BHARATPUR-26",
-     "type": "",
+     "type": "public",
      "up_to_class": 10,
      "ward": 26,
      "place": "JUNELI GAUN",
@@ -3048,7 +3048,7 @@
     {
      "iemis_code": "350150017",
      "name": "Zenith English Boarding School",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 20,
      "place": "Bharatpur",
@@ -3060,6 +3060,454 @@
      "students_total": 637,
      "note": "",
      "source": "CEHRD (education ministry), schools updating IEMIS for school year 2079, read from the copy at https://media.edusanjal.com/u/media_file-1-29334653.pdf (original: https://old.cehrd.gov.np/file_data/mediacenter_files/media_file-1-29334653.pdf)"
+    },
+    {
+     "iemis_code": "",
+     "name": "Aroma English Secondary School",
+     "type": "private",
+     "up_to_class": "12",
+     "ward": "10",
+     "place": "Balmandir",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/bharatpur/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Sun Rise English School",
+     "type": "private",
+     "up_to_class": "12",
+     "ward": "4",
+     "place": "Pipalchowk",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/bharatpur/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Greenland Public School",
+     "type": "private",
+     "up_to_class": "12",
+     "ward": "12",
+     "place": "",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/bharatpur/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Polar Star Secondary English Boarding School",
+     "type": "private",
+     "up_to_class": "12",
+     "ward": "8",
+     "place": "Gauriganj",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/bharatpur/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Kamal Devi Awasiya Secondary School Shardanagar",
+     "type": "private",
+     "up_to_class": "10",
+     "ward": "17",
+     "place": "Shardanagar",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/bharatpur/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Bharatpur Secondary School",
+     "type": "public",
+     "up_to_class": "12",
+     "ward": "10",
+     "place": "Syauli Bazar",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/bharatpur/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Sunlight English Boarding School",
+     "type": "private",
+     "up_to_class": "10",
+     "ward": "21",
+     "place": "",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/bharatpur/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Balkumari English School",
+     "type": "private",
+     "up_to_class": "10",
+     "ward": "1",
+     "place": "Narayani Kinar, Narayangarh",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/bharatpur/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Gramodaya English School",
+     "type": "private",
+     "up_to_class": "12",
+     "ward": "5",
+     "place": "Kailashnagar, Rambag",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/bharatpur/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Bright Future English Secondary School",
+     "type": "private",
+     "up_to_class": "9",
+     "ward": "27",
+     "place": "Telauli",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/bharatpur/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Vidya Bikash English Secondary School",
+     "type": "private",
+     "up_to_class": "10",
+     "ward": "4",
+     "place": "Yagyapuri",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/bharatpur/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Kalika Sanskarkulam Secondary School",
+     "type": "private",
+     "up_to_class": "10",
+     "ward": "26",
+     "place": "Joytinagar",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/bharatpur/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Chitwan English Secondary Boarding School",
+     "type": "private",
+     "up_to_class": "12",
+     "ward": "2",
+     "place": "Kshetrapur",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/bharatpur/"
+    },
+    {
+     "iemis_code": "",
+     "name": "New Chitrawan English School",
+     "type": "private",
+     "up_to_class": "10",
+     "ward": "18",
+     "place": "Raigung",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/bharatpur/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Golden Future Academy",
+     "type": "private",
+     "up_to_class": "9",
+     "ward": "25",
+     "place": "Amritnagar",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/bharatpur/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Shanti English Boarding School",
+     "type": "private",
+     "up_to_class": "8",
+     "ward": "17",
+     "place": "Saradanagar",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/bharatpur/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Chitwan Shikshya Sadan",
+     "type": "private",
+     "up_to_class": "8",
+     "ward": "16",
+     "place": "Gadi Chowk",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/bharatpur/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Almighty Academy",
+     "type": "private",
+     "up_to_class": "9",
+     "ward": "28",
+     "place": "Meghauli",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/bharatpur/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Pavitra English Boarding School",
+     "type": "private",
+     "up_to_class": "8",
+     "ward": "2",
+     "place": "Kshetrapur",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/bharatpur/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Golden Future English Boarding School",
+     "type": "private",
+     "up_to_class": "8",
+     "ward": "13",
+     "place": "Rhinokunja",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/bharatpur/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Deerwalk Bharatpur School",
+     "type": "private",
+     "up_to_class": "10",
+     "ward": "12",
+     "place": "Basantachowk",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/bharatpur/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Kalika Basic School Manipur",
+     "type": "public",
+     "up_to_class": "8",
+     "ward": "21",
+     "place": "Manipur",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/bharatpur/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Bhim Chandra Aadharbhut Vidhyalya",
+     "type": "public",
+     "up_to_class": "5",
+     "ward": "20",
+     "place": "Bhimnagar",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/bharatpur/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Imaan Madrassa",
+     "type": "religious",
+     "up_to_class": "7",
+     "ward": "",
+     "place": "",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/bharatpur/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Bharatpur Balmandir Autism Bishesh Vidyalaya",
+     "type": "public",
+     "up_to_class": "1",
+     "ward": "10",
+     "place": "Balmandir Road",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/bharatpur/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Baikunthanath Paramabaidik Bidhya Pratisthanam Gurukulam",
+     "type": "private",
+     "up_to_class": "12",
+     "ward": "4",
+     "place": "Lankoo",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/bharatpur/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Barkati Madarsa Aadharbhut Vidyalaya",
+     "type": "religious",
+     "up_to_class": "1",
+     "ward": "",
+     "place": "",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/bharatpur/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Basic School Phewatar",
+     "type": "public",
+     "up_to_class": "3",
+     "ward": "29",
+     "place": "Phewatar",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/bharatpur/"
     }
    ],
    "colleges": [
@@ -4099,7 +4547,7 @@
     {
      "iemis_code": "350080015",
      "name": "Adarsha Basic School, laymdar",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 2,
      "place": "Lyamdhar",
@@ -4115,7 +4563,7 @@
     {
      "iemis_code": "350100014",
      "name": "Amardeep Basic School Beldada Sorathok",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 4,
      "place": "Sorathok",
@@ -4131,7 +4579,7 @@
     {
      "iemis_code": "350100002",
      "name": "Bakullahere Ratriya Basic School",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 4,
      "place": "Labatar",
@@ -4147,7 +4595,7 @@
     {
      "iemis_code": "350100009",
      "name": "basic school aldanda",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 3,
      "place": "Chutara Aaldanda",
@@ -4163,7 +4611,7 @@
     {
      "iemis_code": "350200009",
      "name": "Basic School Bharang",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 1,
      "place": "Ichchhakamana",
@@ -4179,7 +4627,7 @@
     {
      "iemis_code": "350100010",
      "name": "Chakra Devi national Basic School",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 4,
      "place": "Syaklang",
@@ -4195,7 +4643,7 @@
     {
      "iemis_code": "350200013",
      "name": "Chitrakali Basic School",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 1,
      "place": "Dibari",
@@ -4211,7 +4659,7 @@
     {
      "iemis_code": "350090010",
      "name": "Deurali Rastriya Adharbhut Vidyalaya Sundarbasti",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 7,
      "place": "Sunderbasti",
@@ -4227,7 +4675,7 @@
     {
      "iemis_code": "350080011",
      "name": "Devibhanjyang national basic school",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 6,
      "place": "Khalikhola",
@@ -4243,7 +4691,7 @@
     {
      "iemis_code": "350100008",
      "name": "Ganesh National Basic School Orek",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 3,
      "place": "Orek",
@@ -4259,7 +4707,7 @@
     {
      "iemis_code": "350200015",
      "name": "Janata National Basic Shool Rangchurang",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 1,
      "place": "Rangchurang",
@@ -4275,7 +4723,7 @@
     {
      "iemis_code": "350200003",
      "name": "Jivan Jyoti Basic School",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 1,
      "place": "Metrang",
@@ -4291,7 +4739,7 @@
     {
      "iemis_code": "350100001",
      "name": "Majhgaun secondary school Ichchhakamana-3 chitwan.",
-     "type": "",
+     "type": "public",
      "up_to_class": 10,
      "ward": 3,
      "place": "Majhagaun",
@@ -4307,7 +4755,7 @@
     {
      "iemis_code": "350080010",
      "name": "National Basic School (1-5) Tuntesh 06",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 6,
      "place": "Tuntesh",
@@ -4323,7 +4771,7 @@
     {
      "iemis_code": "350100007",
      "name": "National Basic School 1-5 Dhusa 3",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 3,
      "place": "Ichchhakamana-3, Dhusa",
@@ -4339,7 +4787,7 @@
     {
      "iemis_code": "350080003",
      "name": "National Basic School Aadhamara (1-5)",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 6,
      "place": "Aadhamara",
@@ -4355,7 +4803,7 @@
     {
      "iemis_code": "350100011",
      "name": "National Basic School Fisling",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 3,
      "place": "Fishling",
@@ -4371,7 +4819,7 @@
     {
      "iemis_code": "350090003",
      "name": "National Basic School Khetbari",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 7,
      "place": "Khetbari",
@@ -4387,7 +4835,7 @@
     {
      "iemis_code": "350080009",
      "name": "National Basic school pamdada",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 5,
      "place": "Pamdanda",
@@ -4403,7 +4851,7 @@
     {
      "iemis_code": "350200002",
      "name": "National Basic School Worlang",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 2,
      "place": "Worlyang",
@@ -4419,7 +4867,7 @@
     {
      "iemis_code": "350100012",
      "name": "National Basic School, Tamin",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 4,
      "place": "Tamin",
@@ -4435,7 +4883,7 @@
     {
      "iemis_code": "350200005",
      "name": "National Basic School, Tipang",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 1,
      "place": "Tipang",
@@ -4451,7 +4899,7 @@
     {
      "iemis_code": "350200010",
      "name": "Netrajyoti Rastriya Basic School Bauspur",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 2,
      "place": "Bauspur",
@@ -4467,7 +4915,7 @@
     {
      "iemis_code": "350100021",
      "name": "Pragati Pathshala",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 4,
      "place": "Ichchhakamana",
@@ -4499,7 +4947,7 @@
     {
      "iemis_code": "350080006",
      "name": "Rastriya Basic School (1-8) Chanaute 06",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 6,
      "place": "Chanaute",
@@ -4515,7 +4963,7 @@
     {
      "iemis_code": "350200006",
      "name": "Rastriya Basic School Bhotegaun",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 2,
      "place": "Kaule Bhotegaun",
@@ -4531,7 +4979,7 @@
     {
      "iemis_code": "350100018",
      "name": "Rastriya Basic School Chaibung",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 3,
      "place": "Chaibung",
@@ -4547,7 +4995,7 @@
     {
      "iemis_code": "350090004",
      "name": "Rastriya Ma.Vi Gardas",
-     "type": "",
+     "type": "public",
      "up_to_class": 12,
      "ward": 7,
      "place": "Gardas",
@@ -4563,7 +5011,7 @@
     {
      "iemis_code": "350200014",
      "name": "Saraswati Basic School Mailesh",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 9,
      "place": "Maites",
@@ -4579,7 +5027,7 @@
     {
      "iemis_code": "350100015",
      "name": "Sarva Shanti Secondary School",
-     "type": "",
+     "type": "public",
      "up_to_class": 12,
      "ward": 4,
      "place": "Kurintar",
@@ -4595,7 +5043,7 @@
     {
      "iemis_code": "350100005",
      "name": "Shree Aadharbhut Vidyalaya Lamidanda",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 4,
      "place": "Lamidanda",
@@ -4611,7 +5059,7 @@
     {
      "iemis_code": "350090001",
      "name": "Shree Adarsha Adarbhut Bidhyalaya",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 7,
      "place": "Ichchhakamana Dahakhani",
@@ -4627,7 +5075,7 @@
     {
      "iemis_code": "350200001",
      "name": "Shree Jana Priya Secondary School Kaule",
-     "type": "",
+     "type": "public",
      "up_to_class": 12,
      "ward": 2,
      "place": "Kaule",
@@ -4643,7 +5091,7 @@
     {
      "iemis_code": "350100024",
      "name": "Shree Kurin Boarding School",
-     "type": "",
+     "type": "private",
      "up_to_class": 8,
      "ward": 4,
      "place": "Kurintar",
@@ -4659,7 +5107,7 @@
     {
      "iemis_code": "350200007",
      "name": "Shree National Basic School , Mayatar",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 2,
      "place": "mayatar",
@@ -4675,7 +5123,7 @@
     {
      "iemis_code": "350080001",
      "name": "Shree National Basic School Paireni",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 6,
      "place": "Paireni",
@@ -4691,7 +5139,7 @@
     {
      "iemis_code": "350090009",
      "name": "Shree Ranikhola Secondary School",
-     "type": "",
+     "type": "public",
      "up_to_class": 10,
      "ward": 7,
      "place": "Simaldhap",
@@ -4707,7 +5155,7 @@
     {
      "iemis_code": "350090007",
      "name": "Shree Rastriya Basic Level School Kuyelghari(1-8)",
-     "type": "",
+     "type": "public",
      "up_to_class": 8,
      "ward": 6,
      "place": "Kuyelghari",
@@ -4723,7 +5171,7 @@
     {
      "iemis_code": "350080005",
      "name": "Shree Ratriya Aadharbhut School Hustidevitar",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 2,
      "place": "Husti",
@@ -4739,7 +5187,7 @@
     {
      "iemis_code": "350080002",
      "name": "Shree Secondary School Dhungre",
-     "type": "",
+     "type": "public",
      "up_to_class": 10,
      "ward": 6,
      "place": "Dhungre",
@@ -4755,7 +5203,7 @@
     {
      "iemis_code": "350200008",
      "name": "Siddha Kali Pra V Chhapdanda",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 7,
      "place": "Chhapdanda",
@@ -4771,7 +5219,7 @@
     {
      "iemis_code": "350100019",
      "name": "Siddhakamana Basic School Dadabari",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 4,
      "place": "Dadabari",
@@ -4787,7 +5235,7 @@
     {
      "iemis_code": "350200004",
      "name": "Siraichuli Basic School , Jyandala",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 1,
      "place": "Jyandala",
@@ -4803,7 +5251,7 @@
     {
      "iemis_code": "350080008",
      "name": "Surya Jyoti Basic School Dandagaun",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 2,
      "place": "Dandagaun",
@@ -4819,7 +5267,7 @@
     {
      "iemis_code": "350100016",
      "name": "Triveni Barah Secondary School",
-     "type": "",
+     "type": "public",
      "up_to_class": 12,
      "ward": 5,
      "place": "Mugling",
@@ -4835,7 +5283,7 @@
     {
      "iemis_code": "350200012",
      "name": "Vulvule Basic School",
-     "type": "",
+     "type": "public",
      "up_to_class": 5,
      "ward": 2,
      "place": "Kaule",
@@ -4847,6 +5295,150 @@
      "students_total": 65,
      "note": "",
      "source": "CEHRD (education ministry), schools updating IEMIS for school year 2079, read from the copy at https://media.edusanjal.com/u/media_file-1-29334653.pdf (original: https://old.cehrd.gov.np/file_data/mediacenter_files/media_file-1-29334653.pdf)"
+    },
+    {
+     "iemis_code": "",
+     "name": "Rastriya Secondary School Hatibang",
+     "type": "public",
+     "up_to_class": "10",
+     "ward": "1",
+     "place": "Hattibang",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/ichchhyakamana/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Green Field Secondary English School",
+     "type": "private",
+     "up_to_class": "10",
+     "ward": "5",
+     "place": "Muglin",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/ichchhyakamana/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Marsyangdi Shiksha Sadan School",
+     "type": "private",
+     "up_to_class": "10",
+     "ward": "5",
+     "place": "Mugling",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/ichchhyakamana/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Chandeshwari Rastriya Basic School",
+     "type": "public",
+     "up_to_class": "5",
+     "ward": "7",
+     "place": "Shyangdi",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/ichchhyakamana/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Basic School, Upardangadi",
+     "type": "public",
+     "up_to_class": "5",
+     "ward": "7",
+     "place": "Upardangadi",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/ichchhyakamana/"
+    },
+    {
+     "iemis_code": "",
+     "name": "National Basic School, Sanuvorle",
+     "type": "public",
+     "up_to_class": "3",
+     "ward": "2",
+     "place": "Sanobhorle",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/ichchhyakamana/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Shree National Basic School Kamere",
+     "type": "public",
+     "up_to_class": "5",
+     "ward": "3",
+     "place": "Kamere",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/ichchhyakamana/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Chaturmukhi English Boarding School",
+     "type": "private",
+     "up_to_class": "1",
+     "ward": "",
+     "place": "",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/ichchhyakamana/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Shree Rastriya Basic School Kape",
+     "type": "public",
+     "up_to_class": "4",
+     "ward": "7",
+     "place": "Kapengaon",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/ichchhyakamana/"
     }
    ],
    "colleges": [
@@ -7542,14 +8134,14 @@
     "website": "https://madimunchitwan.gov.np/",
     "facebook": "",
     "wards": "9",
-    "population": "",
-    "male": "",
-    "female": "",
-    "households": "",
-    "area_sq_km": "",
+    "population": "38295",
+    "male": "18083",
+    "female": "20212",
+    "households": "10120",
+    "area_sq_km": "218.24",
     "read_on": "2026-12-28",
     "note": "056-501041 comes from the official list, not the office's own site.",
-    "sources": "https://madimunchitwan.gov.np/ https://madimunchitwan.gov.np/our-team/ https://madimunchitwan.gov.np/list-all-ward https://ocmcm.bagamati.gov.np/pages/local-level-details/"
+    "sources": "https://madimunchitwan.gov.np/ https://madimunchitwan.gov.np/our-team/ https://madimunchitwan.gov.np/list-all-ward https://ocmcm.bagamati.gov.np/pages/local-level-details/ https://datanepal.org/np/bagmati/chitawan/ https://edusanjal.com/school/local_level/chitwan-madi/"
    },
    "schools": [
     {
@@ -8311,14 +8903,14 @@
     "website": "https://raptimun.gov.np/",
     "facebook": "https://www.facebook.com/share/1EWhKA5r9w/",
     "wards": "13",
-    "population": "",
-    "male": "",
-    "female": "",
-    "households": "",
-    "area_sq_km": "",
+    "population": "66617",
+    "male": "32677",
+    "female": "33940",
+    "households": "15215",
+    "area_sq_km": "212.31",
     "read_on": "2026-12-28",
     "note": "056-550015 comes from the official list, not the office's own site.",
-    "sources": "https://raptimun.gov.np/ https://raptimun.gov.np/contact-us/ https://raptimun.gov.np/our-team/ https://raptimun.gov.np/list-all-ward https://ocmcm.bagamati.gov.np/pages/local-level-details/"
+    "sources": "https://raptimun.gov.np/ https://raptimun.gov.np/contact-us/ https://raptimun.gov.np/our-team/ https://raptimun.gov.np/list-all-ward https://ocmcm.bagamati.gov.np/pages/local-level-details/ https://datanepal.org/np/bagmati/chitawan/ https://edusanjal.com/school/local_level/chitwan-rapti/"
    },
    "schools": [
     {
@@ -8340,7 +8932,7 @@
     {
      "iemis_code": "350040008",
      "name": "Adarsha Bidyashram Ebs",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 6,
      "place": "Hardi",
@@ -8500,7 +9092,7 @@
     {
      "iemis_code": "350040010",
      "name": "Darshan Academy",
-     "type": "",
+     "type": "private",
      "up_to_class": 0,
      "ward": 5,
      "place": "Bhandara shikhar basti",
@@ -8564,7 +9156,7 @@
     {
      "iemis_code": "350310002",
      "name": "Iris English Academy",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 2,
      "place": "Gadyauli",
@@ -8724,7 +9316,7 @@
     {
      "iemis_code": "350060004",
      "name": "Mount Everest English School",
-     "type": "",
+     "type": "private",
      "up_to_class": 8,
      "ward": 8,
      "place": "Rapti-08,Brahmanagar",
@@ -9076,7 +9668,7 @@
     {
      "iemis_code": "350310015",
      "name": "Ratna Mitra Shikshaya Sadan",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 2,
      "place": "Piple",
@@ -9092,7 +9684,7 @@
     {
      "iemis_code": "350060010",
      "name": "Sakura Academy",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 3,
      "place": "Birendranagar",
@@ -9124,7 +9716,7 @@
     {
      "iemis_code": "350040009",
      "name": "Shangrila English Boarding School",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 5,
      "place": "Bhandara",
@@ -9236,7 +9828,7 @@
     {
      "iemis_code": "350060012",
      "name": "Vidya Memorial School",
-     "type": "",
+     "type": "private",
      "up_to_class": 10,
      "ward": 7,
      "place": "Khurkhure",
@@ -9248,6 +9840,38 @@
      "students_total": 623,
      "note": "",
      "source": "CEHRD (education ministry), schools updating IEMIS for school year 2079, read from the copy at https://media.edusanjal.com/u/media_file-1-29334653.pdf (original: https://old.cehrd.gov.np/file_data/mediacenter_files/media_file-1-29334653.pdf)"
+    },
+    {
+     "iemis_code": "",
+     "name": "Nepal Korea Wisdom School",
+     "type": "private",
+     "up_to_class": "8",
+     "ward": "2",
+     "place": "",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/chitwan-rapti/type/private/"
+    },
+    {
+     "iemis_code": "",
+     "name": "Mero Pathshala Montessori",
+     "type": "private",
+     "up_to_class": "0",
+     "ward": "",
+     "place": "",
+     "students_pre_school": "",
+     "students_1_5": "",
+     "students_6_8": "",
+     "students_9_10": "",
+     "students_11_12": "",
+     "students_total": "",
+     "note": "not in the 2079 ministry list",
+     "source": "https://edusanjal.com/school/local_level/chitwan-rapti/type/private/"
     }
    ],
    "colleges": [
@@ -9452,14 +10076,14 @@
     "website": "https://ratnanagarmun.gov.np/",
     "facebook": "https://www.facebook.com/helloratnanagar",
     "wards": "16",
-    "population": "",
-    "male": "",
-    "female": "",
-    "households": "",
-    "area_sq_km": "",
+    "population": "89905",
+    "male": "43531",
+    "female": "46374",
+    "households": "22403",
+    "area_sq_km": "68.68",
     "read_on": "2026-12-28",
     "note": "056-560529 comes from the official list, not the office's own site.",
-    "sources": "https://ratnanagarmun.gov.np/ https://ratnanagarmun.gov.np/contact-us/ https://ratnanagarmun.gov.np/list-all-ward https://ocmcm.bagamati.gov.np/pages/local-level-details/"
+    "sources": "https://ratnanagarmun.gov.np/ https://ratnanagarmun.gov.np/contact-us/ https://ratnanagarmun.gov.np/list-all-ward https://ocmcm.bagamati.gov.np/pages/local-level-details/ https://datanepal.org/np/bagmati/chitawan/ https://edusanjal.com/school/local_level/ratnanagar/"
    },
    "people": [
     {
