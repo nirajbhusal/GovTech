@@ -1,0 +1,36 @@
+name: Check selected directory links
+
+on:
+  workflow_dispatch:
+    inputs:
+      office_ids:
+        description: Comma-separated office IDs (1 to 20)
+        type: string
+        required: true
+  schedule:
+    - cron: '17 3 * * 1'
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    if: github.event_name == 'workflow_dispatch' || vars.GOVTECH_MONITOR_IDS != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Record this run's observations
+        env:
+          OFFICE_IDS: ${{ github.event_name == 'schedule' && vars.GOVTECH_MONITOR_IDS || inputs.office_ids }}
+        run: |
+          python3 directory/scripts/monitor_sites.py -- "$OFFICE_IDS" > "$RUNNER_TEMP/links.json"
+          {
+            echo 'Verify any problems manually before changing the directory.'
+            echo
+            echo '```json'
+            cat "$RUNNER_TEMP/links.json"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"

@@ -89,6 +89,19 @@ python3 -m http.server 8000   # then open http://localhost:8000
 - Contacts of 6 area administration offices whose own sites did not open. The district coordination committees of 5 districts, whose sites answer with an error: Arghakhanchi, Bajhang, Kapilvastu, Rukum West, Sunsari.
 - Own-site contacts of 123 local levels: their sites showed a certificate warning, did not open or showed only an old copy. On 170 more, the site opened but leaves out the phone or email, so that part comes from the official list.
 
+## Check selected website links
+
+From `directory/`, preview the exact links first. Remove `--dry-run` to check them.
+
+```sh
+python3 scripts/monitor_sites.py --dry-run kathmandu,pokhara
+python3 -m unittest discover -s scripts -p 'test_monitor_sites.py'
+```
+
+The monitor accepts 1 to 20 office IDs from `data/directory.json`. Only plain HTTPS links on `.gov.np` hosts qualify. Each distinct link gets one request, two seconds apart, with a ten-second socket timeout. The check stops at the response headers and follows no redirects. JSON results include the office ID, link, UTC time, HTTP status when available, and what happened.
+
+In GitHub Actions, run **Check selected directory links** with comma-separated IDs. To opt into weekly checks on Mondays at 03:17 UTC, set the repository variable `GOVTECH_MONITOR_IDS` to those IDs. Remove it to stop scheduled checks. Each run keeps its report in the job summary. A successful job means the check ran. Review individual results and confirm any persistent problem manually before editing a card. No check updates contact details or verification status.
+
 ## Corrections
 
 Officers change often. If a name or number is out of date, open an issue or a pull request with the page on the office's own site that shows the current one.
