@@ -18,11 +18,18 @@
   var cats = [].slice.call(doc.querySelectorAll('#cards .cat'));
   var state = { cat: 'all', view: 'cards' };
 
+  // the text a card or phone row is searched by: what it shows, its extra words, and its numbers as plain digits
+  function searchText(el) {
+    var link = el.querySelector('th a'), card = link ? doc.getElementById(link.getAttribute('href').slice(1)) : el;
+    var tels = [].map.call(el.querySelectorAll('a[href^="tel:"]'), function (a) { return a.getAttribute('href').slice(4); });
+    return norm([el.textContent, (card && card.getAttribute('data-k')) || '', tels.join(' ')].join(' '));
+  }
+
   function matches(el, terms, p, onlyLive) {
     if (state.cat !== 'all' && el.getAttribute('data-cat') !== state.cat) return false;
     if (p && el.getAttribute('data-prov') !== p) return false;
     if (onlyLive && el.getAttribute('data-status') !== 'live') return false;
-    var t = el._t || (el._t = norm(el.textContent + ' ' + (el.getAttribute('data-k') || '')));
+    var t = el._t || (el._t = searchText(el));
     for (var i = 0; i < terms.length; i++) if (t.indexOf(terms[i]) === -1) return false;
     return true;
   }
@@ -34,7 +41,7 @@
     for (i = 0; i < rows.length; i++) { var ok2 = matches(rows[i], terms, p, onlyLive); rows[i].hidden = !ok2; if (ok2) shownRows++; }
     for (i = 0; i < groups.length; i++) groups[i].hidden = !groups[i].querySelector('.card:not([hidden])');
     for (i = 0; i < cats.length; i++) cats[i].hidden = !cats[i].querySelector('.card:not([hidden])');
-    empty.hidden = shown !== 0;
+    empty.hidden = (state.view === 'phones' ? shownRows : shown) !== 0;
     count.textContent = state.view === 'phones'
       ? shownRows + (shownRows === 1 ? ' phone line' : ' phone lines')
       : shown + (shown === 1 ? ' office' : ' offices') + ' of ' + cards.length;
@@ -93,7 +100,8 @@
   try {
     var sp = new URLSearchParams(location.search);
     if (sp.get('q')) q.value = sp.get('q');
-    if (sp.get('level')) setCat(sp.get('level'));
+    var level = sp.get('level');
+    if (chips.some(function (b) { return b.getAttribute('data-cat') === level; })) setCat(level);
     if (sp.get('province')) prov.value = sp.get('province');
     if (sp.get('live') === '1') live.checked = true;
     if (sp.get('view') === 'phones') setView('phones');
