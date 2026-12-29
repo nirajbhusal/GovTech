@@ -35,8 +35,8 @@
    },
    "local": {
     "total": 753,
-    "live": 14,
-    "listed": 739,
+    "live": 15,
+    "listed": 738,
     "unconfirmed": 0
    },
    "office": {
@@ -47,7 +47,7 @@
    }
   },
   "total": 1310,
-  "people": 786,
+  "people": 788,
   "second_read": {
    "district_offices": {
     "pages": 77,
@@ -107,7 +107,7 @@
    "read_on",
    "share_text"
   ],
-  "numbers": 2477,
+  "numbers": 2480,
   "method": "Every contact was copied from the office's own website, opened live on the read date. Offices whose site did not open carry no contact and are marked not confirmed. Local levels, and the offices each ministry links, are listed from official pages named with each entry."
  },
  "offices": [
@@ -37352,19 +37352,24 @@
    "cat": "local",
    "group": "Municipality",
    "name_ne": "खैरहनी नगरपालिका, चितवन",
-   "name_en": "Municipality in Chitwan district",
-   "name_en_source": "translation",
+   "name_en": "Khairahani Nagarpalika",
+   "name_en_source": "site",
    "province": "Bagmati",
    "district": "Chitwan",
-   "website": "http://khairahanimun.gov.np/",
-   "status": "listed",
+   "website": "https://khairahanimun.gov.np/",
+   "status": "live",
    "found_via": "listed on https://ocmcm.bagamati.gov.np/pages/local-level-details/",
-   "address": "",
+   "address": "खैरहनी, चितवन, बागमती प्रदेश, नेपाल",
    "phones": [
     {
      "label": "",
      "number": "056-582006",
      "tel": "056582006"
+    },
+    {
+     "label": "वारूण यन्त्र (दामकल)",
+     "number": "9855082650",
+     "tel": "9855082650"
     }
    ],
    "fax": "",
@@ -37373,19 +37378,113 @@
     {
      "label": "",
      "email": "info@khairahanimun.gov.np"
+    },
+    {
+     "label": "सूचना प्रविधि अधिकृत",
+     "email": "ito.khairahanimun@gmail.com"
+    },
+    {
+     "label": "वडा नं १ को कार्यालय",
+     "email": "Khairahaniward1@gmail.com"
+    },
+    {
+     "label": "वडा नं २ को कार्यालय",
+     "email": "Khairahaniward2@gmail.com"
+    },
+    {
+     "label": "वडा नं ३ को कार्यालय",
+     "email": "khairahani3@gmail.com"
+    },
+    {
+     "label": "वडा नं ४ को कार्यालय",
+     "email": "Khairahaniward4@gmail.com"
+    },
+    {
+     "label": "वडा नं ५ को कार्यालय",
+     "email": "Khairahaniward05@gmail.com"
+    },
+    {
+     "label": "वडा नं ६ को कार्यालय",
+     "email": "Khairahaniward6@gmail.com"
+    },
+    {
+     "label": "वडा नं ७ को कार्यालय",
+     "email": "Khairahaniward7@gmail.com"
+    },
+    {
+     "label": "वडा नं ८ को कार्यालय",
+     "email": "Khairahaniward08@gmail.com"
+    },
+    {
+     "label": "वडा नं ९ को कार्यालय",
+     "email": "Khairahaniward9@gmail.com"
+    },
+    {
+     "label": "वडा नं १० को कार्यालय",
+     "email": "Khairahaniward10@gmail.com"
+    },
+    {
+     "label": "वडा नं ११ को कार्यालय",
+     "email": "Khairahaniward11@gmail.com"
+    },
+    {
+     "label": "वडा नं १२ को कार्यालय",
+     "email": "Khairahaniward12@gmail.com"
+    },
+    {
+     "label": "वडा नं १३ को कार्यालय",
+     "email": "Khairahaniward13@gmail.com"
     }
    ],
-   "people": [],
-   "complaints": [],
+   "people": [
+    {
+     "roles": [
+      "information_officer",
+      "grievance_officer"
+     ],
+     "role_as_written": "सूचना/गुनासो सुन्ने अधिकारी",
+     "name": "दामोदर अधिकारी",
+     "title": "प्रशासकीय अधिकृत (छैटौँ)",
+     "phone": "9845050671",
+     "tel": "9845050671",
+     "email": "info@khairahanimun.gov.np"
+    },
+    {
+     "roles": [
+      "other"
+     ],
+     "role_as_written": "प्रमुख प्रशासकीय अधिकृत",
+     "name": "सुशीला अधिकारी",
+     "title": "",
+     "phone": "9855015111",
+     "tel": "9855015111",
+     "email": "caokhairahani@gmail.com"
+    }
+   ],
+   "complaints": [
+    {
+     "label": "सन्देश / उजुरी",
+     "url": "https://khairahanimun.gov.np/feedback/complaints",
+     "phone": "",
+     "email": ""
+    }
+   ],
    "whatsapp": "",
    "viber": "",
-   "social": {},
-   "latest_date_seen": "",
+   "social": {
+    "facebook": "https://www.facebook.com/khairahanimun",
+    "youtube": "https://www.youtube.com/@khairahanimun"
+   },
+   "latest_date_seen": "२०८३ पौष १४",
    "sources": [
+    "https://khairahanimun.gov.np/",
+    "https://khairahanimun.gov.np/contact-us/",
+    "https://khairahanimun.gov.np/our-team/",
+    "https://khairahanimun.gov.np/list-all-ward/",
     "https://ocmcm.bagamati.gov.np/pages/local-level-details/"
    ],
    "read_on": "2026-12-28",
-   "note": "",
+   "note": "056-582006 comes from the official list, not the office's own site.",
    "keywords": "",
    "formerly": [],
    "second_read": false

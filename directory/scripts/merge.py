@@ -810,6 +810,22 @@ def build():
         if final:
             rec["website"] = final
 
+    # ----- local levels read later on their own site: that read replaces the bare listing. A phone that only the official list
+    #       gives is kept, and the list stays among the sources
+    local_by_id = {o["id"]: o for o in offices if o["cat"] == "local"}
+    for r in load_lines("local/live/*.jsonl"):
+        rec = local_by_id.get(r["id"])
+        if rec is None or not r.get("opened"):
+            continue
+        listed_phones, listed_sources = rec["phones"], rec["sources"]
+        enrich(rec, r)
+        have_tel = {p["tel"] for p in rec["phones"]}
+        kept = [p for p in listed_phones if p["tel"] not in have_tel]
+        if kept:
+            rec["phones"] = kept + rec["phones"]
+            rec["sources"] = rec["sources"] + [u for u in listed_sources if u not in rec["sources"]]
+            rec["note"] = (rec["note"] + " " + ", ".join(p["number"] for p in kept) + " comes from the official list, not the office's own site.").strip()
+
     def add_office(group, name, url, src):
         name, url = clean(name), norm_url(clean(url))
         h = host_of(url)
@@ -1126,7 +1142,7 @@ def finalize(offices):
             "phone": " | ".join((p["label"] + ": " if p["label"] else "") + p["number"] for p in o["phones"][:3]),
             "toll_free": " | ".join((p["label"] + ": " if p["label"] and not re.search(r"टोल\s*-?\s*फ्री|toll", p["label"], re.I) else "") + p["number"] for p in o["toll_free"][:3]),
             "fax": o["fax"], "whatsapp": o["whatsapp"],
-            "email": " | ".join(e["email"] for e in o["emails"][:3]),
+            "email": " | ".join(e["email"] for e in [e for e in o["emails"] if not e["label"].startswith("वडा नं")][:3]),
             "website": o["website"],
             "office_head": who(o, "office_head"), "spokesperson": who(o, "spokesperson"),
             "information_officer": who(o, "information_officer"), "grievance": g,

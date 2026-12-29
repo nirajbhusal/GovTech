@@ -14,8 +14,8 @@ GovTech Nepal is an independent community project. This is not a Government of N
 | Authorities, regulators and services | 23 | 23 | 0 | 0 |
 | Provincial governments | 80 | 77 | 0 | 3 |
 | District offices | 236 | 229 | 7 | 0 |
-| Local governments | 753 | 14 | 739 | 0 |
-| **Total** | **1310** | **444** | **862** | **4** |
+| Local governments | 753 | 15 | 738 | 0 |
+| **Total** | **1310** | **445** | **861** | **4** |
 
 - **Read live**: the office's own site opened on the read date and the contacts were copied from it.
 - **From an official list**: the address, and for many local levels a phone and email, come from an official page that opened: the province portal for provincial ministries, a district office's or district coordination committee's site for that district's offices and local levels, the Bagmati and Koshi lists of local levels, and a ministry's own list or links for departments. The office's own site has not been read yet.

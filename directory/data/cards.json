@@ -27722,18 +27722,18 @@
 "id": "lg-khairahanimun",
 "category": "local",
 "name": "खैरहनी नगरपालिका, चितवन",
-"name_en": "Municipality in Chitwan district",
+"name_en": "Khairahani Nagarpalika",
 "kind": "Municipality",
-"location": "Chitwan, Bagmati Province",
-"location_from": "list",
+"location": "खैरहनी, चितवन, बागमती प्रदेश, नेपाल",
+"location_from": "site",
 "district": "Chitwan",
 "province": "Bagmati",
-"phone": "056-582006",
+"phone": "056-582006 | वारूण यन्त्र (दामकल): 9855082650",
 "toll_free": "",
 "fax": "",
 "whatsapp": "",
-"email": "info@khairahanimun.gov.np",
-"website": "http://khairahanimun.gov.np/",
+"email": "info@khairahanimun.gov.np | ito.khairahanimun@gmail.com",
+"website": "https://khairahanimun.gov.np/",
 "office_head": {
 "name": "",
 "title": "",
@@ -27747,22 +27747,22 @@
 "email": ""
 },
 "information_officer": {
-"name": "",
-"title": "",
-"phone": "",
-"email": ""
+"name": "दामोदर अधिकारी",
+"title": "प्रशासकीय अधिकृत (छैटौँ)",
+"phone": "9845050671",
+"email": "info@khairahanimun.gov.np"
 },
 "grievance": {
-"name": "",
-"title": "",
-"phone": "",
-"email": "",
-"url": ""
+"name": "दामोदर अधिकारी",
+"title": "प्रशासकीय अधिकृत (छैटौँ)",
+"phone": "9845050671",
+"email": "info@khairahanimun.gov.np",
+"url": "https://khairahanimun.gov.np/feedback/complaints"
 },
-"status": "listed",
-"source": "https://ocmcm.bagamati.gov.np/pages/local-level-details/",
+"status": "live",
+"source": "https://khairahanimun.gov.np/",
 "read_on": "2026-12-28",
-"share_text": "खैरहनी नगरपालिका, चितवन (Municipality in Chitwan district)\nठेगाना: Chitwan, Bagmati Province\nफोन: 056-582006\nइमेल: info@khairahanimun.gov.np\nवेबसाइट: http://khairahanimun.gov.np/\nस्रोत: आधिकारिक सूची, २०२६-१२-२८ मा पढिएको। GovTech Nepal निर्देशिका"
+"share_text": "खैरहनी नगरपालिका, चितवन (Khairahani Nagarpalika)\nठेगाना: खैरहनी, चितवन, बागमती प्रदेश, नेपाल\nफोन: 056-582006 | वारूण यन्त्र (दामकल): 9855082650\nइमेल: info@khairahanimun.gov.np | ito.khairahanimun@gmail.com\nवेबसाइट: https://khairahanimun.gov.np/\nसूचना अधिकारी: दामोदर अधिकारी, 9845050671, info@khairahanimun.gov.np\nगुनासो: दामोदर अधिकारी, 9845050671, info@khairahanimun.gov.np, https://khairahanimun.gov.np/feedback/complaints\nस्रोत: कार्यालयको आफ्नै वेबसाइट, २०२६-१२-२८ मा पढिएको। GovTech Nepal निर्देशिका"
 },
 {
 "id": "lg-madimunchitwan",
