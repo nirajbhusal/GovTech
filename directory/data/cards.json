@@ -11760,18 +11760,18 @@
 "id": "bharatpur",
 "category": "local",
 "name": "भरतपुर महानगरपालिका",
-"name_en": "Bharatpur (city government)",
+"name_en": "Bharatpur Metropolitan City",
 "kind": "Metropolitan city",
-"location": "Chitwan, Bagmati Province",
-"location_from": "list",
+"location": "नगर कार्यपालिकाको कार्यालय, भरतपुर, चितवन, बागमती प्रदेश, नेपाल",
+"location_from": "site",
 "district": "Chitwan",
 "province": "Bagmati",
-"phone": "056-525879",
+"phone": "०५६-५१०१६७ | 056-525879",
 "toll_free": "",
 "fax": "",
 "whatsapp": "",
-"email": "bmc@ntc.net.np",
-"website": "http://bharatpurmun.gov.np/",
+"email": "info@bharatpurmun.gov.np",
+"website": "https://bharatpur.gov.np/",
 "office_head": {
 "name": "",
 "title": "",
@@ -11785,22 +11785,22 @@
 "email": ""
 },
 "information_officer": {
-"name": "",
-"title": "",
-"phone": "",
-"email": ""
+"name": "मेनका पण्डित",
+"title": "सूचना अधिकारी",
+"phone": "9855092201",
+"email": "info@bharatpurmun.gov.np"
 },
 "grievance": {
-"name": "",
-"title": "",
-"phone": "",
-"email": "",
+"name": "राजन सापकोटा",
+"title": "गुनासो सुन्ने अधिकारी",
+"phone": "9845088325",
+"email": "gunaso@bharatpurmun.gov.np",
 "url": ""
 },
-"status": "listed",
-"source": "https://ocmcm.bagamati.gov.np/pages/local-level-details/",
+"status": "live",
+"source": "https://bharatpur.gov.np/",
 "read_on": "2026-12-28",
-"share_text": "भरतपुर महानगरपालिका (Bharatpur (city government))\nठेगाना: Chitwan, Bagmati Province\nफोन: 056-525879\nइमेल: bmc@ntc.net.np\nवेबसाइट: http://bharatpurmun.gov.np/\nस्रोत: आधिकारिक सूची, २०२६-१२-२८ मा पढिएको। GovTech Nepal निर्देशिका"
+"share_text": "भरतपुर महानगरपालिका (Bharatpur Metropolitan City)\nठेगाना: नगर कार्यपालिकाको कार्यालय, भरतपुर, चितवन, बागमती प्रदेश, नेपाल\nफोन: ०५६-५१०१६७ | 056-525879\nइमेल: info@bharatpurmun.gov.np\nवेबसाइट: https://bharatpur.gov.np/\nसूचना अधिकारी: मेनका पण्डित, 9855092201, info@bharatpurmun.gov.np\nगुनासो: राजन सापकोटा, 9845088325, gunaso@bharatpurmun.gov.np\nस्रोत: कार्यालयको आफ्नै वेबसाइट, २०२६-१२-२८ मा पढिएको। GovTech Nepal निर्देशिका"
 },
 {
 "id": "biratnagar",
@@ -27676,18 +27676,18 @@
 "id": "lg-kalikamunchitwan",
 "category": "local",
 "name": "कालिका नगरपालिका, चितवन",
-"name_en": "Municipality in Chitwan district",
+"name_en": "Kalika Municipality",
 "kind": "Municipality",
-"location": "Chitwan, Bagmati Province",
-"location_from": "list",
+"location": "रेडक्रसग्राम, चितवन, बागमती प्रदेश, नेपाल",
+"location_from": "site",
 "district": "Chitwan",
 "province": "Bagmati",
-"phone": "56413127",
+"phone": "056413136 | 056413127",
 "toll_free": "",
 "fax": "",
 "whatsapp": "",
-"email": "kalikanagarpalika@gmail.com",
-"website": "http://kalikamunchitwan.gov.np/",
+"email": "info@kalikamunchitwan.gov.np | kalikanagarpalika@gmail.com",
+"website": "https://kalikamunchitwan.gov.np/",
 "office_head": {
 "name": "",
 "title": "",
@@ -27695,28 +27695,28 @@
 "email": ""
 },
 "spokesperson": {
-"name": "",
-"title": "",
-"phone": "",
+"name": "लक्ष्मण पौडेल",
+"title": "नगर प्रवक्ता",
+"phone": "9855082660",
 "email": ""
 },
 "information_officer": {
-"name": "",
-"title": "",
-"phone": "",
-"email": ""
+"name": "ई. राजेश कोईराला",
+"title": "ईन्जिनियर",
+"phone": "9855061775",
+"email": "arkoirala@gmail.com"
 },
 "grievance": {
-"name": "",
-"title": "",
-"phone": "",
-"email": "",
+"name": "ई. राजेश कोईराला",
+"title": "ईन्जिनियर",
+"phone": "9855061775",
+"email": "arkoirala@gmail.com",
 "url": ""
 },
-"status": "listed",
-"source": "https://ocmcm.bagamati.gov.np/pages/local-level-details/",
+"status": "live",
+"source": "https://kalikamunchitwan.gov.np/",
 "read_on": "2026-12-28",
-"share_text": "कालिका नगरपालिका, चितवन (Municipality in Chitwan district)\nठेगाना: Chitwan, Bagmati Province\nफोन: 56413127\nइमेल: kalikanagarpalika@gmail.com\nवेबसाइट: http://kalikamunchitwan.gov.np/\nस्रोत: आधिकारिक सूची, २०२६-१२-२८ मा पढिएको। GovTech Nepal निर्देशिका"
+"share_text": "कालिका नगरपालिका, चितवन (Kalika Municipality)\nठेगाना: रेडक्रसग्राम, चितवन, बागमती प्रदेश, नेपाल\nफोन: 056413136 | 056413127\nइमेल: info@kalikamunchitwan.gov.np | kalikanagarpalika@gmail.com\nवेबसाइट: https://kalikamunchitwan.gov.np/\nप्रवक्ता: लक्ष्मण पौडेल, 9855082660\nसूचना अधिकारी: ई. राजेश कोईराला, 9855061775, arkoirala@gmail.com\nगुनासो: ई. राजेश कोईराला, 9855061775, arkoirala@gmail.com\nस्रोत: कार्यालयको आफ्नै वेबसाइट, २०२६-१२-२८ मा पढिएको। GovTech Nepal निर्देशिका"
 },
 {
 "id": "lg-khairahanimun",
@@ -27770,16 +27770,16 @@
 "name": "माडी नगरपालिका, चितवन",
 "name_en": "Municipality in Chitwan district",
 "kind": "Municipality",
-"location": "Chitwan, Bagmati Province",
-"location_from": "list",
+"location": "बसन्तपुर, चितवन",
+"location_from": "site",
 "district": "Chitwan",
 "province": "Bagmati",
-"phone": "056-501041",
+"phone": "9855050306 | 9855049306 | 9855048306",
 "toll_free": "",
 "fax": "",
 "whatsapp": "",
 "email": "dms.maddimun@gmail.com",
-"website": "http://madimunchitwan.gov.np/",
+"website": "https://madimunchitwan.gov.np/",
 "office_head": {
 "name": "",
 "title": "",
@@ -27805,27 +27805,27 @@
 "email": "",
 "url": ""
 },
-"status": "listed",
-"source": "https://ocmcm.bagamati.gov.np/pages/local-level-details/",
+"status": "live",
+"source": "https://madimunchitwan.gov.np/",
 "read_on": "2026-12-28",
-"share_text": "माडी नगरपालिका, चितवन (Municipality in Chitwan district)\nठेगाना: Chitwan, Bagmati Province\nफोन: 056-501041\nइमेल: dms.maddimun@gmail.com\nवेबसाइट: http://madimunchitwan.gov.np/\nस्रोत: आधिकारिक सूची, २०२६-१२-२८ मा पढिएको। GovTech Nepal निर्देशिका"
+"share_text": "माडी नगरपालिका, चितवन (Municipality in Chitwan district)\nठेगाना: बसन्तपुर, चितवन\nफोन: 9855050306 | 9855049306 | 9855048306\nइमेल: dms.maddimun@gmail.com\nवेबसाइट: https://madimunchitwan.gov.np/\nस्रोत: कार्यालयको आफ्नै वेबसाइट, २०२६-१२-२८ मा पढिएको। GovTech Nepal निर्देशिका"
 },
 {
 "id": "lg-ratnanagarmun",
 "category": "local",
 "name": "रत्ननगर नगरपालिका, चितवन",
-"name_en": "Municipality in Chitwan district",
+"name_en": "Ratnanagar Nagarpalika",
 "kind": "Municipality",
-"location": "Chitwan, Bagmati Province",
-"location_from": "list",
+"location": "बकुलहर, चितवन, बागमती प्रदेश, नेपाल",
+"location_from": "site",
 "district": "Chitwan",
 "province": "Bagmati",
 "phone": "056-560529",
 "toll_free": "",
 "fax": "",
 "whatsapp": "",
-"email": "info@ratnanagarmun.gov.np",
-"website": "http://ratnanagarmun.gov.np/",
+"email": "ratna.municipal@gmail.com | info@ratnanagarmun.gov.np",
+"website": "https://ratnanagarmun.gov.np/",
 "office_head": {
 "name": "",
 "title": "",
@@ -27839,10 +27839,10 @@
 "email": ""
 },
 "information_officer": {
-"name": "",
-"title": "",
-"phone": "",
-"email": ""
+"name": "सविता अर्याल",
+"title": "सूचना अधिकारी",
+"phone": "9855092202",
+"email": "sabitaaryal234@gmail.com"
 },
 "grievance": {
 "name": "",
@@ -27851,27 +27851,27 @@
 "email": "",
 "url": ""
 },
-"status": "listed",
-"source": "https://ocmcm.bagamati.gov.np/pages/local-level-details/",
+"status": "live",
+"source": "https://ratnanagarmun.gov.np/",
 "read_on": "2026-12-28",
-"share_text": "रत्ननगर नगरपालिका, चितवन (Municipality in Chitwan district)\nठेगाना: Chitwan, Bagmati Province\nफोन: 056-560529\nइमेल: info@ratnanagarmun.gov.np\nवेबसाइट: http://ratnanagarmun.gov.np/\nस्रोत: आधिकारिक सूची, २०२६-१२-२८ मा पढिएको। GovTech Nepal निर्देशिका"
+"share_text": "रत्ननगर नगरपालिका, चितवन (Ratnanagar Nagarpalika)\nठेगाना: बकुलहर, चितवन, बागमती प्रदेश, नेपाल\nफोन: 056-560529\nइमेल: ratna.municipal@gmail.com | info@ratnanagarmun.gov.np\nवेबसाइट: https://ratnanagarmun.gov.np/\nसूचना अधिकारी: सविता अर्याल, 9855092202, sabitaaryal234@gmail.com\nस्रोत: कार्यालयको आफ्नै वेबसाइट, २०२६-१२-२८ मा पढिएको। GovTech Nepal निर्देशिका"
 },
 {
 "id": "lg-raptimun",
 "category": "local",
 "name": "राप्ती नगरपालिका, चितवन",
-"name_en": "Municipality in Chitwan district",
+"name_en": "Rapti Nagarpalika",
 "kind": "Municipality",
-"location": "Chitwan, Bagmati Province",
-"location_from": "list",
+"location": "भण्डारा-०५, चितवन",
+"location_from": "site",
 "district": "Chitwan",
 "province": "Bagmati",
 "phone": "056-550015",
 "toll_free": "",
 "fax": "",
 "whatsapp": "",
-"email": "contact@raptimun.gov.np",
-"website": "http://raptimun.gov.np/",
+"email": "rraptimunicipality42@gmail.com",
+"website": "https://raptimun.gov.np/",
 "office_head": {
 "name": "",
 "title": "",
@@ -27897,10 +27897,10 @@
 "email": "",
 "url": ""
 },
-"status": "listed",
-"source": "https://ocmcm.bagamati.gov.np/pages/local-level-details/",
+"status": "live",
+"source": "https://raptimun.gov.np/",
 "read_on": "2026-12-28",
-"share_text": "राप्ती नगरपालिका, चितवन (Municipality in Chitwan district)\nठेगाना: Chitwan, Bagmati Province\nफोन: 056-550015\nइमेल: contact@raptimun.gov.np\nवेबसाइट: http://raptimun.gov.np/\nस्रोत: आधिकारिक सूची, २०२६-१२-२८ मा पढिएको। GovTech Nepal निर्देशिका"
+"share_text": "राप्ती नगरपालिका, चितवन (Rapti Nagarpalika)\nठेगाना: भण्डारा-०५, चितवन\nफोन: 056-550015\nइमेल: rraptimunicipality42@gmail.com\nवेबसाइट: https://raptimun.gov.np/\nस्रोत: कार्यालयको आफ्नै वेबसाइट, २०२६-१२-२८ मा पढिएको। GovTech Nepal निर्देशिका"
 },
 {
 "id": "lg-ichchhakamanamun",
@@ -27908,16 +27908,16 @@
 "name": "इच्छाकामना गाउँपालिका, चितवन",
 "name_en": "Rural municipality in Chitwan district",
 "kind": "Rural municipality",
-"location": "Chitwan, Bagmati Province",
-"location_from": "list",
+"location": "कुरिनटार, चितवन",
+"location_from": "site",
 "district": "Chitwan",
 "province": "Bagmati",
-"phone": "056-410111",
+"phone": "056-410111 | 056-410122",
 "toll_free": "",
 "fax": "",
 "whatsapp": "",
-"email": "ichchhakamanaruralmun@gmail.com",
-"website": "http://ichchhakamanamun.gov.np/",
+"email": "info@ichchhakamanamun.gov.np",
+"website": "https://ichchhakamanamun.gov.np/",
 "office_head": {
 "name": "",
 "title": "",
@@ -27925,16 +27925,16 @@
 "email": ""
 },
 "spokesperson": {
-"name": "",
-"title": "",
-"phone": "",
+"name": "नर बहादुर नेपाल",
+"title": "प्रवक्ता",
+"phone": "9855058604",
 "email": ""
 },
 "information_officer": {
-"name": "",
-"title": "",
-"phone": "",
-"email": ""
+"name": "बासु पण्डित",
+"title": "वरिष्ठ शाखा अधिकृत",
+"phone": "9841002186",
+"email": "ichchha.suchanadhikari@gmail.com"
 },
 "grievance": {
 "name": "",
@@ -27943,10 +27943,10 @@
 "email": "",
 "url": ""
 },
-"status": "listed",
-"source": "https://ocmcm.bagamati.gov.np/pages/local-level-details/",
+"status": "live",
+"source": "https://ichchhakamanamun.gov.np/",
 "read_on": "2026-12-28",
-"share_text": "इच्छाकामना गाउँपालिका, चितवन (Rural municipality in Chitwan district)\nठेगाना: Chitwan, Bagmati Province\nफोन: 056-410111\nइमेल: ichchhakamanaruralmun@gmail.com\nवेबसाइट: http://ichchhakamanamun.gov.np/\nस्रोत: आधिकारिक सूची, २०२६-१२-२८ मा पढिएको। GovTech Nepal निर्देशिका"
+"share_text": "इच्छाकामना गाउँपालिका, चितवन (Rural municipality in Chitwan district)\nठेगाना: कुरिनटार, चितवन\nफोन: 056-410111 | 056-410122\nइमेल: info@ichchhakamanamun.gov.np\nवेबसाइट: https://ichchhakamanamun.gov.np/\nप्रवक्ता: नर बहादुर नेपाल, 9855058604\nसूचना अधिकारी: बासु पण्डित, 9841002186, ichchha.suchanadhikari@gmail.com\nस्रोत: कार्यालयको आफ्नै वेबसाइट, २०२६-१२-२८ मा पढिएको। GovTech Nepal निर्देशिका"
 },
 {
 "id": "lg-arjundharamun",

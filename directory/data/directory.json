@@ -35,8 +35,8 @@
    },
    "local": {
     "total": 753,
-    "live": 15,
-    "listed": 738,
+    "live": 21,
+    "listed": 732,
     "unconfirmed": 0
    },
    "office": {
@@ -47,7 +47,7 @@
    }
   },
   "total": 1310,
-  "people": 788,
+  "people": 799,
   "second_read": {
    "district_offices": {
     "pages": 77,
@@ -107,7 +107,7 @@
    "read_on",
    "share_text"
   ],
-  "numbers": 2480,
+  "numbers": 2496,
   "method": "Every contact was copied from the office's own website, opened live on the read date. Offices whose site did not open carry no contact and are marked not confirmed. Local levels, and the offices each ministry links, are listed from official pages named with each entry."
  },
  "offices": [
@@ -21992,15 +21992,20 @@
    "cat": "local",
    "group": "Metropolitan city",
    "name_ne": "भरतपुर महानगरपालिका",
-   "name_en": "Bharatpur (city government)",
-   "name_en_source": "translation",
+   "name_en": "Bharatpur Metropolitan City",
+   "name_en_source": "site",
    "province": "Bagmati",
    "district": "Chitwan",
-   "website": "http://bharatpurmun.gov.np/",
-   "status": "listed",
+   "website": "https://bharatpur.gov.np/",
+   "status": "live",
    "found_via": "listed on https://ocmcm.bagamati.gov.np/pages/local-level-details/",
-   "address": "",
+   "address": "नगर कार्यपालिकाको कार्यालय, भरतपुर, चितवन, बागमती प्रदेश, नेपाल",
    "phones": [
+    {
+     "label": "",
+     "number": "०५६-५१०१६७",
+     "tel": "056510167"
+    },
     {
      "label": "",
      "number": "056-525879",
@@ -22012,20 +22017,59 @@
    "emails": [
     {
      "label": "",
-     "email": "bmc@ntc.net.np"
+     "email": "info@bharatpurmun.gov.np"
     }
    ],
-   "people": [],
+   "people": [
+    {
+     "roles": [
+      "information_officer"
+     ],
+     "role_as_written": "सूचना अधिकारी",
+     "name": "मेनका पण्डित",
+     "title": "",
+     "phone": "9855092201",
+     "tel": "9855092201",
+     "email": "info@bharatpurmun.gov.np"
+    },
+    {
+     "roles": [
+      "grievance_officer"
+     ],
+     "role_as_written": "गुनासो सुन्ने अधिकारी",
+     "name": "राजन सापकोटा",
+     "title": "",
+     "phone": "9845088325",
+     "tel": "9845088325",
+     "email": "gunaso@bharatpurmun.gov.np"
+    },
+    {
+     "roles": [
+      "other"
+     ],
+     "role_as_written": "प्रमुख प्रशासकीय अधिकृत",
+     "name": "बीरेन्द्रदेव भारती",
+     "title": "",
+     "phone": "",
+     "tel": "",
+     "email": "info@bharatpurmun.gov.np"
+    }
+   ],
    "complaints": [],
    "whatsapp": "",
    "viber": "",
-   "social": {},
+   "social": {
+    "facebook": "https://www.facebook.com/Bharatpurmetro/",
+    "x": "https://x.com/Bharatpurmetro",
+    "youtube": "https://www.youtube.com/@bharatpurmetro"
+   },
    "latest_date_seen": "",
    "sources": [
+    "https://bharatpur.gov.np/",
     "https://ocmcm.bagamati.gov.np/pages/local-level-details/"
    ],
    "read_on": "2026-12-28",
-   "note": "",
+   "note": "The office's site is now bharatpur.gov.np; the older address did not open. 056-525879 comes from the official list, not the office's own site.",
    "keywords": "",
    "formerly": [],
    "second_read": false
@@ -37309,19 +37353,24 @@
    "cat": "local",
    "group": "Municipality",
    "name_ne": "कालिका नगरपालिका, चितवन",
-   "name_en": "Municipality in Chitwan district",
-   "name_en_source": "translation",
+   "name_en": "Kalika Municipality",
+   "name_en_source": "site",
    "province": "Bagmati",
    "district": "Chitwan",
-   "website": "http://kalikamunchitwan.gov.np/",
-   "status": "listed",
+   "website": "https://kalikamunchitwan.gov.np/",
+   "status": "live",
    "found_via": "listed on https://ocmcm.bagamati.gov.np/pages/local-level-details/",
-   "address": "",
+   "address": "रेडक्रसग्राम, चितवन, बागमती प्रदेश, नेपाल",
    "phones": [
     {
      "label": "",
-     "number": "56413127",
-     "tel": ""
+     "number": "056413136",
+     "tel": "056413136"
+    },
+    {
+     "label": "",
+     "number": "056413127",
+     "tel": "056413127"
     }
    ],
    "fax": "",
@@ -37329,17 +37378,62 @@
    "emails": [
     {
      "label": "",
+     "email": "info@kalikamunchitwan.gov.np"
+    },
+    {
+     "label": "",
      "email": "kalikanagarpalika@gmail.com"
     }
    ],
-   "people": [],
+   "people": [
+    {
+     "roles": [
+      "spokesperson"
+     ],
+     "role_as_written": "नगर प्रवक्ता",
+     "name": "लक्ष्मण पौडेल",
+     "title": "",
+     "phone": "9855082660",
+     "tel": "9855082660",
+     "email": ""
+    },
+    {
+     "roles": [
+      "information_officer",
+      "grievance_officer"
+     ],
+     "role_as_written": "सूचना/गुनासो सुन्ने अधिकारी",
+     "name": "ई. राजेश कोईराला",
+     "title": "ईन्जिनियर",
+     "phone": "9855061775",
+     "tel": "9855061775",
+     "email": "arkoirala@gmail.com"
+    },
+    {
+     "roles": [
+      "other"
+     ],
+     "role_as_written": "प्रमुख प्रशासकीय अधिकृत",
+     "name": "किरण थापा",
+     "title": "",
+     "phone": "9855019111",
+     "tel": "9855019111",
+     "email": "kiran.thapa@nepal.gov.np"
+    }
+   ],
    "complaints": [],
    "whatsapp": "",
    "viber": "",
-   "social": {},
+   "social": {
+    "facebook": "https://www.facebook.com/kalika.municipality.1",
+    "x": "https://x.com/KanapaChitwan",
+    "youtube": "https://www.youtube.com/channel/UC5FMQhCTDfoBOodc6AY2bsA"
+   },
    "latest_date_seen": "",
    "sources": [
-    "https://ocmcm.bagamati.gov.np/pages/local-level-details/"
+    "https://kalikamunchitwan.gov.np/",
+    "https://kalikamunchitwan.gov.np/contact-us/",
+    "https://kalikamunchitwan.gov.np/list-all-ward"
    ],
    "read_on": "2026-12-28",
    "note": "",
@@ -37498,11 +37592,26 @@
    "name_en_source": "translation",
    "province": "Bagmati",
    "district": "Chitwan",
-   "website": "http://madimunchitwan.gov.np/",
-   "status": "listed",
+   "website": "https://madimunchitwan.gov.np/",
+   "status": "live",
    "found_via": "listed on https://ocmcm.bagamati.gov.np/pages/local-level-details/",
-   "address": "",
+   "address": "बसन्तपुर, चितवन",
    "phones": [
+    {
+     "label": "",
+     "number": "9855050306",
+     "tel": "9855050306"
+    },
+    {
+     "label": "",
+     "number": "9855049306",
+     "tel": "9855049306"
+    },
+    {
+     "label": "",
+     "number": "9855048306",
+     "tel": "9855048306"
+    },
     {
      "label": "",
      "number": "056-501041",
@@ -37524,10 +37633,13 @@
    "social": {},
    "latest_date_seen": "",
    "sources": [
+    "https://madimunchitwan.gov.np/",
+    "https://madimunchitwan.gov.np/our-team/",
+    "https://madimunchitwan.gov.np/list-all-ward",
     "https://ocmcm.bagamati.gov.np/pages/local-level-details/"
    ],
    "read_on": "2026-12-28",
-   "note": "",
+   "note": "056-501041 comes from the official list, not the office's own site.",
    "keywords": "",
    "formerly": [],
    "second_read": false
@@ -37537,14 +37649,14 @@
    "cat": "local",
    "group": "Municipality",
    "name_ne": "रत्ननगर नगरपालिका, चितवन",
-   "name_en": "Municipality in Chitwan district",
-   "name_en_source": "translation",
+   "name_en": "Ratnanagar Nagarpalika",
+   "name_en_source": "site",
    "province": "Bagmati",
    "district": "Chitwan",
-   "website": "http://ratnanagarmun.gov.np/",
-   "status": "listed",
+   "website": "https://ratnanagarmun.gov.np/",
+   "status": "live",
    "found_via": "listed on https://ocmcm.bagamati.gov.np/pages/local-level-details/",
-   "address": "",
+   "address": "बकुलहर, चितवन, बागमती प्रदेश, नेपाल",
    "phones": [
     {
      "label": "",
@@ -37557,20 +37669,116 @@
    "emails": [
     {
      "label": "",
+     "email": "ratna.municipal@gmail.com"
+    },
+    {
+     "label": "",
      "email": "info@ratnanagarmun.gov.np"
+    },
+    {
+     "label": "वडा नं १ को कार्यालय",
+     "email": "ratnanagarward1@gmail.com"
+    },
+    {
+     "label": "वडा नं २ को कार्यालय",
+     "email": "ratnanagarward2@gmail.com"
+    },
+    {
+     "label": "वडा नं ३ को कार्यालय",
+     "email": "ratnanagarward3office@gmail.com"
+    },
+    {
+     "label": "वडा नं ४ को कार्यालय",
+     "email": "ratnanagarward4@gmail.com"
+    },
+    {
+     "label": "वडा नं ५ को कार्यालय",
+     "email": "ratnanagarward5@gmail.com"
+    },
+    {
+     "label": "वडा नं ६ को कार्यालय",
+     "email": "ratnanagarward6@gmail.com"
+    },
+    {
+     "label": "वडा नं ७ को कार्यालय",
+     "email": "ratnanagarward7@gmail.com"
+    },
+    {
+     "label": "वडा नं ८ को कार्यालय",
+     "email": "ratnanagarnagarpalikawardno8@gmail.com"
+    },
+    {
+     "label": "वडा नं ९ को कार्यालय",
+     "email": "ratnanagarward9@gmail.com"
+    },
+    {
+     "label": "वडा नं १० को कार्यालय",
+     "email": "ratnanagar10@gmail.com"
+    },
+    {
+     "label": "वडा नं ११ को कार्यालय",
+     "email": "ratnanagarward11@gmail.com"
+    },
+    {
+     "label": "वडा नं १२ को कार्यालय",
+     "email": "ratnanagarward12@gmail.com"
+    },
+    {
+     "label": "वडा नं १३ को कार्यालय",
+     "email": "ranapaward13@gmail.com"
+    },
+    {
+     "label": "वडा नं १४ को कार्यालय",
+     "email": "wardoffice14@gmail.com"
+    },
+    {
+     "label": "वडा नं १५ को कार्यालय",
+     "email": "ratnanagarward15@gmail.com"
+    },
+    {
+     "label": "वडा नं १६ को कार्यालय",
+     "email": "ratnanagarward16@gmail.com"
     }
    ],
-   "people": [],
+   "people": [
+    {
+     "roles": [
+      "information_officer"
+     ],
+     "role_as_written": "सूचना अधिकारी",
+     "name": "सविता अर्याल",
+     "title": "",
+     "phone": "9855092202",
+     "tel": "9855092202",
+     "email": "sabitaaryal234@gmail.com"
+    },
+    {
+     "roles": [
+      "other"
+     ],
+     "role_as_written": "प्रमुख प्रशासकीय अधिकृत",
+     "name": "टेकराज भट्टराई",
+     "title": "",
+     "phone": "9855014111",
+     "tel": "9855014111",
+     "email": ""
+    }
+   ],
    "complaints": [],
    "whatsapp": "",
    "viber": "",
-   "social": {},
+   "social": {
+    "facebook": "https://www.facebook.com/helloratnanagar"
+   },
    "latest_date_seen": "",
    "sources": [
+    "https://ratnanagarmun.gov.np/",
+    "https://ratnanagarmun.gov.np/contact-us/",
+    "https://ratnanagarmun.gov.np/list-all-ward",
     "https://ocmcm.bagamati.gov.np/pages/local-level-details/"
    ],
    "read_on": "2026-12-28",
-   "note": "",
+   "note": "056-560529 comes from the official list, not the office's own site.",
    "keywords": "",
    "formerly": [],
    "second_read": false
@@ -37580,14 +37788,14 @@
    "cat": "local",
    "group": "Municipality",
    "name_ne": "राप्ती नगरपालिका, चितवन",
-   "name_en": "Municipality in Chitwan district",
-   "name_en_source": "translation",
+   "name_en": "Rapti Nagarpalika",
+   "name_en_source": "site",
    "province": "Bagmati",
    "district": "Chitwan",
-   "website": "http://raptimun.gov.np/",
-   "status": "listed",
+   "website": "https://raptimun.gov.np/",
+   "status": "live",
    "found_via": "listed on https://ocmcm.bagamati.gov.np/pages/local-level-details/",
-   "address": "",
+   "address": "भण्डारा-०५, चितवन",
    "phones": [
     {
      "label": "",
@@ -37600,20 +37808,26 @@
    "emails": [
     {
      "label": "",
-     "email": "contact@raptimun.gov.np"
+     "email": "rraptimunicipality42@gmail.com"
     }
    ],
    "people": [],
    "complaints": [],
    "whatsapp": "",
    "viber": "",
-   "social": {},
+   "social": {
+    "facebook": "https://www.facebook.com/share/1EWhKA5r9w/"
+   },
    "latest_date_seen": "",
    "sources": [
+    "https://raptimun.gov.np/",
+    "https://raptimun.gov.np/contact-us/",
+    "https://raptimun.gov.np/our-team/",
+    "https://raptimun.gov.np/list-all-ward",
     "https://ocmcm.bagamati.gov.np/pages/local-level-details/"
    ],
    "read_on": "2026-12-28",
-   "note": "",
+   "note": "056-550015 comes from the official list, not the office's own site.",
    "keywords": "",
    "formerly": [],
    "second_read": false
@@ -37627,15 +37841,20 @@
    "name_en_source": "translation",
    "province": "Bagmati",
    "district": "Chitwan",
-   "website": "http://ichchhakamanamun.gov.np/",
-   "status": "listed",
+   "website": "https://ichchhakamanamun.gov.np/",
+   "status": "live",
    "found_via": "listed on https://ocmcm.bagamati.gov.np/pages/local-level-details/",
-   "address": "",
+   "address": "कुरिनटार, चितवन",
    "phones": [
     {
      "label": "",
      "number": "056-410111",
      "tel": "056410111"
+    },
+    {
+     "label": "",
+     "number": "056-410122",
+     "tel": "056410122"
     }
    ],
    "fax": "",
@@ -37643,17 +37862,82 @@
    "emails": [
     {
      "label": "",
-     "email": "ichchhakamanaruralmun@gmail.com"
+     "email": "info@ichchhakamanamun.gov.np"
+    },
+    {
+     "label": "वडा नं १ को कार्यालय",
+     "email": "ward1ichchhakamana@gmail.com"
+    },
+    {
+     "label": "वडा नं २ को कार्यालय",
+     "email": "ward2ichchhakamana@gmail.com"
+    },
+    {
+     "label": "वडा नं ३ को कार्यालय",
+     "email": "ichchhakamanaruralmun3@gmail.com"
+    },
+    {
+     "label": "वडा नं ४ को कार्यालय",
+     "email": "ward4ichchhakamana@gmail.com"
+    },
+    {
+     "label": "वडा नं ५ को कार्यालय",
+     "email": "ichchhakamanaruralmun5@gmail.com"
+    },
+    {
+     "label": "वडा नं ६ को कार्यालय",
+     "email": "ichchhakamana6@gmail.com"
+    },
+    {
+     "label": "वडा नं ७ को कार्यालय",
+     "email": "ichchhakamanaward7@gmail.com"
     }
    ],
-   "people": [],
+   "people": [
+    {
+     "roles": [
+      "spokesperson"
+     ],
+     "role_as_written": "प्रवक्ता",
+     "name": "नर बहादुर नेपाल",
+     "title": "",
+     "phone": "9855058604",
+     "tel": "9855058604",
+     "email": ""
+    },
+    {
+     "roles": [
+      "information_officer"
+     ],
+     "role_as_written": "सूचना अधिकारी",
+     "name": "बासु पण्डित",
+     "title": "वरिष्ठ शाखा अधिकृत",
+     "phone": "9841002186",
+     "tel": "9841002186",
+     "email": "ichchha.suchanadhikari@gmail.com"
+    },
+    {
+     "roles": [
+      "other"
+     ],
+     "role_as_written": "प्रमुख प्रशासकीय अधिकृत",
+     "name": "लोक राज खत्री",
+     "title": "",
+     "phone": "9855050999",
+     "tel": "9855050999",
+     "email": ""
+    }
+   ],
    "complaints": [],
    "whatsapp": "",
    "viber": "",
-   "social": {},
+   "social": {
+    "facebook": "https://www.facebook.com/ichchhakamanarm"
+   },
    "latest_date_seen": "",
    "sources": [
-    "https://ocmcm.bagamati.gov.np/pages/local-level-details/"
+    "https://ichchhakamanamun.gov.np/",
+    "https://ichchhakamanamun.gov.np/list-all-ward"
    ],
    "read_on": "2026-12-28",
    "note": "",

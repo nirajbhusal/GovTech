@@ -818,11 +818,16 @@ def build():
         if rec is None or not r.get("opened"):
             continue
         listed_phones, listed_sources = rec["phones"], rec["sources"]
+        rec["website"] = norm_url(r["website"])  # the address that opened; the listed one can be older
         enrich(rec, r)
-        have_tel = {p["tel"] for p in rec["phones"]}
-        kept = [p for p in listed_phones if p["tel"] not in have_tel]
+        rec["note"] = (rec["note"] + " " + clean(r.get("note"))).strip()
+        def digits(p):  # the lists sometimes drop the first 0 of the area code
+            return re.sub(r"\D", "", p["number"].translate(DEV)).lstrip("0")
+
+        have = {digits(p) for p in rec["phones"]}
+        kept = [p for p in listed_phones if digits(p) not in have]
         if kept:
-            rec["phones"] = kept + rec["phones"]
+            rec["phones"] = rec["phones"] + kept
             rec["sources"] = rec["sources"] + [u for u in listed_sources if u not in rec["sources"]]
             rec["note"] = (rec["note"] + " " + ", ".join(p["number"] for p in kept) + " comes from the official list, not the office's own site.").strip()
 

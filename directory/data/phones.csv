@@ -1185,7 +1185,10 @@ kathmandu,काठमाडौं महानगरपालिका,Kathmand
 pokhara,पोखरा महानगरपालिका,Pokhara Metropolitan,local,Gandaki,"सूचना अधिकारी, उपसचिव नवौं तह: कृष्ण प्रसाद तिवारी",9856003045,officer,2026-12-28
 pokhara,पोखरा महानगरपालिका,Pokhara Metropolitan,local,Gandaki,प्रमुख प्रशासकीय अधिकृत: राजन पौडेल,9856007111,officer,2026-12-28
 lalitpur,ललितपुर महानगरपालिका,Lalitpur (city government),local,Bagmati,,15522563,office,2026-12-28
-bharatpur,भरतपुर महानगरपालिका,Bharatpur (city government),local,Bagmati,,056-525879,office,2026-12-28
+bharatpur,भरतपुर महानगरपालिका,Bharatpur Metropolitan City,local,Bagmati,,०५६-५१०१६७,office,2026-12-28
+bharatpur,भरतपुर महानगरपालिका,Bharatpur Metropolitan City,local,Bagmati,,056-525879,office,2026-12-28
+bharatpur,भरतपुर महानगरपालिका,Bharatpur Metropolitan City,local,Bagmati,सूचना अधिकारी: मेनका पण्डित,9855092201,officer,2026-12-28
+bharatpur,भरतपुर महानगरपालिका,Bharatpur Metropolitan City,local,Bagmati,गुनासो सुन्ने अधिकारी: राजन सापकोटा,9845088325,officer,2026-12-28
 biratnagar,विराटनगर महानगरपालिका नगर कार्यपालिकाको कार्यालय,Biratnagar Metropolitan,local,Koshi,,"०२१-५७७३८८, ५९०३२१, ५१३५२५, ५१४०७०",office,2026-12-28
 biratnagar,विराटनगर महानगरपालिका नगर कार्यपालिकाको कार्यालय,Biratnagar Metropolitan,local,Koshi,प्रवक्ता: सन्तोष न्यौपाने,9842175234,officer,2026-12-28
 biratnagar,विराटनगर महानगरपालिका नगर कार्यपालिकाको कार्यालय,Biratnagar Metropolitan,local,Koshi,सूचना अधिकारी: अर्जुन थपलिया,9852081048,officer,2026-12-28
@@ -1556,15 +1559,28 @@ lg-bhimphedimun,"भिमफेदी गाउँपालिका, मकव
 lg-makawanpurgadhimun,"मकवानपुरगढी गाउँपालिका, मकवानपुर",Rural municipality in Makwanpur district,local,Bagmati,,9855088966,office,2026-12-28
 lg-manaharimun,"मनहरी गाउँपालिका, मकवानपुर",Rural municipality in Makwanpur district,local,Bagmati,,057-419303,office,2026-12-28
 lg-raksirangmun,"राक्सिराङ्ग गाउँपालिका, मकवानपुर",Rural municipality in Makwanpur district,local,Bagmati,,9855077601,office,2026-12-28
-lg-kalikamunchitwan,"कालिका नगरपालिका, चितवन",Municipality in Chitwan district,local,Bagmati,,56413127,office,2026-12-28
+lg-kalikamunchitwan,"कालिका नगरपालिका, चितवन",Kalika Municipality,local,Bagmati,,056413136,office,2026-12-28
+lg-kalikamunchitwan,"कालिका नगरपालिका, चितवन",Kalika Municipality,local,Bagmati,,056413127,office,2026-12-28
+lg-kalikamunchitwan,"कालिका नगरपालिका, चितवन",Kalika Municipality,local,Bagmati,नगर प्रवक्ता: लक्ष्मण पौडेल,9855082660,officer,2026-12-28
+lg-kalikamunchitwan,"कालिका नगरपालिका, चितवन",Kalika Municipality,local,Bagmati,सूचना/गुनासो सुन्ने अधिकारी: ई. राजेश कोईराला,9855061775,officer,2026-12-28
+lg-kalikamunchitwan,"कालिका नगरपालिका, चितवन",Kalika Municipality,local,Bagmati,प्रमुख प्रशासकीय अधिकृत: किरण थापा,9855019111,officer,2026-12-28
 lg-khairahanimun,"खैरहनी नगरपालिका, चितवन",Khairahani Nagarpalika,local,Bagmati,,056-582006,office,2026-12-28
 lg-khairahanimun,"खैरहनी नगरपालिका, चितवन",Khairahani Nagarpalika,local,Bagmati,वारूण यन्त्र (दामकल),9855082650,office,2026-12-28
 lg-khairahanimun,"खैरहनी नगरपालिका, चितवन",Khairahani Nagarpalika,local,Bagmati,सूचना/गुनासो सुन्ने अधिकारी: दामोदर अधिकारी,9845050671,officer,2026-12-28
 lg-khairahanimun,"खैरहनी नगरपालिका, चितवन",Khairahani Nagarpalika,local,Bagmati,प्रमुख प्रशासकीय अधिकृत: सुशीला अधिकारी,9855015111,officer,2026-12-28
+lg-madimunchitwan,"माडी नगरपालिका, चितवन",Municipality in Chitwan district,local,Bagmati,,9855050306,office,2026-12-28
+lg-madimunchitwan,"माडी नगरपालिका, चितवन",Municipality in Chitwan district,local,Bagmati,,9855049306,office,2026-12-28
+lg-madimunchitwan,"माडी नगरपालिका, चितवन",Municipality in Chitwan district,local,Bagmati,,9855048306,office,2026-12-28
 lg-madimunchitwan,"माडी नगरपालिका, चितवन",Municipality in Chitwan district,local,Bagmati,,056-501041,office,2026-12-28
-lg-ratnanagarmun,"रत्ननगर नगरपालिका, चितवन",Municipality in Chitwan district,local,Bagmati,,056-560529,office,2026-12-28
-lg-raptimun,"राप्ती नगरपालिका, चितवन",Municipality in Chitwan district,local,Bagmati,,056-550015,office,2026-12-28
+lg-ratnanagarmun,"रत्ननगर नगरपालिका, चितवन",Ratnanagar Nagarpalika,local,Bagmati,,056-560529,office,2026-12-28
+lg-ratnanagarmun,"रत्ननगर नगरपालिका, चितवन",Ratnanagar Nagarpalika,local,Bagmati,सूचना अधिकारी: सविता अर्याल,9855092202,officer,2026-12-28
+lg-ratnanagarmun,"रत्ननगर नगरपालिका, चितवन",Ratnanagar Nagarpalika,local,Bagmati,प्रमुख प्रशासकीय अधिकृत: टेकराज भट्टराई,9855014111,officer,2026-12-28
+lg-raptimun,"राप्ती नगरपालिका, चितवन",Rapti Nagarpalika,local,Bagmati,,056-550015,office,2026-12-28
 lg-ichchhakamanamun,"इच्छाकामना गाउँपालिका, चितवन",Rural municipality in Chitwan district,local,Bagmati,,056-410111,office,2026-12-28
+lg-ichchhakamanamun,"इच्छाकामना गाउँपालिका, चितवन",Rural municipality in Chitwan district,local,Bagmati,,056-410122,office,2026-12-28
+lg-ichchhakamanamun,"इच्छाकामना गाउँपालिका, चितवन",Rural municipality in Chitwan district,local,Bagmati,प्रवक्ता: नर बहादुर नेपाल,9855058604,officer,2026-12-28
+lg-ichchhakamanamun,"इच्छाकामना गाउँपालिका, चितवन",Rural municipality in Chitwan district,local,Bagmati,सूचना अधिकारी: बासु पण्डित,9841002186,officer,2026-12-28
+lg-ichchhakamanamun,"इच्छाकामना गाउँपालिका, चितवन",Rural municipality in Chitwan district,local,Bagmati,प्रमुख प्रशासकीय अधिकृत: लोक राज खत्री,9855050999,officer,2026-12-28
 lg-arjundharamun,"अर्जुनधारा नगरपालिका, झापा",Municipality in Jhapa district,local,Koshi,,023-597002,office,2026-12-28
 lg-kankaimun,"कन्काई नगरपालिका, झापा",Municipality in Jhapa district,local,Koshi,,023-401111,office,2026-12-28
 lg-gauradahamun,"गौरादह नगरपालिका, झापा",Municipality in Jhapa district,local,Koshi,,023-597006,office,2026-12-28
