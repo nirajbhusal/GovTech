@@ -244,12 +244,17 @@ def tel_href(s):
     t = (s or "").translate(DEV)
     if re.search(r"[A-Za-z/,;(]", t):
         return ""
+    if re.search(r"\d{5,}\s*-\s*\d{1,3}\s*$", t):
+        return ""  # a range of lines (2610317-18): joined up, it would dial a number nobody has
     digits = re.sub(r"[\s\-+.]", "", t)
     if not digits.isdigit() or not (3 <= len(digits) <= 13):
         return ""
     if t.strip().startswith("+") or (digits.startswith("977") and len(digits) >= 10):
         # many sites write +977-01-...; the dial link drops that extra 0, the text on the page stays as written
-        return "+" + re.sub(r"^9770", "977", digits)
+        full = re.sub(r"^9770", "977", digits)
+        if full.startswith("977") and len(full) < 11:
+            return ""  # +977 needs 8 more digits: this landline was written without its area code
+        return "+" + full
     # dialable as written: short codes, toll-free 1660/1810 numbers, mobiles (98.., 97..), and landlines written with their area code (0..)
     if len(digits) <= 5 or digits.startswith("0") or (len(digits) == 10 and digits[0] == "9") or (len(digits) >= 10 and digits[0] == "1"):
         return digits
