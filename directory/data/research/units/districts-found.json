@@ -1,0 +1,296 @@
+[
+ {
+  "key": "imm-jamunaha",
+  "district": "Banke",
+  "source": "http://jamunaha.immigration.gov.np/",
+  "evidence": "अध्यागमन कार्यालय जमुनाहा, जमुनाहा, बाँके",
+  "how": ""
+ },
+ {
+  "key": "imm-hilsa",
+  "district": "Humla",
+  "source": "http://hilsa.immigration.gov.np/",
+  "evidence": "अध्यागमन कार्यालय हिल्सा, हिल्सा, हुम्ला",
+  "how": ""
+ },
+ {
+  "key": "imm-mohana",
+  "district": "Kailali",
+  "source": "http://mohana.immigration.gov.np/",
+  "evidence": "अध्यागमन कार्यालय मोहना, मोहना, धनगढी, कैलाली",
+  "how": ""
+ },
+ {
+  "key": "imm-tinkar",
+  "district": "Darchula",
+  "source": "http://tinkar.immigration.gov.np/",
+  "evidence": "अध्यागमन कार्यालय तिङ्कर, तिङ्कर, दार्चुला",
+  "how": ""
+ },
+ {
+  "key": "hlt-lmc-bagmati",
+  "district": "Makwanpur",
+  "source": "https://hlmc.bagamati.gov.np/",
+  "evidence": "हेटौडा, मकवानपुर, नेपाल",
+  "how": ""
+ },
+ {
+  "key": "hos-mbahs",
+  "district": "Makwanpur",
+  "source": "https://mbahs.edu.np/",
+  "evidence": "बागमती प्रदेश, हेटौँडा",
+  "how": "Its site names Hetauda only; the Bagmati health ministry page (moh.bagamati.gov.np) writes \"हेटौडा, मकवानपुर\"."
+ },
+ {
+  "key": "hos-aanppipal",
+  "district": "Gorkha",
+  "source": "https://moh.gandaki.gov.np/offices/41",
+  "evidence": "आँपपिपल अस्पताल, गोरखा",
+  "how": ""
+ },
+ {
+  "key": "hos-burtibang",
+  "district": "Baglung",
+  "source": "https://moh.gandaki.gov.np/offices/42",
+  "evidence": "बुर्तिबाङ अस्पताल, बाग्लुङ",
+  "how": ""
+ },
+ {
+  "key": "hos-rapti-provincial",
+  "district": "Dang",
+  "source": "https://rph.lumbini.gov.np/",
+  "evidence": "नामिननगर-५, तुलसीपुर दाङ",
+  "how": ""
+ },
+ {
+  "key": "hlt-hp-sudurpashchim",
+  "district": "Kanchanpur",
+  "source": "https://hpc.sudurpashchim.gov.np/",
+  "evidence": "भीमदत्तनगर, कंचनपुर",
+  "how": ""
+ },
+ {
+  "key": "hos-lumbini-provincial",
+  "district": "Rupandehi",
+  "source": "https://lphospital.lumbini.gov.np/",
+  "evidence": "बुटवल, रुपन्देही",
+  "how": ""
+ },
+ {
+  "key": "hos-bhim",
+  "district": "Rupandehi",
+  "source": "https://bhimhospital.lumbini.gov.np/pages/about%20us",
+  "evidence": "रुपन्देही जिल्लाको दक्षिणी भागमा रहेको सिद्धार्थनगर नगरपालिका वडा नं.१३ मा",
+  "how": "CONFLICT in the name: the ministry list calls it \"भिम अस्पताल, तौलिहवा\" (Kapilvastu), but the website that same list links says Bhairahawa, Rupandehi. The place in the listed name looks wrong."
+ },
+ {
+  "key": "rdo-hed-godawari",
+  "district": "Kailali",
+  "source": "https://dor.gov.np/hed-godawari",
+  "evidence": "गोदावरी, कैलाली",
+  "how": ""
+ },
+ {
+  "key": "rdo-mo-mulkot",
+  "district": "Sindhuli",
+  "source": "https://dor.gov.np/mo-mulkot",
+  "evidence": "मूलकाेट, सिन्धुली",
+  "how": ""
+ },
+ {
+  "key": "rdo-mo-budar",
+  "district": "Doti",
+  "source": "https://dor.gov.np/mo-budar",
+  "evidence": "बुडर, डाेटी",
+  "how": ""
+ },
+ {
+  "key": "park-chitwan",
+  "district": "Chitwan",
+  "source": "https://chitwannationalpark.gov.np/",
+  "evidence": "कसरा, चितवन",
+  "how": ""
+ },
+ {
+  "key": "park-bardiya",
+  "district": "Bardiya",
+  "source": "https://bardianationalpark.gov.np/",
+  "evidence": "ठाकुरद्वारा, बर्दिया, नेपाल",
+  "how": ""
+ },
+ {
+  "key": "park-rara",
+  "district": "Mugu",
+  "source": "https://www.raranationalpark.gov.np/pages/contact-us/",
+  "evidence": "हुटु, मुगु",
+  "how": ""
+ },
+ {
+  "key": "park-shivapuri-nagarjun",
+  "district": "Kathmandu",
+  "source": "https://snnp.gov.np/contact-us/",
+  "evidence": "पानीमुहान, काठमाडौं",
+  "how": ""
+ },
+ {
+  "key": "park-banke",
+  "district": "Banke",
+  "source": "https://daobanke.moha.gov.np/page/office-head-list-of-banke-district",
+  "evidence": "बाँके राष्ट्रिय निकुञ्‍ज, बाँके: राप्ति सोनारी गा.पा. 08 बाँके",
+  "how": ""
+ },
+ {
+  "key": "park-parsa",
+  "district": "Bara",
+  "source": "https://daobara.moha.gov.np/en/post/ja-l-l-sa-tha-ta-saraka-ra-tatha-sa-ra-vajana-ka-ka-ra-ya-lya-pa-rama-khaka-na-2",
+  "evidence": "पर्सा राष्ट्रिय निकुञ्‍ज कार्यालय आधाभार, बारा",
+  "how": "CONFLICT: the header of the park's own site says \"अमलेखगञ्ज, पर्सा\". The Bara administration office lists it among the offices in Bara, and a notice title on aadarshakotwalmun.gov.np also says \"आधाभार, बारा\"."
+ },
+ {
+  "key": "park-langtang",
+  "district": "Rasuwa",
+  "source": "https://langtangnationalpark.gov.np/en/contact/",
+  "evidence": "Langtang National Park Office Rasuwa, Dhunche",
+  "how": ""
+ },
+ {
+  "key": "park-makalu-barun",
+  "district": "Sankhuwasabha",
+  "source": "https://daosankhuwasabha.moha.gov.np/page/sa-cana-athha-ka-ra-hara-ka-na-ma-val",
+  "evidence": "मकालु वरुण राष्ट्रिय निकुञ्ज कार्यालय, हेदाङनागढी",
+  "how": "Listed with its place among the offices of the district by the Sankhuwasabha administration office."
+ },
+ {
+  "key": "park-shey-phoksundo",
+  "district": "Dolpa",
+  "source": "https://daodolpa.moha.gov.np/page/name-and-contactlist-of-office-cheif",
+  "evidence": "११ शे-फोक्सुण्डो राष्ट्रिय निकुञ्ज नि. प्रमुख संरक्षण अधिकृत",
+  "how": "Listed among the offices of the district by the Dolpa administration office."
+ },
+ {
+  "key": "park-dhorpatan",
+  "district": "Baglung",
+  "source": "https://daobaglung.moha.gov.np/page/district-government-office-officer",
+  "evidence": "जिल्ला स्थित सरकारी निकायका कार्यालय प्रमुख: ढोरपाटन शिकार आरक्ष, 068-521112",
+  "how": "Listed among the government offices in the district by the Baglung administration office."
+ },
+ {
+  "key": "park-koshitappu",
+  "district": "Sunsari",
+  "source": "https://giwmscdnone.gov.np/media/pdf_upload/Koshitappu%20WR%20Management%202081-2085_orxz2c0.pdf",
+  "evidence": "The Reserve's head office is in Koshi Rural Municipality - 3, Sunsari.",
+  "how": "From the reserve's management plan 2081-2085, on the government file server."
+ },
+ {
+  "key": "park-khaptad",
+  "district": "Doti",
+  "source": "https://daodoti.moha.gov.np/upload/642fb73996438176ae3ab9ce61dfa0fd/files/%E0%A4%B8%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80_%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A4%AF%E0%A4%B9%E0%A4%B0%E0%A5%81_%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AA%E0%A4%B0%E0%A5%8D%E0%A4%95_%E0%A4%A8._%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A6.pdf",
+  "evidence": "डोटी जिल्लास्थित सरकारी कार्यालय: 30 खप्तड राष्ट्रिय निकुञ्ज कार्यालय",
+  "how": "Listed among the government offices situated in the district by the Doti administration office (list of 2080)."
+ },
+ {
+  "key": "lro-sinja",
+  "district": "Jumla",
+  "source": "https://molcfaga.gov.np/pages/details-of-information-officers-and-grievance-hearing-survey-department-1192610532/",
+  "evidence": "नापी कार्यालय सिँजा, जुम्ला",
+  "how": "The same ministry's list of survey offices puts Sinja in Jumla; no page with the land office's own address was found."
+ },
+ {
+  "key": "svo-banepa",
+  "district": "Kavrepalanchok",
+  "source": "https://daokavrepalanchok.moha.gov.np/page/ja-l-l-sa-tha-ta-ka-ra-ya-lya-pa-rama-khahara-ka-va-varanae-7",
+  "evidence": "डिजिटल नापी कार्यालय बनेपा काभ्रे",
+  "how": ""
+ },
+ {
+  "key": "elo-province-karnali",
+  "district": "Surkhet",
+  "source": "https://daosurkhet.moha.gov.np/post/ja-l-l-sa-tha-ta-ka-ra-ya-lya-pa-rama-khaka-va-varanae-16",
+  "evidence": "जिल्लास्थित कार्यालय प्रमुख: 17 श्री प्रदेश निर्वाचन कार्यालय, peo.karnali@election.gov.np",
+  "how": "Listed among the offices situated in the district by the Surkhet administration office."
+ },
+ {
+  "key": "svo-rukum",
+  "district": "Rukum West",
+  "source": "https://daorukumwest.moha.gov.np/upload/b25a87774e23babecbf0bdd4c31f5c93/files/कार्यालय_प्रमुख_Update_80_01_06.pdf",
+  "evidence": "२२ नापी कार्यालय रुकुम (पश्चिम) ... rukum@dos.gov.np",
+  "how": "Same e-mail address as the Survey Department's row for this office; the Rukum East office is listed apart, as Rukumkot."
+ },
+ {
+  "key": "gao-chief-madhesh",
+  "district": "Dhanusha",
+  "source": "https://oca.madhesh.gov.np/",
+  "evidence": "जनकपुरधाम, धनुषा",
+  "how": ""
+ },
+ {
+  "key": "gao-chief-karnali",
+  "district": "Surkhet",
+  "source": "http://cag.karnali.gov.np/",
+  "evidence": "वीरेन्द्रनगर, सुर्खेत",
+  "how": ""
+ },
+ {
+  "key": "gao-chief-koshi",
+  "district": "Morang",
+  "source": "https://cao.koshi.gov.np/",
+  "evidence": "कोशी प्रदेश विराटनगर, नेपाल",
+  "how": "Its site names Biratnagar only; the Morang administration office page (daomorang.moha.gov.np/page/ja-l-l-para-caya-12) says Biratnagar is the headquarters of Morang."
+ },
+ {
+  "key": "gao-chief-sudurpashchim",
+  "district": "Kailali",
+  "source": "https://chiefattorney.sudurpashchim.gov.np/",
+  "evidence": "सुदूरपश्चिम प्रदेश, धनगढी, कैलाली",
+  "how": "The address cag.p7.gov.np did not answer; this is the office's newer site."
+ },
+ {
+  "key": "gao-chief-lumbini",
+  "district": "Dang",
+  "source": "https://oca.lumbini.gov.np/",
+  "evidence": "राप्ती उपत्यका (देउखुरी), नेपाल",
+  "how": "Its site names no district; ocmcm.lumbini.gov.np/pages/background says \"राप्ती उपत्यका (देउखुरी), दाङ\"."
+ },
+ {
+  "key": "aut-nea-kanchanpur",
+  "district": "Saptari",
+  "source": "https://daosaptari.moha.gov.np/page/ja-l-l-sa-tha-ta-saraka-ra-ka-ra-ya-lya-tatha-sa-tha-na-ya-na-ka-yama-ka-ra",
+  "evidence": "४९ विद्युत प्राधिकरण कञ्चनपुर वितरण केन्द्र ... kanchanpur@nea.org.np",
+  "how": "Listed among the offices in the district by the Saptari administration office, with the same e-mail address as NEA's row. This is not the Kanchanpur district in the far west."
+ },
+ {
+  "key": "aut-nea-tatopani",
+  "district": "Myagdi",
+  "source": "https://daomyagdi.moha.gov.np/en/page/details-of-district-head-office-1",
+  "evidence": "11. तातोपानी वितरण केन्द्र, हेमराज चापागाईँ, 9857645041",
+  "how": "Listed among the offices in the district by the Myagdi administration office; same chief and phone as NEA's row."
+ },
+ {
+  "key": "agr-food-import-rani",
+  "district": "Morang",
+  "source": "https://daomorang.moha.gov.np/en/post/ma-rana-ja-l-l-sa-tha-ta-ka-ra-ya-lya-pa-rama-khahara-ka-va-varanae",
+  "evidence": "मोरङ जिल्लास्थित कार्यालय: खाद्य आयात निर्यात गुण प्रमाणिकरण का. विराटनगर",
+  "how": "Listed by the Morang administration office as the Biratnagar office; customs.gov.np/pages/customs-office-contact-1/ gives \"रानी, विराटनगर\" as one place."
+ },
+ {
+  "key": "park-gaurishankar",
+  "district": "Dolakha",
+  "source": "https://ntb.gov.np/gaurishankar-conservation-area",
+  "evidence": "Its headquarters is Charikot.",
+  "how": "From the Nepal Tourism Board; dor.gov.np/charikot gives \"चरिकोट, दोलखा\". The parks department page itself gives no office address."
+ },
+ {
+  "key": "hos-ayu-bijauri",
+  "district": "Dang",
+  "source": "https://daodang.moha.gov.np/page/ja-l-l-sa-tha-ta-ka-ra-ya-lya-pa-rama-khaka-va-varanae-5",
+  "evidence": "प्रादेशिक आयुर्वेद चिकित्सालय विजौरी दाङ",
+  "how": ""
+ },
+ {
+  "key": "park-annapurna",
+  "district": "Kaski",
+  "source": "https://daokaski.moha.gov.np/en/page/sama-para-ka-va-varanae-2",
+  "evidence": "९१ अन्नपूर्ण संरक्षण क्षेत्र कार्यालय हरियोखर्क पोखरा",
+  "how": "Listed among the offices in the district by the Kaski administration office."
+ }
+]

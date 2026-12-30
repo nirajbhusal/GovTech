@@ -17,6 +17,9 @@ Rules kept here on purpose:
 """
 import csv, glob, json, os, re, sys
 
+import reads as own_site  # noqa: E402  (same folder)
+import units  # noqa: E402  (same folder)
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 R = os.path.join(ROOT, "data", "research")
@@ -317,7 +320,7 @@ def base(o, cat, group, name_en_fallback):
         "found_via": clean(o.get("website_found_via")),
         "address": "", "phones": [], "fax": "", "toll_free": [], "emails": [], "people": [],
         "complaints": [], "whatsapp": "", "viber": "", "social": {},
-        "latest_date_seen": "", "sources": [], "read_on": READ_ON, "note": NOTES.get(o["key"], ""),
+        "latest_date_seen": "", "sources": [], "read_on": o.get("read_on") or READ_ON, "note": NOTES.get(o["key"], ""),
         "keywords": KEYWORDS.get(o["key"], ""),
     }
     has_listed_contact = bool(o.get("phones") or o.get("emails"))
@@ -354,6 +357,8 @@ def base(o, cat, group, name_en_fallback):
         for c in o.get("complaints", []):
             c2 = {"label": clean(c.get("label")), "url": norm_url(c.get("url")) if c.get("url") else "",
                   "phone": clean(c.get("phone")), "email": clean(c.get("email"))}
+            if "giwms-admin" in c2["url"]:
+                continue  # the site system's own back door, not an address for the public
             if c2["url"] or c2["phone"] or c2["email"]:
                 rec["complaints"].append(c2)
         rec["whatsapp"] = clean(o.get("whatsapp"))
@@ -388,8 +393,34 @@ LOCAL_KIND = [
 ROLE_MAP = {"chief_district_officer": "office_head", "complaints_officer": "grievance_officer"}
 # a mail address the site itself writes with a spelling slip is left out, with a note, so nobody writes to a wrong domain
 PERSONAL_MAIL = re.compile(r"@(gmail|yahoo|hotmail|outlook)\.")  # a member's personal address is left out; office and officer addresses stay
-BAD_EMAIL = re.compile(r"@gmial\.com$|@gamil\.com$|\.gov\.no$|@gmile\.|@\d+gmail\.|@gmail\.(?!com$)|@\.")
+BAD_EMAIL = re.compile(r"@gmial\.com$|@gamil\.com$|\.gov\.no$|@gmile\.|@gmil\.|@\d+gmail\.|@gmail\.(?!com$)|@\.")
 MAIL_OK = re.compile(r"^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$")
+
+
+MISSION = re.compile(r"nepalembassy|nepalmission|nepalconsulate")
+
+
+def second_day(r):
+    """Tidy one record read on 29 Dec 2026 before it is used."""
+    r["people"] = [dict(p, role="other" if p.get("role") == "chief_administrative_officer" else p.get("role")) for p in r.get("people") or []]
+    r["phones"] = [dict(p, label="" if clean(p.get("label")) in ("सम्पर्क ठेगाना", "Contact information", "फोन", "फोन नं.", "Phone", "Phone Numbers", "Phone Number", "Telephone", "PHONE", "फोन नं", "सम्पर्क", "सम्पर्क फोन:") else p.get("label")) for p in r.get("phones") or []]
+    have = {digits_of(p.get("number")).lstrip("0") for p in r["phones"]}
+    toll = []
+    for t in r.get("toll_free") or []:
+        d = digits_of(t.get("number")).lstrip("0")
+        hot = re.search(r"hot", clean(t.get("label")), re.I)
+        if any(d and (d in h or h in d) for h in have if len(h) > 5):
+            continue  # the site's template repeats the ordinary office line as "toll free"
+        if MISSION.search(r["website"]) or (6 <= len(d) <= 9):
+            r["phones"].append({"label": "Hotline" if hot else "", "number": t.get("number")})  # an ordinary line abroad or a landline without its zero
+        else:
+            toll.append(t)
+    r["toll_free"] = toll
+    if r["key"] == "lg-bajhang-5":
+        r["phones"] = []  # the footer number is an elected vice chair's own mobile
+    if r["key"] == "lg-kapilvastu-10":  # the Nepali page of the same site names no complaints officer
+        r["people"] = [dict(p, name="हिमलाल बिश्वकर्मा") for p in r["people"] if p["role"] != "grievance_officer"]
+    return r
 
 
 def dao_record(rec, r):
@@ -552,7 +583,7 @@ def build():
     chrome = {}
     for r in load_lines("chrome/*.jsonl"):
         if r.get("key") and r.get("opened"):
-            r = dict(r)
+            r = second_day(dict(r)) if r.get("read_on") else dict(r)
             final = norm_url(r.get("final_url") or "")
             if final and host_of(final) == host_of(r.get("website") or ""):
                 r["website"] = final  # same site, the address the page settles on (for example without www)
@@ -799,11 +830,19 @@ def build():
         for k in ("address", "phones", "fax", "toll_free", "emails", "people", "complaints", "whatsapp", "viber", "social", "latest_date_seen"):
             rec[k] = b[k]
         rec["note"] = (rec["note"] + " " + b["note"]).strip()
-        rec["status"], rec["sources"] = "live", b["sources"] or [b["website"]]
-        if clean(c.get("name_ne")):
-            rec["name_ne"] = b["name_ne"]
-        if clean(c.get("name_en")):
-            rec["name_en"], rec["name_en_source"] = b["name_en"], "site"
+        rec["status"], rec["sources"], rec["read_on"] = "live", b["sources"] or [b["website"]], b["read_on"]
+        if rec["group"].startswith("Nepal's missions"):
+            # the ministry's list names the country; many sites only say "Embassy" or name the city: keep the list's name, find the site's in search
+            rec["name_en"], rec["name_en_source"] = rec["name_en"] or rec["name_ne"], "site"
+            rec["keywords"] = (rec.get("keywords", "") + " " + clean(c.get("name_en")) + " " + clean(c.get("name_ne"))).strip()
+            if re.search(r"[,،]", clean(c.get("name_ne"))):
+                rec["name_ne"] = b["name_ne"]
+        else:
+            short, long = clean(c.get("name_ne")), rec["name_ne"]
+            if short and not (long.startswith(short) and len(long) > len(short) + 3 and c.get("read_on")):  # a branch whose site leaves out its town keeps the list's fuller name
+                rec["name_ne"] = b["name_ne"]
+            if clean(c.get("name_en")):
+                rec["name_en"], rec["name_en_source"] = b["name_en"], "site"
         final = norm_url(c.get("final_url") or "")
         if final and host_of(final) != host_of(rec["website"]):
             rec["note"] = (rec["note"] + " The linked address now leads to " + host_of(final) + ".").strip()
@@ -1117,8 +1156,91 @@ def finalize(offices):
             o["keywords"] = (o.get("keywords", "") + " " + listed).strip()
             changes.append({"id": oid, "kind": "renamed", "detail": "The ministry's list still calls it " + listed + "; the office's own site names it " + o["name_ne"] + ", which is shown.", "seen_on": o["website"]})
 
+    # 4b. read on 29 Dec 2026: local levels known by name only, sites that did not open, offices that closed or merged
+    day2 = {}
+    for r in load_lines("chrome/d29-*.jsonl"):
+        if r.get("opened") or r["key"] not in day2:
+            day2[r["key"]] = r
+    for key, r in day2.items():
+        o = by.get(key)
+        if not o:
+            continue
+        if not r.get("opened"):
+            if o["cat"] == "local":  # address found by search, page not readable
+                o["website"], o["found_via"] = norm_url(r["website"]), "web search"
+                o["note"] = "The address comes from a web search. The site shows a certificate warning, so nothing was read from it."
+            elif o["status"] != "live":
+                o["note"] = (o["note"] + " The site did not open on 29 December 2026.").strip()
+            continue
+        if o["cat"] == "local":
+            r = second_day(dict(r))
+            b = base(r, "local", o["group"], o["name_en"])
+            for k in ("address", "phones", "fax", "toll_free", "emails", "people", "complaints", "whatsapp", "viber", "social", "latest_date_seen", "read_on"):
+                o[k] = b[k]
+            o["website"], o["status"] = norm_url(r.get("final_url") or r["website"]), "live"
+            o["sources"], o["found_via"] = [o["website"]], "web search; the site opened on the read date"
+            if clean(r.get("name_en")):
+                o["name_en"], o["name_en_source"] = clean(r["name_en"]) + ", " + o["district"], "site"
+            o["keywords"] = (o.get("keywords", "") + " " + clean(r.get("name_ne"))).strip()
+    for o in offices:
+        for p in o["phones"]:
+            if p["number"] == "+९७७-०१-५००१०६":
+                p["tel"] = ""  # one digit short on the site itself
+    for oid, why in (("o-hetaudacement", "The address on the ministry's list now leads to an unrelated site, so no link is shown."),
+                     ("o-monastery", "The office's site carried a stranger's message on 29 December 2026, so no link or contact is shown until it is repaired.")):
+        o = by.get(oid)
+        if o:
+            page = (o["found_via"].split("linked from ")[-1] or "").strip()
+            o.update(status="listed", website="", found_via="named on " + page, sources=[page], phones=[], emails=[], people=[], toll_free=[], social={}, complaints=[], address="",
+                     fax="", whatsapp="", viber="", latest_date_seen="", note=why)
+            changes.append({"id": oid, "kind": "link removed", "detail": why, "seen_on": page})
+    if by.get("o-br-nepalembassy"):
+        by["o-br-nepalembassy"]["note"] = "The embassy's site opened on 29 December 2026 but shows no phone or email."
+    t = by.get("o-nepaltransit")
+    n = by.get("o-nitdb")
+    if t and n:
+        t["formerly"] = ["नेपाल इन्टरमोडल यातायात विकास समिति (nitdb.gov.np)"]
+        t["keywords"] = (t.get("keywords", "") + " intermodal nitdb इन्टरमोडल यातायात विकास समिति").strip()
+        t["note"] = (t["note"] + " The Nepal Intermodal Transport Development Board was merged into this company by a government decision of 2083/4/20.").strip()
+        changes.append({"id": "o-nepaltransit", "kind": "merged", "detail": "The Nepal Intermodal Transport Development Board was merged into Nepal Transit and Warehousing by a government decision of 2083/4/20, says its own notice of 22 Asoj 2083. Its separate record (o-nitdb) is gone.", "seen_on": "https://nitdb.gov.np/content/115/regarding-the-merger/"})
+        offices.remove(n)
+        by.pop("o-nitdb")
+    for oid, detail, seen in (
+            ("o-za-nepalembassy", "Embassy of Nepal, South Africa: its own notice of 20 Saun 2083 says all services stop from 31 August 2026 as the embassy closes. The record is taken off the list.", "https://za.nepalembassy.gov.np/content/20/notice-regarding-discontinuance-of-service/"),
+            ("o-sf-nepalconsulate", "Consulate General of Nepal, San Francisco: its own notice is titled \"Notice on permanent closure of the Services of the Consulate General\" and its address no longer opens. The record is taken off the list.", "https://sf.nepalconsulate.gov.np/content/58/notice-regarding-closure-of-consulate-general-services/")):
+        o = by.pop(oid, None)
+        if o:
+            offices.remove(o)
+            changes.append({"id": oid, "kind": "closed", "detail": detail, "seen_on": seen})
+    for oid, h in (("o-iedi", "iedi.gov.np"),):
+        if oid in by:
+            changes.append({"id": oid, "kind": "moved", "detail": "The older address says the official site has moved to " + h + ", which is shown.", "seen_on": by[oid]["website"]})
+    if by.get("o-spc") and by["o-spc"]["status"] == "live":
+        changes.append({"id": "o-spc", "kind": "renamed", "detail": "The ministry's list still calls it सुरक्षण मुद्रण विकास समिति; the office's own site names it " + by["o-spc"]["name_ne"] + ", which is shown.", "seen_on": by["o-spc"]["website"]})
+        by["o-spc"]["formerly"] = ["सुरक्षण मुद्रण विकास समिति"]
+        by["o-spc"]["keywords"] = (by["o-spc"].get("keywords", "") + " सुरक्षण मुद्रण विकास समिति").strip()
+
+    # 4c. district-level offices of ministries and departments, from the parent bodies' own lists
+    province_of = {o["district"]: o["province"] for o in offices if o["cat"] == "local" and o["district"]}
+    dao = [o for o in offices if o["group"] == "District Administration Office"]
+    district_ne = {o["district"]: re.sub(r"^जिल्ला प्रशासन कार्यालय,?\s*", "", o["name_ne"]).strip(" ,") for o in dao}
+    area_of = {}  # the area code each district's administration office uses, such as 027
+    for o in dao:
+        for p in o["phones"]:
+            d = digits_of(p["number"])
+            if len(d) == 9 and d.startswith("0"):
+                area_of.setdefault(o["district"], "01" if o["district"] in ("Kathmandu", "Lalitpur", "Bhaktapur") else d[:3])
+    units.add_units(offices, changes, base, province_of, district_ne, area_of)
+    by = {o["id"]: o for o in offices}
+    # 4d. offices known from a list only, read on their own website since
+    own_site.apply(by, changes, base, area_of, tel_href)
+
     # 5. one card for every office: the same keys in the same order, empty where nothing is confirmed
     def who(o, role):
+        if role == "office_head" and o["cat"] == "local":  # the chief administrative officer runs a local level's office
+            for p in o["people"]:
+                if "प्रमुख प्रशासकीय" in p["role_as_written"] or "chief administrative" in p["role_as_written"].lower():
+                    return {"name": p["name"], "title": p["role_as_written"], "phone": p["phone"], "email": p["email"]}
         for p in o["people"]:
             if role in p["roles"]:
                 return {"name": p["name"], "title": p["title"] or p["role_as_written"], "phone": p["phone"], "email": p["email"]}
@@ -1147,7 +1269,7 @@ def finalize(offices):
             "phone": " | ".join((p["label"] + ": " if p["label"] else "") + p["number"] for p in o["phones"][:3]),
             "toll_free": " | ".join((p["label"] + ": " if p["label"] and not re.search(r"टोल\s*-?\s*फ्री|toll", p["label"], re.I) else "") + p["number"] for p in o["toll_free"][:3]),
             "fax": o["fax"], "whatsapp": o["whatsapp"],
-            "email": " | ".join(e["email"] for e in [e for e in o["emails"] if not e["label"].startswith("वडा नं")][:3]),
+            "email": " | ".join(e["email"] for e in o["emails"][:3]),
             "website": o["website"],
             "office_head": who(o, "office_head"), "spokesperson": who(o, "spokesperson"),
             "information_officer": who(o, "information_officer"), "grievance": g,
@@ -1204,7 +1326,10 @@ def main():
         c[o["status"]] += 1
     meta = {
         "title": "Nepal Government Directory",
-        "read_on": READ_ON,
+        "read_on": max(o["read_on"] for o in offices),
+        "read_from": READ_ON,
+        "groups": units.group_names(),  # English group name: [English, Nepali]
+        "group_notes": units.group_notes(),
         "counts": counts,
         "total": len(offices),
         "people": sum(len(o["people"]) for o in offices),
@@ -1212,20 +1337,20 @@ def main():
         "card_format": ["name", "name_en", "kind", "location", "location_from", "district", "province", "phone", "toll_free", "fax", "whatsapp", "email", "website",
                         "office_head", "spokesperson", "information_officer", "grievance", "status", "source", "read_on", "share_text"],
         "numbers": sum(len(o["phones"]) + len(o["toll_free"]) + sum(1 for p in o["people"] if p["phone"]) for o in offices),
-        "method": "Every contact was copied from the office's own website, opened live on the read date. Offices whose site did not open carry no contact and are marked not confirmed. Local levels, and the offices each ministry links, are listed from official pages named with each entry.",
+        "method": "Contacts come from the office's own website where it opened on the read date, and otherwise from an official list named with the entry. An office is matched when its own site was read and nothing on its card comes from a list.",
     }
     # the card of every office lives in its own file, so directory.json keeps its size
     cards = [dict({"id": o["id"], "category": o["cat"]}, **o.pop("card")) for o in offices]
     with open(os.path.join(OUT, "cards.json"), "w", encoding="utf-8") as f:
-        json.dump({"read_on": READ_ON, "format": ["id", "category"] + meta["card_format"], "cards": cards}, f, ensure_ascii=False, indent=0)
+        json.dump({"read_on": meta["read_on"], "format": ["id", "category"] + meta["card_format"], "cards": cards}, f, ensure_ascii=False, indent=0)
     with open(os.path.join(OUT, "directory.json"), "w", encoding="utf-8") as f:
         json.dump({"meta": meta, "offices": offices}, f, ensure_ascii=False, indent=1)
     for o, k in zip(offices, cards):
         o["card"] = k
     with open(os.path.join(OUT, "changes.json"), "w", encoding="utf-8") as f:
-        json.dump({"read_on": READ_ON, "changes": changes}, f, ensure_ascii=False, indent=1)
+        json.dump({"read_on": meta["read_on"], "changes": changes}, f, ensure_ascii=False, indent=1)
     with open(os.path.join(OUT, "districts.json"), "w", encoding="utf-8") as f:
-        json.dump({"read_on": READ_ON, "districts": districts_index(offices)}, f, ensure_ascii=False, indent=1)
+        json.dump({"read_on": meta["read_on"], "districts": districts_index(offices)}, f, ensure_ascii=False, indent=1)
     with open(os.path.join(OUT, "cards.csv"), "w", encoding="utf-8-sig", newline="") as f:
         w = csv.writer(f)
         roles = ("office_head", "spokesperson", "information_officer", "grievance")

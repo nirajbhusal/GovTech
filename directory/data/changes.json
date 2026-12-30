@@ -1,5 +1,5 @@
 {
- "read_on": "2026-12-28",
+ "read_on": "2026-12-29",
  "changes": [
   {
    "id": "daoramechhap",
@@ -90,6 +90,2508 @@
    "kind": "renamed",
    "detail": "The ministry's list still calls it प्लाण्ट क्वारेन्टिन एवं विषादी व्यवस्थापन केन्द्र; the office's own site names it राष्ट्रिय प्लाण्ट क्वारेन्टाइन तथा बायोसेक्युरिटी केन्द्र, which is shown.",
    "seen_on": "https://npponepal.gov.np/"
+  },
+  {
+   "id": "o-hetaudacement",
+   "kind": "link removed",
+   "detail": "The address on the ministry's list now leads to an unrelated site, so no link is shown.",
+   "seen_on": "https://moics.gov.np/pages/1152311696/"
+  },
+  {
+   "id": "o-monastery",
+   "kind": "link removed",
+   "detail": "The office's site carried a stranger's message on 29 December 2026, so no link or contact is shown until it is repaired.",
+   "seen_on": "https://tourism.gov.np/pages/development-committees/"
+  },
+  {
+   "id": "o-nepaltransit",
+   "kind": "merged",
+   "detail": "The Nepal Intermodal Transport Development Board was merged into Nepal Transit and Warehousing by a government decision of 2083/4/20, says its own notice of 22 Asoj 2083. Its separate record (o-nitdb) is gone.",
+   "seen_on": "https://nitdb.gov.np/content/115/regarding-the-merger/"
+  },
+  {
+   "id": "o-za-nepalembassy",
+   "kind": "closed",
+   "detail": "Embassy of Nepal, South Africa: its own notice of 20 Saun 2083 says all services stop from 31 August 2026 as the embassy closes. The record is taken off the list.",
+   "seen_on": "https://za.nepalembassy.gov.np/content/20/notice-regarding-discontinuance-of-service/"
+  },
+  {
+   "id": "o-sf-nepalconsulate",
+   "kind": "closed",
+   "detail": "Consulate General of Nepal, San Francisco: its own notice is titled \"Notice on permanent closure of the Services of the Consulate General\" and its address no longer opens. The record is taken off the list.",
+   "seen_on": "https://sf.nepalconsulate.gov.np/content/58/notice-regarding-closure-of-consulate-general-services/"
+  },
+  {
+   "id": "o-iedi",
+   "kind": "moved",
+   "detail": "The older address says the official site has moved to iedi.gov.np, which is shown.",
+   "seen_on": "https://iedi.gov.np/"
+  },
+  {
+   "id": "o-spc",
+   "kind": "renamed",
+   "detail": "The ministry's list still calls it सुरक्षण मुद्रण विकास समिति; the office's own site names it सुरक्षण मुद्रण केन्द्र, which is shown.",
+   "seen_on": "https://www.spc.gov.np/"
+  },
+  {
+   "id": "lalitpur",
+   "kind": "phone changed",
+   "detail": "The official list has 01-5522563; the office's own site shows ०१-५४२२५६३, which is on the card.",
+   "seen_on": "http://lmc.gov.np/"
+  },
+  {
+   "id": "lg-aadarshamun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows +977 9865643422, which is on the card.",
+   "seen_on": "https://aadarshamun.gov.np/"
+  },
+  {
+   "id": "lg-aalitalmun",
+   "kind": "phone changed",
+   "detail": "The official list has 091693962; the office's own site shows 9858781020, which is on the card.",
+   "seen_on": "https://aalitalmun.gov.np/"
+  },
+  {
+   "id": "lg-aalitalmun",
+   "kind": "email changed",
+   "detail": "The official list has info@aalitalmun.gov.np; the office's own site shows ito.aalital@gmail.com, which is on the card.",
+   "seen_on": "https://aalitalmun.gov.np/"
+  },
+  {
+   "id": "lg-aamachhodingmomun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows ९७६६४३०६००, which is on the card.",
+   "seen_on": "https://aamachhodingmomun.gov.np/"
+  },
+  {
+   "id": "lg-aathabismun",
+   "kind": "phone changed",
+   "detail": "The official list has 089-690475; the office's own site shows ०८९-४२१०००, which is on the card.",
+   "seen_on": "https://aathabismun.gov.np/"
+  },
+  {
+   "id": "lg-adanchulimun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9858043501, which is on the card.",
+   "seen_on": "http://adanchulimun.gov.np/"
+  },
+  {
+   "id": "lg-adanchulimun",
+   "kind": "email changed",
+   "detail": "The official list has info@adanchulimun.gov.np; the office's own site shows ito.adanchulimun@gmail.com, which is on the card.",
+   "seen_on": "http://adanchulimun.gov.np/"
+  },
+  {
+   "id": "lg-ajayamerumun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9858785550, which is on the card.",
+   "seen_on": "https://ajayamerumun.gov.np/"
+  },
+  {
+   "id": "lg-annapurnamunkaski",
+   "kind": "email changed",
+   "detail": "The official list has info@annapurnamunkaski.gov.np; the office's own site shows apgaupalika@gmail.com, which is on the card.",
+   "seen_on": "https://www.annapurnamunkaski.gov.np/"
+  },
+  {
+   "id": "lg-annapurnamunmyagdi",
+   "kind": "email changed",
+   "detail": "The official list has info@annapurnamunmyagdi.gov.np; the office's own site shows ito.annamun@gmail.com, which is on the card.",
+   "seen_on": "http://annapurnamunmyagdi.gov.np/"
+  },
+  {
+   "id": "lg-arjunchauparimun",
+   "kind": "phone changed",
+   "detail": "The official list has 063422007; the office's own site shows 9856053133, which is on the card.",
+   "seen_on": "http://arjunchauparimun.gov.np/"
+  },
+  {
+   "id": "lg-arjunchauparimun",
+   "kind": "email changed",
+   "detail": "The official list has info@arjunchauparimun.gov.np; the office's own site shows arjunchaupari11@gmail.com, which is on the card.",
+   "seen_on": "http://arjunchauparimun.gov.np/"
+  },
+  {
+   "id": "lg-arunmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9852082333, which is on the card.",
+   "seen_on": "http://arunmun.gov.np/"
+  },
+  {
+   "id": "lg-arunmun",
+   "kind": "email changed",
+   "detail": "The official list has info@arunmun.gov.np; the office's own site shows arunrmun@gmail.com, which is on the card.",
+   "seen_on": "http://arunmun.gov.np/"
+  },
+  {
+   "id": "lg-aurahimunmahottari",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9854034150, which is on the card.",
+   "seen_on": "https://aurahimunmahottari.gov.np/"
+  },
+  {
+   "id": "lg-babaimun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 082403067, which is on the card.",
+   "seen_on": "https://babaimun.gov.np/"
+  },
+  {
+   "id": "lg-baganaskalimun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows ९८५७०६८८६८, which is on the card.",
+   "seen_on": "http://baganaskalimun.gov.np/"
+  },
+  {
+   "id": "lg-bagchaurmun",
+   "kind": "email changed",
+   "detail": "The official list has info@bagchaurmun.gov.np; the office's own site shows ito.bagchaurmun@gmail.com, which is on the card.",
+   "seen_on": "http://bagchaurmun.gov.np/"
+  },
+  {
+   "id": "lg-baglungmun",
+   "kind": "phone changed",
+   "detail": "The official list has 068-520306; the office's own site shows 068-520131, which is on the card.",
+   "seen_on": "https://baglungmun.gov.np/"
+  },
+  {
+   "id": "lg-baglungmun",
+   "kind": "email changed",
+   "detail": "The official list has info@baglungmun.gov.np; the office's own site shows baglungmun@gmail.com, which is on the card.",
+   "seen_on": "https://baglungmun.gov.np/"
+  },
+  {
+   "id": "lg-bagmatimunmakawanpur",
+   "kind": "phone changed",
+   "detail": "The official list has 57620476; the office's own site shows +९७७ ०५७-५९१०२४, which is on the card.",
+   "seen_on": "http://bagmatimunmakawanpur.gov.np/"
+  },
+  {
+   "id": "lg-bahradashimun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9852659111, which is on the card.",
+   "seen_on": "http://bahradashimun.gov.np/"
+  },
+  {
+   "id": "lg-baijanathmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9858066751, 9858024251, which is on the card.",
+   "seen_on": "http://baijanathmun.gov.np/"
+  },
+  {
+   "id": "lg-baiteshwormun",
+   "kind": "email changed",
+   "detail": "The official list has info@baiteshwormun.gov.np; the office's own site shows baiteshworrm0127@gmail.com, which is on the card.",
+   "seen_on": "http://baiteshwormun.gov.np/"
+  },
+  {
+   "id": "lg-bakaiyamun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 057-590755, which is on the card.",
+   "seen_on": "http://bakaiyamun.gov.np/"
+  },
+  {
+   "id": "lg-balanbihulmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9852825039, 9852825040, which is on the card.",
+   "seen_on": "http://balanbihulmun.gov.np/"
+  },
+  {
+   "id": "lg-balanbihulmun",
+   "kind": "email changed",
+   "detail": "The official list has info@balanbihulmun.gov.np; the office's own site shows ito.balanbihulmun@gmail.com, balanbihulrm@gmail.com, which is on the card.",
+   "seen_on": "http://balanbihulmun.gov.np/"
+  },
+  {
+   "id": "lg-balwamun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows ९८५४०३२११३, which is on the card.",
+   "seen_on": "https://balwamun.gov.np/"
+  },
+  {
+   "id": "lg-balwamun",
+   "kind": "email changed",
+   "detail": "The official list has info@balwamun.gov.np; the office's own site shows misbalwamunicipality@gmail.com, balwamunicipalitygov@gmail.com, which is on the card.",
+   "seen_on": "https://balwamun.gov.np/"
+  },
+  {
+   "id": "lg-bangadkupindemun",
+   "kind": "phone changed",
+   "detail": "The official list has 088-411060; the office's own site shows 9858029107, which is on the card.",
+   "seen_on": "http://bangadkupindemun.gov.np/"
+  },
+  {
+   "id": "lg-bangadkupindemun",
+   "kind": "email changed",
+   "detail": "The official list has info.bangadkupindemun@gmail.com; the office's own site shows info@bangadkupindemun.gov.np, which is on the card.",
+   "seen_on": "http://bangadkupindemun.gov.np/"
+  },
+  {
+   "id": "lg-bannigadhijaygadhmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9857645648, which is on the card.",
+   "seen_on": "http://bannigadhijaygadhmun.gov.np"
+  },
+  {
+   "id": "lg-bansgadhimun",
+   "kind": "phone changed",
+   "detail": "The official list has 16608442002; the office's own site shows 9858071013, which is on the card.",
+   "seen_on": "http://bansgadhimun.gov.np/"
+  },
+  {
+   "id": "lg-barahamun",
+   "kind": "phone changed",
+   "detail": "The official list has 025-551145; the office's own site shows 025-551147, 9768688188, 9852069900, which is on the card.",
+   "seen_on": "https://barahamun.gov.np/"
+  },
+  {
+   "id": "lg-barahatalmun",
+   "kind": "email changed",
+   "detail": "The official list has ito.barahatalmun@gmail.com; the office's own site shows info@barahatalmun.gov.np, which is on the card.",
+   "seen_on": "http://barahatalmun.gov.np/"
+  },
+  {
+   "id": "lg-bardibasmun",
+   "kind": "email changed",
+   "detail": "The official list has bardibasmunicipality@gmail.com; the office's own site shows info@bardibasmun.gov.np, which is on the card.",
+   "seen_on": "http://bardibasmun.gov.np/"
+  },
+  {
+   "id": "lg-barengmun",
+   "kind": "phone changed",
+   "detail": "The official list has 068620178; the office's own site shows 9857632327, 9857632328, which is on the card.",
+   "seen_on": "https://barengmun.gov.np/"
+  },
+  {
+   "id": "lg-barpaksulikotmun",
+   "kind": "phone changed",
+   "detail": "The official list has 064-691177; the office's own site shows ९८५६०१००६०, which is on the card.",
+   "seen_on": "http://barpaksulikotmun.gov.np/"
+  },
+  {
+   "id": "lg-basbariyamun",
+   "kind": "email changed",
+   "detail": "The official list has basbariyamun@gmail.com; the office's own site shows info@basbariyamun.gov.np, which is on the card.",
+   "seen_on": "http://basbariyamun.gov.np/"
+  },
+  {
+   "id": "lg-bateshwormun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9854050904, which is on the card.",
+   "seen_on": "http://bateshwormun.gov.np/"
+  },
+  {
+   "id": "lg-belbarimun",
+   "kind": "phone changed",
+   "detail": "The official list has 021-434213; the office's own site shows ०२१-४३४२५९, 9746856325, 9765471189, which is on the card.",
+   "seen_on": "http://belbarimun.gov.np/"
+  },
+  {
+   "id": "lg-benimun",
+   "kind": "phone changed",
+   "detail": "The official list has 069-521276; the office's own site shows 069-521095, 069-520120, which is on the card.",
+   "seen_on": "http://benimun.gov.np/"
+  },
+  {
+   "id": "lg-besishaharmun",
+   "kind": "phone changed",
+   "detail": "The official list has 066-520204; the office's own site shows 066520150, which is on the card.",
+   "seen_on": "https://besishaharmun.gov.np/"
+  },
+  {
+   "id": "lg-bethanchowkmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 011421002, which is on the card.",
+   "seen_on": "https://bethanchowkmun.gov.np/"
+  },
+  {
+   "id": "lg-bethanchowkmun",
+   "kind": "email changed",
+   "detail": "The official list has info@bethanchowkmun.gov.np; the office's own site shows bethanchwokmun@gmail.com, which is on the card.",
+   "seen_on": "https://bethanchowkmun.gov.np/"
+  },
+  {
+   "id": "lg-bhadrapurmun",
+   "kind": "phone changed",
+   "detail": "The official list has 023-520148; the office's own site shows ०२३-५२१७८१, which is on the card.",
+   "seen_on": "http://bhadrapurmun.gov.np/"
+  },
+  {
+   "id": "lg-bhadrapurmun",
+   "kind": "email changed",
+   "detail": "The official list has info@bhadrapurmun.gov.np; the office's own site shows ito.bhadrapurmun@gmail.com, which is on the card.",
+   "seen_on": "http://bhadrapurmun.gov.np/"
+  },
+  {
+   "id": "lg-bhagawatimaimun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9858020899, which is on the card.",
+   "seen_on": "https://bhagawatimaimun.gov.np/"
+  },
+  {
+   "id": "lg-bhairabimun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9858068668, which is on the card.",
+   "seen_on": "https://www.bhairabimun.gov.np/"
+  },
+  {
+   "id": "lg-bhajanimun",
+   "kind": "email changed",
+   "detail": "The official list has info@bhajanimun.gov.np; the office's own site shows info@bhajnimu.gov.np, bhajanimun073@gmail.com, which is on the card.",
+   "seen_on": "http://bhajanimun.gov.np/"
+  },
+  {
+   "id": "lg-bherimun",
+   "kind": "phone changed",
+   "detail": "The official list has 089-430002; the office's own site shows 9858080357, which is on the card.",
+   "seen_on": "http://bherimun.gov.np/"
+  },
+  {
+   "id": "lg-bherimun",
+   "kind": "email changed",
+   "detail": "The official list has bherimun@gmail.com; the office's own site shows info@bherimun.gov.np, which is on the card.",
+   "seen_on": "http://bherimun.gov.np/"
+  },
+  {
+   "id": "lg-bhimadmun",
+   "kind": "email changed",
+   "detail": "The official list has info@bhimadmun.gov.np; the office's own site shows bhimadmunicipality@gmail.com, which is on the card.",
+   "seen_on": "http://bhimadmun.gov.np/"
+  },
+  {
+   "id": "lg-bhimphedimun",
+   "kind": "phone changed",
+   "detail": "The official list has 057410066; the office's own site shows 057410077, which is on the card.",
+   "seen_on": "http://bhimphedimun.gov.np/"
+  },
+  {
+   "id": "lg-bhimphedimun",
+   "kind": "email changed",
+   "detail": "The official list has ito.bhimphedimun@gmail.com; the office's own site shows info@bhimphedimun.gov.np, which is on the card.",
+   "seen_on": "http://bhimphedimun.gov.np/"
+  },
+  {
+   "id": "lg-bhimsenthapamun",
+   "kind": "email changed",
+   "detail": "The official list has info@bhimsenmun.gov.np; the office's own site shows bhimsenthapagaupalika@gmail.com, which is on the card.",
+   "seen_on": "https://bhimsenthapamun.gov.np/"
+  },
+  {
+   "id": "lg-bhotkholamun",
+   "kind": "email changed",
+   "detail": "The official list has bhotkholamun@gmail.com; the office's own site shows info@bhotkholamun.gov.np, which is on the card.",
+   "seen_on": "https://bhotkholamun.gov.np/"
+  },
+  {
+   "id": "lg-bhumemun",
+   "kind": "email changed",
+   "detail": "The official list has bhumemun@gmail.com; the office's own site shows ito.bhumemun@gmail.com, which is on the card.",
+   "seen_on": "http://bhumemun.gov.np/"
+  },
+  {
+   "id": "lg-bhumlumun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9851219653, which is on the card.",
+   "seen_on": "http://bhumlumun.gov.np/"
+  },
+  {
+   "id": "lg-birtamodmun",
+   "kind": "email changed",
+   "detail": "The official list has info@birtamodmun.gov.np; the office's own site shows btmnp53@gmail.com, itobirtamode@gmail.com, which is on the card.",
+   "seen_on": "http://birtamodmun.gov.np/"
+  },
+  {
+   "id": "lg-bishnumun",
+   "kind": "email changed",
+   "detail": "The official list has info@bishnumun.gov.np; the office's own site shows ito.bishnumun@gmail.com, which is on the card.",
+   "seen_on": "http://bishnumun.gov.np/"
+  },
+  {
+   "id": "lg-bishrampurmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9855015180, which is on the card.",
+   "seen_on": "http://bishrampurmun.gov.np/"
+  },
+  {
+   "id": "lg-brahmapurimun",
+   "kind": "email changed",
+   "detail": "The official list has brahmpurigp.sarlahi@gmail.com; the office's own site shows brahmpuri.g.p.sarlahi@gmail.com, info@brahmapurimun.gov.np, which is on the card.",
+   "seen_on": "http://brahmapurimun.gov.np/"
+  },
+  {
+   "id": "lg-budhigangamunbajura",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows ०९७५९४१४४, which is on the card.",
+   "seen_on": "http://budhigangamunbajura.gov.np/"
+  },
+  {
+   "id": "lg-budhigangamunbajura",
+   "kind": "email changed",
+   "detail": "The official list has info@budhigangamunbajura.gov.np; the office's own site shows ito.budhigangamun7@gmail.com, which is on the card.",
+   "seen_on": "http://budhigangamunbajura.gov.np/"
+  },
+  {
+   "id": "lg-bulingtarmun",
+   "kind": "email changed",
+   "detail": "The official list has info@bulingtarmun.gov.np; the office's own site shows bulingtargaunpalika@gmail.com, which is on the card.",
+   "seen_on": "http://bulingtarmun.gov.np/"
+  },
+  {
+   "id": "lg-chainpurmun",
+   "kind": "phone changed",
+   "detail": "The official list has 029-570131; the office's own site shows 9852077111, which is on the card.",
+   "seen_on": "https://chainpurmun.gov.np/"
+  },
+  {
+   "id": "lg-chainpurmun",
+   "kind": "email changed",
+   "detail": "The official list has info@chainpurmun.gov.np; the office's own site shows chainpurmun@gmail.com, which is on the card.",
+   "seen_on": "https://chainpurmun.gov.np/"
+  },
+  {
+   "id": "lg-chandannathmun",
+   "kind": "email changed",
+   "detail": "The official list has info@chandannathmun.gov.np; the office's own site shows cmjumla@gmail.com, which is on the card.",
+   "seen_on": "http://chandannathmun.gov.np/"
+  },
+  {
+   "id": "lg-chandrapurmun",
+   "kind": "phone changed",
+   "detail": "The official list has 055-540200; the office's own site shows 9855061411, which is on the card.",
+   "seen_on": "http://chandrapurmun.gov.np/"
+  },
+  {
+   "id": "lg-chandrapurmun",
+   "kind": "email changed",
+   "detail": "The official list has info@chandrapurmun.gov.np; the office's own site shows chandrapunicipality@gmail.com, which is on the card.",
+   "seen_on": "http://chandrapurmun.gov.np/"
+  },
+  {
+   "id": "lg-chankhelimun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9858391882, 9769516891, which is on the card.",
+   "seen_on": "http://chankhelimun.gov.np/"
+  },
+  {
+   "id": "lg-chapakotmun",
+   "kind": "phone changed",
+   "detail": "The official list has 063411080; the office's own site shows 063-411080/81, which is on the card.",
+   "seen_on": "http://chapakotmun.gov.np/"
+  },
+  {
+   "id": "lg-chaurpatimun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9864984151, which is on the card.",
+   "seen_on": "http://chaurpatimun.gov.np"
+  },
+  {
+   "id": "lg-chautarasangachowkgadhimun",
+   "kind": "phone changed",
+   "detail": "The official list has 011-620477; the office's own site shows 011-620313, which is on the card.",
+   "seen_on": "http://chautarasangachowkgadhimun.gov.np/"
+  },
+  {
+   "id": "lg-chautarasangachowkgadhimun",
+   "kind": "email changed",
+   "detail": "The official list has info@chautaramun.gov.np; the office's own site shows chautaramun@gmail.com, which is on the card.",
+   "seen_on": "http://chautarasangachowkgadhimun.gov.np/"
+  },
+  {
+   "id": "lg-chhedagadmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9858089517, which is on the card.",
+   "seen_on": "http://chhedagadmun.gov.np/"
+  },
+  {
+   "id": "lg-chhededahamun",
+   "kind": "phone changed",
+   "detail": "The official list has 096-690801; the office's own site shows 9858076268, which is on the card.",
+   "seen_on": "http://chhededahamun.gov.np/"
+  },
+  {
+   "id": "lg-chichilamun",
+   "kind": "email changed",
+   "detail": "The official list has info@chichilamun.gov.np; the office's own site shows chichilagaunpalika@gmail.com, which is on the card.",
+   "seen_on": "https://chichilamun.gov.np/"
+  },
+  {
+   "id": "lg-chingadmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9858049022, which is on the card.",
+   "seen_on": "http://chingadmun.gov.np/"
+  },
+  {
+   "id": "lg-chulachulimun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9852650011, which is on the card.",
+   "seen_on": "http://chulachulimun.gov.np/"
+  },
+  {
+   "id": "lg-churemun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9858477012, which is on the card.",
+   "seen_on": "http://churemun.gov.np/"
+  },
+  {
+   "id": "lg-damakmun",
+   "kind": "phone changed",
+   "detail": "The official list has 023-580137; the office's own site shows 023597000, which is on the card.",
+   "seen_on": "http://damakmun.gov.np/"
+  },
+  {
+   "id": "lg-darmamun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9849280629, which is on the card.",
+   "seen_on": "https://darmamun.gov.np/"
+  },
+  {
+   "id": "lg-darmamun",
+   "kind": "email changed",
+   "detail": "The official list has info@darmamun.gov.np; the office's own site shows ito.darmamun@gmail.com, which is on the card.",
+   "seen_on": "https://darmamun.gov.np/"
+  },
+  {
+   "id": "lg-deumaimun",
+   "kind": "phone changed",
+   "detail": "The official list has 027-400001; the office's own site shows 9862397719, which is on the card.",
+   "seen_on": "http://deumaimun.gov.np/"
+  },
+  {
+   "id": "lg-deumaimun",
+   "kind": "email changed",
+   "detail": "The official list has info@deumaimun.gov.np; the office's own site shows deumai.nagarpalika@gmail.com, which is on the card.",
+   "seen_on": "http://deumaimun.gov.np/"
+  },
+  {
+   "id": "lg-devghatmun",
+   "kind": "email changed",
+   "detail": "The official list has info@devghatmun.gov.np; the office's own site shows devghat.ruralmun@gmail.com, which is on the card.",
+   "seen_on": "http://devghatmun.gov.np/"
+  },
+  {
+   "id": "lg-devtalmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9855048590, which is on the card.",
+   "seen_on": "http://devtalmun.gov.np/"
+  },
+  {
+   "id": "lg-devtalmun",
+   "kind": "email changed",
+   "detail": "The official list has info@devtalmun.gov.np; the office's own site shows devtalgaupalika2073@gmail.com, ito.devtalmun@gmail.com, which is on the card.",
+   "seen_on": "http://devtalmun.gov.np/"
+  },
+  {
+   "id": "lg-dewahigonahimun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows ९८५५०४३८१८, which is on the card.",
+   "seen_on": "http://dewahigonahimun.gov.np/"
+  },
+  {
+   "id": "lg-dhakarimun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9864811311, which is on the card.",
+   "seen_on": "http://dhakarimun.gov.np"
+  },
+  {
+   "id": "lg-dhakarimun",
+   "kind": "email changed",
+   "detail": "The official list has info@dhakarimun.gov.np; the office's own site shows ito.dhakarimun@gmail.com, dhakarimun@gmail.com, which is on the card.",
+   "seen_on": "http://dhakarimun.gov.np"
+  },
+  {
+   "id": "lg-dhanapalthanmun",
+   "kind": "email changed",
+   "detail": "The official list has info@dhanapalthanmun.gov.np; the office's own site shows dhanpalthanmun@gmail.com, dhanapalthanmun@gmail.com, which is on the card.",
+   "seen_on": "http://dhanapalthanmun.gov.np/"
+  },
+  {
+   "id": "lg-dhanaujimun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9817887013, which is on the card.",
+   "seen_on": "http://dhanaujimun.gov.np/"
+  },
+  {
+   "id": "lg-dhangadhimaimun",
+   "kind": "email changed",
+   "detail": "The official list has info@dhangadhimaimun.gov.np; the office's own site shows mundhangadhi@gmail.com, which is on the card.",
+   "seen_on": "http://dhangadhimaimun.gov.np/"
+  },
+  {
+   "id": "lg-dhankaulmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9817679617, which is on the card.",
+   "seen_on": "http://dhankaulmun.gov.np/"
+  },
+  {
+   "id": "lg-dharmadevimun",
+   "kind": "phone changed",
+   "detail": "The official list has 029-414006; the office's own site shows ९८५२०६०७७८, which is on the card.",
+   "seen_on": "https://www.dharmadevimun.gov.np/"
+  },
+  {
+   "id": "lg-dhorpatanmun",
+   "kind": "email changed",
+   "detail": "The official list has info@dhorpatanmun.gov.np; the office's own site shows dhorpatanmunicipality10@gmail.com, ito.dhorpatanmun@gmail.com, which is on the card.",
+   "seen_on": "https://dhorpatanmun.gov.np/"
+  },
+  {
+   "id": "lg-dhulikhelmun",
+   "kind": "phone changed",
+   "detail": "The official list has 011-490324; the office's own site shows 011-490330, which is on the card.",
+   "seen_on": "https://www.dhulikhelmun.gov.np/"
+  },
+  {
+   "id": "lg-dhulikhelmun",
+   "kind": "email changed",
+   "detail": "The official list has info@dhulikhelmun.gov.np; the office's own site shows info.dhulikhel@gmail.com, which is on the card.",
+   "seen_on": "https://www.dhulikhelmun.gov.np/"
+  },
+  {
+   "id": "lg-dhunibeshimun",
+   "kind": "email changed",
+   "detail": "The official list has dhunibeshimun@gmail.com; the office's own site shows info@dhunibeshimun.gov.np, dhunineshimun@gmail.com, ito1.dhunibeshi@gmail.com, which is on the card.",
+   "seen_on": "http://dhunibeshimun.gov.np/"
+  },
+  {
+   "id": "lg-dodharachandanimun",
+   "kind": "phone changed",
+   "detail": "The official list has 099-400030; the office's own site shows 099400184, which is on the card.",
+   "seen_on": "https://dodharachandanimun.gov.np/"
+  },
+  {
+   "id": "lg-dodharachandanimun",
+   "kind": "email changed",
+   "detail": "The official list has dcmun1015@gmail.com; the office's own site shows ito.dodharachandanimun@gmail.com, which is on the card.",
+   "seen_on": "https://dodharachandanimun.gov.np/"
+  },
+  {
+   "id": "lg-dolpobuddhamun",
+   "kind": "email changed",
+   "detail": "The official list has info@dolpobuddhamun.gov.np; the office's own site shows ito.dolpobuddhamundolpa@gmail.com, which is on the card.",
+   "seen_on": "https://dolpobuddhamun.gov.np/"
+  },
+  {
+   "id": "lg-dorambamun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9854066600, which is on the card.",
+   "seen_on": "http://dorambamun.gov.np/"
+  },
+  {
+   "id": "lg-dorambamun",
+   "kind": "email changed",
+   "detail": "The official list has info@dorambamun.gov.np; the office's own site shows dorambamun@gmail.com, which is on the card.",
+   "seen_on": "http://dorambamun.gov.np/"
+  },
+  {
+   "id": "lg-dordimun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows ०६६-५९०४४४, ०६६-५९०४४६, which is on the card.",
+   "seen_on": "http://dordimun.gov.np/"
+  },
+  {
+   "id": "lg-dudhpokharimun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9856000735, which is on the card.",
+   "seen_on": "http://dudhpokharimun.gov.np/"
+  },
+  {
+   "id": "lg-dudhpokharimun",
+   "kind": "email changed",
+   "detail": "The official list has info@dudhpokharimun.gov.np; the office's own site shows ito.doodhpokharimun@gmail.com, which is on the card.",
+   "seen_on": "http://dudhpokharimun.gov.np/"
+  },
+  {
+   "id": "lg-duduwamun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9848506570, 9840064872, which is on the card.",
+   "seen_on": "http://duduwamun.gov.np/"
+  },
+  {
+   "id": "lg-dullumun",
+   "kind": "phone changed",
+   "detail": "The official list has 089-411038; the office's own site shows ०८९-४११०४१, which is on the card.",
+   "seen_on": "http://dullumun.gov.np/"
+  },
+  {
+   "id": "lg-dungeshwormun",
+   "kind": "email changed",
+   "detail": "The official list has info@dungeshwormun.gov.np; the office's own site shows ito.dungeshwormun@gmail.com, which is on the card.",
+   "seen_on": "https://dungeshwormun.gov.np/"
+  },
+  {
+   "id": "lg-durgabhagawatimun",
+   "kind": "phone changed",
+   "detail": "The official list has 055-400041; the office's own site shows 9855043987, which is on the card.",
+   "seen_on": "http://durgabhagawatimun.gov.np/"
+  },
+  {
+   "id": "lg-durgabhagawatimun",
+   "kind": "email changed",
+   "detail": "The official list has ito.durgabhagawatimun@gmail.com; the office's own site shows durgabhagwatigaupalika@gmail.com, which is on the card.",
+   "seen_on": "http://durgabhagawatimun.gov.np/"
+  },
+  {
+   "id": "lg-ekdaramun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows ९८५४०३३०१०, which is on the card.",
+   "seen_on": "http://ekdaramun.gov.np/"
+  },
+  {
+   "id": "lg-galkotmun",
+   "kind": "phone changed",
+   "detail": "The official list has 068412111; the office's own site shows 068412110, 9857648111, which is on the card.",
+   "seen_on": "https://galkotmun.gov.np/"
+  },
+  {
+   "id": "lg-galkotmun",
+   "kind": "email changed",
+   "detail": "The official list has info@galkotmun.gov.np; the office's own site shows galkotmunicipality@gmail.com, which is on the card.",
+   "seen_on": "https://galkotmun.gov.np/"
+  },
+  {
+   "id": "lg-galyangmun",
+   "kind": "phone changed",
+   "detail": "The official list has 063-460129; the office's own site shows 063460144, which is on the card.",
+   "seen_on": "https://galyangmun.gov.np/"
+  },
+  {
+   "id": "lg-gandakimun",
+   "kind": "email changed",
+   "detail": "The official list has info@gandakimun.gov.np; the office's own site shows gandakirm@gmail.com, which is on the card.",
+   "seen_on": "http://gandakimun.gov.np/"
+  },
+  {
+   "id": "lg-ganeshmancharnathmun",
+   "kind": "email changed",
+   "detail": "The official list has ganeshmancharnath@gmail.com; the office's own site shows info@ganeshmancharnathmun.gov.np, which is on the card.",
+   "seen_on": "http://ganeshmancharnathmun.gov.np/"
+  },
+  {
+   "id": "lg-gangadevmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9857877042, 9845570400, which is on the card.",
+   "seen_on": "http://gangadevmun.gov.np/"
+  },
+  {
+   "id": "lg-gangadevmun",
+   "kind": "email changed",
+   "detail": "The official list has info@gangadevmun.gov.np; the office's own site shows gangadevmun@gmail.com, which is on the card.",
+   "seen_on": "http://gangadevmun.gov.np/"
+  },
+  {
+   "id": "lg-gangajamunamun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9851208965, which is on the card.",
+   "seen_on": "https://gangajamunamun.gov.np/"
+  },
+  {
+   "id": "lg-gangajamunamun",
+   "kind": "email changed",
+   "detail": "The official list has info@gangajamunamun.gov.np; the office's own site shows gangajamunamun@gmail.com, which is on the card.",
+   "seen_on": "https://gangajamunamun.gov.np/"
+  },
+  {
+   "id": "lg-garudamun",
+   "kind": "phone changed",
+   "detail": "The official list has 055-565201; the office's own site shows 9855089111, which is on the card.",
+   "seen_on": "http://garudamun.gov.np/"
+  },
+  {
+   "id": "lg-garudamun",
+   "kind": "email changed",
+   "detail": "The official list has itofficer.garudamun@gmail.com; the office's own site shows info@garudamun.gov.np, cao@garudamun.gov.np, suchanaadhikari@garudamun.gov.np, ito@garudamun.gov.np, which is on the card.",
+   "seen_on": "http://garudamun.gov.np/"
+  },
+  {
+   "id": "lg-gaurishankarmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9854045172, which is on the card.",
+   "seen_on": "http://gaurishankarmun.gov.np/"
+  },
+  {
+   "id": "lg-gaurishankarmun",
+   "kind": "email changed",
+   "detail": "The official list has info@gaurishankarmun.gov.np; the office's own site shows ito.gaurishankarmun@gmail.com, gaurishankarrm0@gmail.com, which is on the card.",
+   "seen_on": "http://gaurishankarmun.gov.np/"
+  },
+  {
+   "id": "lg-gaurmun",
+   "kind": "phone changed",
+   "detail": "The official list has 055-520294; the office's own site shows +977 55-521634, which is on the card.",
+   "seen_on": "http://gaurmun.gov.np/"
+  },
+  {
+   "id": "lg-gaushalamun",
+   "kind": "email changed",
+   "detail": "The official list has info@gaushalamun.gov.np; the office's own site shows gaushalamunicipality@gmail.com, which is on the card.",
+   "seen_on": "https://gaushalamun.gov.np/"
+  },
+  {
+   "id": "lg-gharapjhongmun",
+   "kind": "email changed",
+   "detail": "The official list has info@gharapjhongmun.gov.np; the office's own site shows gharapjhongrmunicpality@gmail.com, which is on the card.",
+   "seen_on": "http://gharapjhongmun.gov.np/"
+  },
+  {
+   "id": "lg-ghodaghodimun",
+   "kind": "phone changed",
+   "detail": "The official list has 091-403026; the office's own site shows ०९१-४०३०६४, ०९१-४०३०२९, which is on the card.",
+   "seen_on": "http://ghodaghodimun.gov.np/"
+  },
+  {
+   "id": "lg-ghyanglekhmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9854087888, which is on the card.",
+   "seen_on": "http://ghyanglekhmun.gov.np/"
+  },
+  {
+   "id": "lg-godawarimunlalitpur",
+   "kind": "email changed",
+   "detail": "The official list has godawari.nagarpalika@gmail.com; the office's own site shows info@godawarimunlalitpur.gov.np, which is on the card.",
+   "seen_on": "http://godawarimunlalitpur.gov.np/"
+  },
+  {
+   "id": "lg-golanjormun",
+   "kind": "phone changed",
+   "detail": "The official list has 047-692025; the office's own site shows 9761739443, 9854042773, which is on the card.",
+   "seen_on": "http://golanjormun.gov.np/"
+  },
+  {
+   "id": "lg-golbazarmun",
+   "kind": "phone changed",
+   "detail": "The official list has 033-540499; the office's own site shows 9852827111, which is on the card.",
+   "seen_on": "http://golbazarmun.gov.np/"
+  },
+  {
+   "id": "lg-gorkhamun",
+   "kind": "phone changed",
+   "detail": "The official list has 064-420696; the office's own site shows 064420269, which is on the card.",
+   "seen_on": "http://gorkhamun.gov.np/"
+  },
+  {
+   "id": "lg-gorkhamun",
+   "kind": "email changed",
+   "detail": "The official list has info@gorkhamun.gov.np; the office's own site shows gorkhamun@gmail.com, which is on the card.",
+   "seen_on": "http://gorkhamun.gov.np/"
+  },
+  {
+   "id": "lg-gosaikundamun",
+   "kind": "email changed",
+   "detail": "The official list has gosaikundapalika@gmail.com; the office's own site shows info@gosaikundamun.gov.np, which is on the card.",
+   "seen_on": "https://gosaikundamun.gov.np/"
+  },
+  {
+   "id": "lg-gulariyamun",
+   "kind": "phone changed",
+   "detail": "The official list has 084-420412; the office's own site shows 084-420490, which is on the card.",
+   "seen_on": "http://gulariyamun.gov.np/"
+  },
+  {
+   "id": "lg-guransmun",
+   "kind": "phone changed",
+   "detail": "The official list has 089-690612; the office's own site shows 089590501, which is on the card.",
+   "seen_on": "https://guransmun.gov.np/"
+  },
+  {
+   "id": "lg-gurbhakotmun",
+   "kind": "phone changed",
+   "detail": "The official list has 083-410071; the office's own site shows 9858065111, which is on the card.",
+   "seen_on": "http://gurbhakotmun.gov.np/"
+  },
+  {
+   "id": "lg-guthichaurmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9848300183, which is on the card.",
+   "seen_on": "http://guthichaurmun.gov.np/"
+  },
+  {
+   "id": "lg-guthichaurmun",
+   "kind": "email changed",
+   "detail": "The official list has info@guthichaurmun.gov.np; the office's own site shows ito.guthichaurmun@gmail.com, which is on the card.",
+   "seen_on": "http://guthichaurmun.gov.np/"
+  },
+  {
+   "id": "lg-haldibarimun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows +9779852640451, which is on the card.",
+   "seen_on": "http://haldibarimun.gov.np/"
+  },
+  {
+   "id": "lg-hariharpurgadhimun",
+   "kind": "phone changed",
+   "detail": "The official list has 047-692040; the office's own site shows 9854045237, which is on the card.",
+   "seen_on": "http://hariharpurgadhimun.gov.np/"
+  },
+  {
+   "id": "lg-harinasmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9856007515, which is on the card.",
+   "seen_on": "https://harinasmun.gov.np/"
+  },
+  {
+   "id": "lg-haripurmun",
+   "kind": "phone changed",
+   "detail": "The official list has 046-411032; the office's own site shows 046411031, which is on the card.",
+   "seen_on": "http://haripurmun.gov.np/"
+  },
+  {
+   "id": "lg-hatuwagadhimun",
+   "kind": "email changed",
+   "detail": "The official list has ito.hatuwagadhimun@gmail.com; the office's own site shows hatuwagadhi.ruralmunicipality@gmail.com, which is on the card.",
+   "seen_on": "http://hatuwagadhimun.gov.np/"
+  },
+  {
+   "id": "lg-helambumun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9851348477, which is on the card.",
+   "seen_on": "http://helambumun.gov.np/"
+  },
+  {
+   "id": "lg-hilihangmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows ९८५२६८४४७७, which is on the card.",
+   "seen_on": "http://hilihangmun.gov.np/"
+  },
+  {
+   "id": "lg-himamun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows ९८५८०७७७१९, which is on the card.",
+   "seen_on": "http://himamun.gov.np/"
+  },
+  {
+   "id": "lg-ichchhakamanamun",
+   "kind": "email changed",
+   "detail": "The official list has ichchhakamanaruralmun@gmail.com; the office's own site shows info@ichchhakamanamun.gov.np, which is on the card.",
+   "seen_on": "http://ichchhakamanamun.gov.np/"
+  },
+  {
+   "id": "lg-indrasarowarmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9855085607, 9855073606, which is on the card.",
+   "seen_on": "http://indrasarowarmun.gov.np/"
+  },
+  {
+   "id": "lg-indrawatimun",
+   "kind": "phone changed",
+   "detail": "The official list has 01-6203090; the office's own site shows ९८५१२१००१३, which is on the card.",
+   "seen_on": "http://indrawatimun.gov.np/"
+  },
+  {
+   "id": "lg-indrawatimun",
+   "kind": "email changed",
+   "detail": "The official list has info@indrawatimun.gov.np; the office's own site shows indrawatigaupalika@gmail.com, which is on the card.",
+   "seen_on": "http://indrawatimun.gov.np/"
+  },
+  {
+   "id": "lg-ishnathmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9855040310, which is on the card.",
+   "seen_on": "http://ishnathmun.gov.np/"
+  },
+  {
+   "id": "lg-ishworpurmun",
+   "kind": "email changed",
+   "detail": "The official list has ishworpur2071@gmail.com; the office's own site shows ito.ishworpurmun@gmail.com, which is on the card.",
+   "seen_on": "http://ishworpurmun.gov.np/"
+  },
+  {
+   "id": "lg-jagdullamun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows ९८६१९४१८३०, which is on the card.",
+   "seen_on": "https://jagdullamun.gov.np/"
+  },
+  {
+   "id": "lg-jagganathmun",
+   "kind": "email changed",
+   "detail": "The official list has info@jagganathmun.gov.np; the office's own site shows ito.jagannathmun@gmail.com, which is on the card.",
+   "seen_on": "http://jagganathmun.gov.np/"
+  },
+  {
+   "id": "lg-jahadamun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 021-591155, which is on the card.",
+   "seen_on": "http://jahadamun.gov.np/"
+  },
+  {
+   "id": "lg-jahadamun",
+   "kind": "email changed",
+   "detail": "The official list has jahadagaupalika@gmail.com; the office's own site shows info@jahadamun.gov.np, which is on the card.",
+   "seen_on": "http://jahadamun.gov.np/"
+  },
+  {
+   "id": "lg-jaljalamun",
+   "kind": "phone changed",
+   "detail": "The official list has 069522001; the office's own site shows ०६९-५२२००२, which is on the card.",
+   "seen_on": "http://www.jaljalamun.gov.np"
+  },
+  {
+   "id": "lg-janakimunbanke",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9858043121, which is on the card.",
+   "seen_on": "http://janakimunbanke.gov.np/"
+  },
+  {
+   "id": "lg-janakimunkailali",
+   "kind": "email changed",
+   "detail": "The official list has janakiruralmun@gmail.com; the office's own site shows ito@janakimunkailali.gov.np, ito.janakimun1@gmail.com, which is on the card.",
+   "seen_on": "http://janakimunkailali.gov.np/"
+  },
+  {
+   "id": "lg-jantedhungamun",
+   "kind": "email changed",
+   "detail": "The official list has info@jantedhungamun.gov.np; the office's own site shows jantedhungarmo@gmail.com, which is on the card.",
+   "seen_on": "http://jantedhungamun.gov.np/"
+  },
+  {
+   "id": "lg-jhapamun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows +9779802313620, which is on the card.",
+   "seen_on": "http://jhapamun.gov.np/"
+  },
+  {
+   "id": "lg-jhimrukmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9857836005, which is on the card.",
+   "seen_on": "http://jhimrukmun.gov.np/"
+  },
+  {
+   "id": "lg-jhimrukmun",
+   "kind": "email changed",
+   "detail": "The official list has info@jhimrukmun.gov.np; the office's own site shows jhimrukmun@gmail.com, which is on the card.",
+   "seen_on": "http://jhimrukmun.gov.np/"
+  },
+  {
+   "id": "lg-jirimun",
+   "kind": "phone changed",
+   "detail": "The official list has 049-414002; the office's own site shows 049414002/3, which is on the card.",
+   "seen_on": "http://jirimun.gov.np/"
+  },
+  {
+   "id": "lg-jorayalmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9858488039, which is on the card.",
+   "seen_on": "https://jorayalmun.gov.np/"
+  },
+  {
+   "id": "lg-joshipurmun",
+   "kind": "phone changed",
+   "detail": "The official list has 091-401102; the office's own site shows ०९१-४०११०१, which is on the card.",
+   "seen_on": "http://joshipurmun.gov.np/"
+  },
+  {
+   "id": "lg-kaikemun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9864240036, 9858366644, 9768778421, which is on the card.",
+   "seen_on": "https://kaikemun.gov.np/"
+  },
+  {
+   "id": "lg-kailarimun",
+   "kind": "email changed",
+   "detail": "The official list has info@kailarimun.gov.np; the office's own site shows kailarigaupalika@gmail.com, which is on the card.",
+   "seen_on": "http://kailarimun.gov.np/"
+  },
+  {
+   "id": "lg-kailashmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows ९८५५०१३४५९, which is on the card.",
+   "seen_on": "http://kailashmun.gov.np/"
+  },
+  {
+   "id": "lg-kaligandakimunsyangja",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9856000070, which is on the card.",
+   "seen_on": "https://kaligandakimunsyangja.gov.np/"
+  },
+  {
+   "id": "lg-kalimatimun",
+   "kind": "email changed",
+   "detail": "The official list has info@kalimatimun.gov.np; the office's own site shows ito.kalimatigaupalika@gmail.com, which is on the card.",
+   "seen_on": "http://kalimatimun.gov.np/"
+  },
+  {
+   "id": "lg-kamalamaimun",
+   "kind": "phone changed",
+   "detail": "The official list has 047-520245; the office's own site shows 047-520240, 047-590111, which is on the card.",
+   "seen_on": "https://kamalamaimun.gov.np/"
+  },
+  {
+   "id": "lg-kamalbazarmun",
+   "kind": "email changed",
+   "detail": "The official list has Kamalbazarmun@gmail.com; the office's own site shows info@kamalbazarmun.gov.np, which is on the card.",
+   "seen_on": "http://kamalbazarmun.gov.np"
+  },
+  {
+   "id": "lg-kanchanmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows ९८५७०८८२४६, which is on the card.",
+   "seen_on": "http://kanchanmun.gov.np/"
+  },
+  {
+   "id": "lg-kanepokharimun",
+   "kind": "phone changed",
+   "detail": "The official list has 021-585155; the office's own site shows 9869066141, which is on the card.",
+   "seen_on": "http://kanepokharimun.gov.np/"
+  },
+  {
+   "id": "lg-kankaimun",
+   "kind": "phone changed",
+   "detail": "The official list has 023-401111; the office's own site shows 023-401144, which is on the card.",
+   "seen_on": "http://kankaimun.gov.np/"
+  },
+  {
+   "id": "lg-kapurkotmun",
+   "kind": "phone changed",
+   "detail": "The official list has 088410069; the office's own site shows 9857844700, which is on the card.",
+   "seen_on": "http://kapurkotmun.gov.np/"
+  },
+  {
+   "id": "lg-kapurkotmun",
+   "kind": "email changed",
+   "detail": "The official list has kapurkotruralmun073@gmail.com; the office's own site shows ito.kapurkotmun@gmail.com, which is on the card.",
+   "seen_on": "http://kapurkotmun.gov.np/"
+  },
+  {
+   "id": "lg-kataharimun",
+   "kind": "email changed",
+   "detail": "The official list has kataharigaupalika@gmail.com; the office's own site shows info@kataharimun.gov.np, which is on the card.",
+   "seen_on": "http://kataharimun.gov.np/"
+  },
+  {
+   "id": "lg-katarimun",
+   "kind": "email changed",
+   "detail": "The official list has info@katarimun.gov.np; the office's own site shows ict.katarimun@gmail.com, which is on the card.",
+   "seen_on": "https://www.katarimun.gov.np/"
+  },
+  {
+   "id": "lg-kathekholamun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9857625101, which is on the card.",
+   "seen_on": "http://kathekholamun.gov.np/"
+  },
+  {
+   "id": "lg-kaudenamun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows +977-9854039200, +9779851105128, which is on the card.",
+   "seen_on": "http://kaudenamun.gov.np/"
+  },
+  {
+   "id": "lg-kepilasgadhimun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9852849561, which is on the card.",
+   "seen_on": "http://kepilasgadhimun.gov.np/"
+  },
+  {
+   "id": "lg-khajuramun",
+   "kind": "phone changed",
+   "detail": "The official list has 081-560187; the office's own site shows ९८५८०७७७४४, which is on the card.",
+   "seen_on": "http://khajuramun.gov.np/"
+  },
+  {
+   "id": "lg-khandachakramun",
+   "kind": "phone changed",
+   "detail": "The official list has 087-440012; the office's own site shows 9858366512, which is on the card.",
+   "seen_on": "http://khandachakramun.gov.np"
+  },
+  {
+   "id": "lg-khandachakramun",
+   "kind": "email changed",
+   "detail": "The official list has info@khandachakramun.gov.np; the office's own site shows ito.khandachakra@gmail.com, info@khndachakramun.gov.np, which is on the card.",
+   "seen_on": "http://khandachakramun.gov.np"
+  },
+  {
+   "id": "lg-khandadevimun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9854023600, 9854056600, which is on the card.",
+   "seen_on": "http://khandadevimun.gov.np/"
+  },
+  {
+   "id": "lg-khandbarimun",
+   "kind": "phone changed",
+   "detail": "The official list has 029-560254; the office's own site shows ०२९५६०१४१, which is on the card.",
+   "seen_on": "https://khandbarimun.gov.np/"
+  },
+  {
+   "id": "lg-khandbarimun",
+   "kind": "email changed",
+   "detail": "The official list has info@khandbarimun.gov.np; the office's own site shows khandbari.mun@gmail.com, which is on the card.",
+   "seen_on": "https://khandbarimun.gov.np/"
+  },
+  {
+   "id": "lg-khanikholamun",
+   "kind": "email changed",
+   "detail": "The official list has info@khanikholamun.gov.np; the office's own site shows khanikholamun@gmail.com, which is on the card.",
+   "seen_on": "http://khanikholamun.gov.np/"
+  },
+  {
+   "id": "lg-khaniyabasmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows +977-9851332458, which is on the card.",
+   "seen_on": "http://khaniyabasmun.gov.np/"
+  },
+  {
+   "id": "lg-kharpunathmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9863511332, which is on the card.",
+   "seen_on": "http://kharpunathmun.gov.np/"
+  },
+  {
+   "id": "lg-kharpunathmun",
+   "kind": "email changed",
+   "detail": "The official list has kharpunathmun@gmail.com; the office's own site shows ito.kharpunathmun@gmail.com, which is on the card.",
+   "seen_on": "http://kharpunathmun.gov.np/"
+  },
+  {
+   "id": "lg-khijidembamun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows ९८६३०१३०१२, which is on the card.",
+   "seen_on": "http://khijidembamun.gov.np/"
+  },
+  {
+   "id": "lg-khotehangmun",
+   "kind": "phone changed",
+   "detail": "The official list has 036-413045; the office's own site shows 9852826042, which is on the card.",
+   "seen_on": "http://khotehangmun.gov.np/"
+  },
+  {
+   "id": "lg-khumbupasanglhamumun",
+   "kind": "phone changed",
+   "detail": "The official list has 038-420525; the office's own site shows ०३८५९००४६, which is on the card.",
+   "seen_on": "https://khumbupasanglhamumun.gov.np/"
+  },
+  {
+   "id": "lg-kirtipurmun",
+   "kind": "phone changed",
+   "detail": "The official list has 01-4331693; the office's own site shows ०१-४३३१११०, ०१-४३३१३८१, which is on the card.",
+   "seen_on": "http://kirtipurmun.gov.np/"
+  },
+  {
+   "id": "lg-kirtipurmun",
+   "kind": "email changed",
+   "detail": "The official list has ict.munkirtipur@gmail.com; the office's own site shows info@kirtipurmun.gov.np, which is on the card.",
+   "seen_on": "http://kirtipurmun.gov.np/"
+  },
+  {
+   "id": "lg-kisinghmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows ९८५८७८९९९१, which is on the card.",
+   "seen_on": "https://kisinghmun.gov.np/"
+  },
+  {
+   "id": "lg-kohalpurmun",
+   "kind": "phone changed",
+   "detail": "The official list has 081-540009; the office's own site shows 9858067111, which is on the card.",
+   "seen_on": "http://kohalpurmun.gov.np/"
+  },
+  {
+   "id": "lg-kolhabimun",
+   "kind": "email changed",
+   "detail": "The official list has info@kolhabimun.gov.np; the office's own site shows kolhvinagar2071@gmail.com, which is on the card.",
+   "seen_on": "http://kolhabimun.gov.np/"
+  },
+  {
+   "id": "lg-konjyosommun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9851420100, which is on the card.",
+   "seen_on": "http://konjyosommun.gov.np/"
+  },
+  {
+   "id": "lg-krishnapurmun",
+   "kind": "email changed",
+   "detail": "The official list has info@krishnapurmun.gov.np; the office's own site shows ito.krishnapurmun@gmail.com, which is on the card.",
+   "seen_on": "https://krishnapurmun.gov.np/"
+  },
+  {
+   "id": "lg-kummayakmun",
+   "kind": "email changed",
+   "detail": "The official list has info@kummayakmun.gov.np; the office's own site shows kummayakgaupalika@gmail.com, which is on the card.",
+   "seen_on": "http://kummayakmun.gov.np/"
+  },
+  {
+   "id": "lg-kushemun",
+   "kind": "phone changed",
+   "detail": "The official list has 081-695060; the office's own site shows 9858075325, which is on the card.",
+   "seen_on": "http://kushemun.gov.np/"
+  },
+  {
+   "id": "lg-kushemun",
+   "kind": "email changed",
+   "detail": "The official list has info@kushemun.gov.np; the office's own site shows ito.kushemun@gmail.com, kusheruralmunicipality@gmail.com, which is on the card.",
+   "seen_on": "http://kushemun.gov.np/"
+  },
+  {
+   "id": "lg-kwholasotharmun",
+   "kind": "email changed",
+   "detail": "The official list has kwholasotharrmun@gmail.com; the office's own site shows info@kwholasotharmun.gov.np, which is on the card.",
+   "seen_on": "http://kwholasotharmun.gov.np/"
+  },
+  {
+   "id": "lg-lahanmun",
+   "kind": "email changed",
+   "detail": "The official list has info@lahanmun.gov.np; the office's own site shows lahan.municipal@gmail.com, which is on the card.",
+   "seen_on": "http://lahanmun.gov.np/"
+  },
+  {
+   "id": "lg-lamahimun",
+   "kind": "phone changed",
+   "detail": "The official list has 082-540850; the office's own site shows 082540050, which is on the card.",
+   "seen_on": "https://lamahimun.gov.np/"
+  },
+  {
+   "id": "lg-lamkichuhamun",
+   "kind": "phone changed",
+   "detail": "The official list has 091-419046; the office's own site shows 091-419015, which is on the card.",
+   "seen_on": "http://lamkichuhamun.gov.np/"
+  },
+  {
+   "id": "lg-lamkichuhamun",
+   "kind": "email changed",
+   "detail": "The official list has info@lamkichuhamun.gov.np; the office's own site shows lamkicm@gmail.com, ito.lamkichuhamun@gmail.com, which is on the card.",
+   "seen_on": "http://lamkichuhamun.gov.np/"
+  },
+  {
+   "id": "lg-laxminiyamun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9854027209, which is on the card.",
+   "seen_on": "http://laxminiyamun.gov.np/"
+  },
+  {
+   "id": "lg-lekammun",
+   "kind": "email changed",
+   "detail": "The official list has info@lekammun.gov.np; the office's own site shows lekam.rmun@gmail.com, ito.lekammun@gmail.com, which is on the card.",
+   "seen_on": "http://lekammun.gov.np/"
+  },
+  {
+   "id": "lg-lekbeshimun",
+   "kind": "email changed",
+   "detail": "The official list has info@lekbeshimun.gov.np; the office's own site shows ito.lekbeshimun@gmail.com, which is on the card.",
+   "seen_on": "http://lekbeshimun.gov.np/"
+  },
+  {
+   "id": "lg-likhumunnuwakot",
+   "kind": "phone changed",
+   "detail": "The official list has 010-630022; the office's own site shows 9851253099, 9851110463, which is on the card.",
+   "seen_on": "http://likhumunnuwakot.gov.np/"
+  },
+  {
+   "id": "lg-likhumunokhaldhunga",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9852844427, which is on the card.",
+   "seen_on": "http://likhumunokhaldhunga.gov.np/"
+  },
+  {
+   "id": "lg-lisankhupakharmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9858043310, which is on the card.",
+   "seen_on": "http://lisankhupakharmun.gov.np/"
+  },
+  {
+   "id": "lg-lumbinisanskritikmun",
+   "kind": "email changed",
+   "detail": "The official list has lumbiniculturalmunicipality@gmail.com; the office's own site shows info@lumbinisanskritikmun.gov.np, which is on the card.",
+   "seen_on": "https://lumbinisanskritikmun.gov.np/"
+  },
+  {
+   "id": "lg-machhapuchhremun",
+   "kind": "email changed",
+   "detail": "The official list has info@machhapuchhremun.gov.np; the office's own site shows mpgaupalika@gmail.com, which is on the card.",
+   "seen_on": "http://machhapuchhremun.gov.np/"
+  },
+  {
+   "id": "lg-madanemun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows ९८५७०४९०४९, which is on the card.",
+   "seen_on": "http://madanemun.gov.np/"
+  },
+  {
+   "id": "lg-madhyabindumun",
+   "kind": "phone changed",
+   "detail": "The official list has 078-410127, 078-410123; the office's own site shows 078-410124, 078-410128, which is on the card.",
+   "seen_on": "http://madhyabindumun.gov.np/"
+  },
+  {
+   "id": "lg-madhyanepalmun",
+   "kind": "phone changed",
+   "detail": "The official list has 066-410252, 410052; the office's own site shows 9856016111, which is on the card.",
+   "seen_on": "http://madhyanepalmun.gov.np/"
+  },
+  {
+   "id": "lg-madimun",
+   "kind": "phone changed",
+   "detail": "The official list has 029-424002; the office's own site shows ०२९-४२४००३, which is on the card.",
+   "seen_on": "https://madimun.gov.np/"
+  },
+  {
+   "id": "lg-madimun",
+   "kind": "email changed",
+   "detail": "The official list has madimunicipality@gmail.com; the office's own site shows madimunicapality@gmail.com, which is on the card.",
+   "seen_on": "https://madimun.gov.np/"
+  },
+  {
+   "id": "lg-madimunchitwan",
+   "kind": "phone changed",
+   "detail": "The official list has 056-501041; the office's own site shows 9855050306, 9855049306, 9855048306, which is on the card.",
+   "seen_on": "http://madimunchitwan.gov.np/"
+  },
+  {
+   "id": "lg-madimunkaski",
+   "kind": "phone changed",
+   "detail": "The official list has 061506403; the office's own site shows ०६१५०६४०४, ९८५६०७२६००, which is on the card.",
+   "seen_on": "http://madimunkaski.gov.np/"
+  },
+  {
+   "id": "lg-madimunrolpa",
+   "kind": "phone changed",
+   "detail": "The official list has 086-416036; the office's own site shows 9857824601, 9857627007, which is on the card.",
+   "seen_on": "http://madimunrolpa.gov.np/"
+  },
+  {
+   "id": "lg-mahabharatmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9866294009, which is on the card.",
+   "seen_on": "http://mahabharatmun.gov.np/"
+  },
+  {
+   "id": "lg-mahabumun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9858074603, 9858074604, which is on the card.",
+   "seen_on": "https://mahabumun.gov.np/"
+  },
+  {
+   "id": "lg-mahagadhimaimun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 053-419800, 053-419801, 053-419802, which is on the card.",
+   "seen_on": "https://www.mahagadhimaimun.gov.np/"
+  },
+  {
+   "id": "lg-mahalaxmimundhankuta",
+   "kind": "phone changed",
+   "detail": "The official list has 026-419000; the office's own site shows ९८५२०७०१२१, which is on the card.",
+   "seen_on": "https://mahalaxmimundhankuta.gov.np/"
+  },
+  {
+   "id": "lg-mahawaimun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9868905556, which is on the card.",
+   "seen_on": "http://mahawaimun.gov.np"
+  },
+  {
+   "id": "lg-maimun",
+   "kind": "phone changed",
+   "detail": "The official list has 027412222; the office's own site shows 9852639110, which is on the card.",
+   "seen_on": "http://maimun.gov.np/"
+  },
+  {
+   "id": "lg-malikamungulmi",
+   "kind": "phone changed",
+   "detail": "The official list has 079620075; the office's own site shows 9857067906, which is on the card.",
+   "seen_on": "http://malikamungulmi.gov.np/"
+  },
+  {
+   "id": "lg-malikamunmyagdi",
+   "kind": "phone changed",
+   "detail": "The official list has 069420020; the office's own site shows 069-420022, which is on the card.",
+   "seen_on": "http://malikamunmyagdi.gov.np/"
+  },
+  {
+   "id": "lg-malikarjunmun",
+   "kind": "email changed",
+   "detail": "The official list has info@malikarjunmun.gov.np; the office's own site shows mrmdarchula@gmail.com, which is on the card.",
+   "seen_on": "http://malikarjunmun.gov.np/"
+  },
+  {
+   "id": "lg-manaharimun",
+   "kind": "phone changed",
+   "detail": "The official list has 057-419303; the office's own site shows 9855088366, which is on the card.",
+   "seen_on": "http://manaharimun.gov.np/"
+  },
+  {
+   "id": "lg-manangngisyangmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows ९८५१०७६६५०, which is on the card.",
+   "seen_on": "https://manangngisyangmun.gov.np/"
+  },
+  {
+   "id": "lg-mandandeupurmun",
+   "kind": "email changed",
+   "detail": "The official list has mandandeupurmu@gmail.com; the office's own site shows info@mandandeupurmun.gov.np, mandandeupurmun@gmail.com, which is on the card.",
+   "seen_on": "https://mandandeupurmun.gov.np/"
+  },
+  {
+   "id": "lg-mandavimun",
+   "kind": "email changed",
+   "detail": "The official list has info@mandavimun.gov.np; the office's own site shows mandavimun2073@gmail.com, which is on the card.",
+   "seen_on": "http://mandavimun.gov.np/"
+  },
+  {
+   "id": "lg-manebhanjyangmun",
+   "kind": "email changed",
+   "detail": "The official list has info@manebhanjyangmun.gov.np; the office's own site shows ito.manebhanjyangmun@gmail.com, which is on the card.",
+   "seen_on": "http://manebhanjyangmun.gov.np/"
+  },
+  {
+   "id": "lg-mangalamun",
+   "kind": "email changed",
+   "detail": "The official list has info@mangalamun.gov.np; the office's own site shows mangalarumun1127@gmail.com, which is on the card.",
+   "seen_on": "http://mangalamun.gov.np/"
+  },
+  {
+   "id": "lg-mansebungmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows ९८५११६६४९६, which is on the card.",
+   "seen_on": "http://mansebungmun.gov.np/"
+  },
+  {
+   "id": "lg-manthalimun",
+   "kind": "phone changed",
+   "detail": "The official list has 048-540112; the office's own site shows 048-540111, which is on the card.",
+   "seen_on": "http://manthalimun.gov.np/"
+  },
+  {
+   "id": "lg-marinmun",
+   "kind": "email changed",
+   "detail": "The official list has info@marinmun.gov.np; the office's own site shows maringapa.sindhuli@gmail.com, which is on the card.",
+   "seen_on": "http://marinmun.gov.np/"
+  },
+  {
+   "id": "lg-marmamun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9864670399, which is on the card.",
+   "seen_on": "http://marmamun.gov.np/"
+  },
+  {
+   "id": "lg-marmamun",
+   "kind": "email changed",
+   "detail": "The official list has info@marmamun.gov.np; the office's own site shows rm.marma.darchula@gmail.com, which is on the card.",
+   "seen_on": "http://marmamun.gov.np/"
+  },
+  {
+   "id": "lg-marsyangdimun",
+   "kind": "phone changed",
+   "detail": "The official list has 066-620023; the office's own site shows ०६६५९०४०४, which is on the card.",
+   "seen_on": "http://marsyangdimun.gov.np/"
+  },
+  {
+   "id": "lg-marsyangdimun",
+   "kind": "email changed",
+   "detail": "The official list has info@marsyangdimun.gov.np; the office's own site shows marsyangdirm@gmail.com, which is on the card.",
+   "seen_on": "http://marsyangdimun.gov.np/"
+  },
+  {
+   "id": "lg-mathagadhimun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9857068568, 9857079113, 9857079114, which is on the card.",
+   "seen_on": "http://mathagadhimun.gov.np/"
+  },
+  {
+   "id": "lg-mayadevimunrupandehi",
+   "kind": "phone changed",
+   "detail": "The official list has 71507077; the office's own site shows ०७१५९२२२२, which is on the card.",
+   "seen_on": "https://mayadevimunrupandehi.gov.np/"
+  },
+  {
+   "id": "lg-mechinagarmun",
+   "kind": "phone changed",
+   "detail": "The official list has 023-562505; the office's own site shows 9852629111, which is on the card.",
+   "seen_on": "http://mechinagarmun.gov.np/"
+  },
+  {
+   "id": "lg-mechinagarmun",
+   "kind": "email changed",
+   "detail": "The official list has ito.mechinagarmun@gmail.com; the office's own site shows info@mechinagarmun.gov.np, which is on the card.",
+   "seen_on": "http://mechinagarmun.gov.np/"
+  },
+  {
+   "id": "lg-melamchimun",
+   "kind": "phone changed",
+   "detail": "The official list has 011-401089; the office's own site shows 011401141, 011401142, which is on the card.",
+   "seen_on": "http://www.melamchimun.gov.np/"
+  },
+  {
+   "id": "lg-melaulimun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9858072442, which is on the card.",
+   "seen_on": "http://melaulimun.gov.np/"
+  },
+  {
+   "id": "lg-melungmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9851249201, which is on the card.",
+   "seen_on": "http://melungmun.gov.np/"
+  },
+  {
+   "id": "lg-miklajungmunmorang",
+   "kind": "email changed",
+   "detail": "The official list has miklajungrmun@gmail.com; the office's own site shows Info@miklajungmunmorang.gov.np, which is on the card.",
+   "seen_on": "http://miklajungmunmorang.gov.np/"
+  },
+  {
+   "id": "lg-miklajungmunpanchthar",
+   "kind": "phone changed",
+   "detail": "The official list has 024-412115; the office's own site shows ९८५२६८४८२८, which is on the card.",
+   "seen_on": "http://miklajungmunpanchthar.gov.np/"
+  },
+  {
+   "id": "lg-mikwakholamun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9852660905, which is on the card.",
+   "seen_on": "http://mikwakholamun.gov.np"
+  },
+  {
+   "id": "lg-mikwakholamun",
+   "kind": "email changed",
+   "detail": "The official list has info@mikwakholamun.gov.np; the office's own site shows mikwakhola.rm@gmail.com, which is on the card.",
+   "seen_on": "http://mikwakholamun.gov.np"
+  },
+  {
+   "id": "lg-mithilabiharimun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9854027293, which is on the card.",
+   "seen_on": "http://mithilabiharimun.gov.np/"
+  },
+  {
+   "id": "lg-mithilamun",
+   "kind": "phone changed",
+   "detail": "The official list has 041-560046; the office's own site shows 9854060111, which is on the card.",
+   "seen_on": "https://www.mithilamun.gov.np/"
+  },
+  {
+   "id": "lg-mohanyalmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9848844833, which is on the card.",
+   "seen_on": "http://mohanyalmun.gov.np/"
+  },
+  {
+   "id": "lg-molungmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 037590310, 9852840501, which is on the card.",
+   "seen_on": "http://molungmun.gov.np/"
+  },
+  {
+   "id": "lg-mudkechulamun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9858390109, which is on the card.",
+   "seen_on": "https://mudkechulamun.gov.np/"
+  },
+  {
+   "id": "lg-mugumkarmarongmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9858322737, which is on the card.",
+   "seen_on": "http://mugumkarmarongmun.gov.np/"
+  },
+  {
+   "id": "lg-mukhiyapattimusaharmiyamun",
+   "kind": "email changed",
+   "detail": "The official list has mukhiyapattimun@gmail.com; the office's own site shows mmrmmun@gmail.com, which is on the card.",
+   "seen_on": "http://mukhiyapattimusaharmiyamun.gov.np/"
+  },
+  {
+   "id": "lg-myagdemun",
+   "kind": "phone changed",
+   "detail": "The official list has 065-400116; the office's own site shows +977-9856063108, which is on the card.",
+   "seen_on": "http://myagdemun.gov.np/"
+  },
+  {
+   "id": "lg-myanglungmun",
+   "kind": "phone changed",
+   "detail": "The official list has 026-460135; the office's own site shows ९८५२०६०१३५, which is on the card.",
+   "seen_on": "https://myanglungmun.gov.np/"
+  },
+  {
+   "id": "lg-nagarjunmun",
+   "kind": "email changed",
+   "detail": "The official list has nagarjun.napa@gmail.com; the office's own site shows info@nagarjunmun.gov.np, which is on the card.",
+   "seen_on": "http://nagarjunmun.gov.np/"
+  },
+  {
+   "id": "lg-nagrainmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9812051482, which is on the card.",
+   "seen_on": "https://www.nagrainmun.gov.np/"
+  },
+  {
+   "id": "lg-namkhamun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9858390361, which is on the card.",
+   "seen_on": "http://namkhamun.gov.np/"
+  },
+  {
+   "id": "lg-namobuddhamun",
+   "kind": "phone changed",
+   "detail": "The official list has 011-404031; the office's own site shows 011-408031, 011-404068, which is on the card.",
+   "seen_on": "https://namobuddhamun.gov.np/"
+  },
+  {
+   "id": "lg-naraharinathmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9848028309, which is on the card.",
+   "seen_on": "http://naraharinathmun.gov.np/"
+  },
+  {
+   "id": "lg-narainapurmun",
+   "kind": "phone changed",
+   "detail": "The official list has 081525050; the office's own site shows 9858031078, 9858067362, which is on the card.",
+   "seen_on": "http://narainapurmun.gov.np/"
+  },
+  {
+   "id": "lg-narayanmun",
+   "kind": "phone changed",
+   "detail": "The official list has 089-410201; the office's own site shows ०८९४१०१३५, which is on the card.",
+   "seen_on": "http://narayanmun.gov.np/"
+  },
+  {
+   "id": "lg-naugadmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9858784584, which is on the card.",
+   "seen_on": "http://naugadmun.gov.np/"
+  },
+  {
+   "id": "lg-naugadmun",
+   "kind": "email changed",
+   "detail": "The official list has info@naugadmun.gov.np; the office's own site shows naugaad@gmail.com, which is on the card.",
+   "seen_on": "http://naugadmun.gov.np/"
+  },
+  {
+   "id": "lg-nawarajpurmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9852897006, which is on the card.",
+   "seen_on": "http://nawarajpurmun.gov.np/"
+  },
+  {
+   "id": "lg-neelakanthamun",
+   "kind": "email changed",
+   "detail": "The official list has info@neelakanthamun.gov.np; the office's own site shows neelakanthamun@gmail.com, info.neelakanthamun@gmail.com, which is on the card.",
+   "seen_on": "http://neelakanthamun.gov.np/"
+  },
+  {
+   "id": "lg-omsatiyamun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 071588683, 9857017683, which is on the card.",
+   "seen_on": "https://omsatiyamun.gov.np/"
+  },
+  {
+   "id": "lg-pachaljharanamun",
+   "kind": "email changed",
+   "detail": "The official list has ito.pachaljharanamun@gmail.com; the office's own site shows pachaljharnagaupalika@gmail.com, which is on the card.",
+   "seen_on": "http://pachaljharanamun.gov.np"
+  },
+  {
+   "id": "lg-paiyunmun",
+   "kind": "phone changed",
+   "detail": "The official list has 067-411101; the office's own site shows 9857620543, which is on the card.",
+   "seen_on": "http://paiyunmun.gov.np/"
+  },
+  {
+   "id": "lg-pakhribasmun",
+   "kind": "phone changed",
+   "detail": "The official list has 026-405152; the office's own site shows 9829366936, which is on the card.",
+   "seen_on": "https://pakhribasmun.gov.np/"
+  },
+  {
+   "id": "lg-panchakanyamun",
+   "kind": "email changed",
+   "detail": "The official list has info@panchakanyamun.gov.np; the office's own site shows panchakanya.ga.pa@gmail.com, which is on the card.",
+   "seen_on": "http://panchakanyamun.gov.np/"
+  },
+  {
+   "id": "lg-panchkhalmun",
+   "kind": "phone changed",
+   "detail": "The official list has 011-499451; the office's own site shows 011597016, which is on the card.",
+   "seen_on": "https://panchkhalmun.gov.np/"
+  },
+  {
+   "id": "lg-panchpokharithangpalmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows ९७४९३२६६०६, which is on the card.",
+   "seen_on": "http://panchpokharithangpalmun.gov.np/"
+  },
+  {
+   "id": "lg-panchpokharithangpalmun",
+   "kind": "email changed",
+   "detail": "The official list has ito.panchpokharithangpalmun@gmail.com; the office's own site shows info@panchpokharithangpalmun.gov.np, which is on the card.",
+   "seen_on": "http://panchpokharithangpalmun.gov.np/"
+  },
+  {
+   "id": "lg-parsagadhimun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows ९८५५०११११२, which is on the card.",
+   "seen_on": "http://parsagadhimun.gov.np/"
+  },
+  {
+   "id": "lg-parshurammun",
+   "kind": "email changed",
+   "detail": "The official list has parshurammun@gmail.com; the office's own site shows info@parshurammun.gov.np, which is on the card.",
+   "seen_on": "http://parshurammun.gov.np/"
+  },
+  {
+   "id": "lg-parwanipurmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9802589163, which is on the card.",
+   "seen_on": "http://parwanipurmun.gov.np/"
+  },
+  {
+   "id": "lg-patarasimun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9858366411, which is on the card.",
+   "seen_on": "http://patarasimun.gov.np"
+  },
+  {
+   "id": "lg-patarasimun",
+   "kind": "email changed",
+   "detail": "The official list has info@patarasimun.gov.np; the office's own site shows ito.patarasimun@gmail.com, which is on the card.",
+   "seen_on": "http://patarasimun.gov.np"
+  },
+  {
+   "id": "lg-patharishanishcharemun",
+   "kind": "phone changed",
+   "detail": "The official list has 021-555212; the office's own site shows 021- 556113, which is on the card.",
+   "seen_on": "http://patharishanishcharemun.gov.np/"
+  },
+  {
+   "id": "lg-pauwadungmamun",
+   "kind": "email changed",
+   "detail": "The official list has info@pauwadungmamun.gov.np; the office's own site shows pauwadungmamun@gmail.com, which is on the card.",
+   "seen_on": "http://pauwadungmamun.gov.np/"
+  },
+  {
+   "id": "lg-phaktanglungmun",
+   "kind": "phone changed",
+   "detail": "The official list has 021-696491; the office's own site shows ९८५२६६०४९१, ९८५२६६०१७८, which is on the card.",
+   "seen_on": "http://phaktanglungmun.gov.np"
+  },
+  {
+   "id": "lg-phatuwabijaypurmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9855042372, which is on the card.",
+   "seen_on": "http://phatuwabijaypurmun.gov.np/"
+  },
+  {
+   "id": "lg-phetamun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows ९८५५०४८०४९, which is on the card.",
+   "seen_on": "http://phetamun.gov.np/"
+  },
+  {
+   "id": "lg-phetamun",
+   "kind": "email changed",
+   "detail": "The official list has info@phetamun.gov.np; the office's own site shows phetagaupalika@gmail.com, which is on the card.",
+   "seen_on": "http://phetamun.gov.np/"
+  },
+  {
+   "id": "lg-phidimmun",
+   "kind": "phone changed",
+   "detail": "The official list has 024-521107; the office's own site shows 024522107, which is on the card.",
+   "seen_on": "http://phidimmun.gov.np/"
+  },
+  {
+   "id": "lg-phidimmun",
+   "kind": "email changed",
+   "detail": "The official list has phidim.municipality@gmail.com; the office's own site shows phidim.municipality1@gmail.com, which is on the card.",
+   "seen_on": "http://phidimmun.gov.np/"
+  },
+  {
+   "id": "lg-phikkalmun",
+   "kind": "phone changed",
+   "detail": "The official list has 047-692026; the office's own site shows ९८५४०४५३४२, which is on the card.",
+   "seen_on": "http://phikkalmun.gov.np/"
+  },
+  {
+   "id": "lg-pyuthanmun",
+   "kind": "email changed",
+   "detail": "The official list has pyuthannagarpalika@gmail.com; the office's own site shows pyuthan.mun@gmail.com, info@pyuthanmun.gov.np, which is on the card.",
+   "seen_on": "http://www.pyuthanmun.gov.np"
+  },
+  {
+   "id": "lg-raghugangamun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9857648610, which is on the card.",
+   "seen_on": "http://raghugangamun.gov.np/"
+  },
+  {
+   "id": "lg-raghugangamun",
+   "kind": "email changed",
+   "detail": "The official list has raghugangagapa@gmail.com; the office's own site shows raghugangagapa1@gmail.com, which is on the card.",
+   "seen_on": "http://raghugangamun.gov.np/"
+  },
+  {
+   "id": "lg-rainasmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 066590800, which is on the card.",
+   "seen_on": "http://rainasmun.gov.np/"
+  },
+  {
+   "id": "lg-rainasmun",
+   "kind": "email changed",
+   "detail": "The official list has rainasmunicipality@gmail.com; the office's own site shows info@rainasmun.gov.np, which is on the card.",
+   "seen_on": "http://rainasmun.gov.np/"
+  },
+  {
+   "id": "lg-rajapurmun",
+   "kind": "phone changed",
+   "detail": "The official list has 084-460167; the office's own site shows ९८५८०६९१११, which is on the card.",
+   "seen_on": "https://rajapurmun.gov.np/"
+  },
+  {
+   "id": "lg-rajbirajmun",
+   "kind": "email changed",
+   "detail": "The official list has rajbirajmunsaptari@gmail.com; the office's own site shows ito.rajbirajmun@gmail.com, which is on the card.",
+   "seen_on": "http://rajbirajmun.gov.np/"
+  },
+  {
+   "id": "lg-rajgadhmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows ९८५२८२३२११, ९८०१५६५११२, which is on the card.",
+   "seen_on": "http://rajgadhmun.gov.np/"
+  },
+  {
+   "id": "lg-raksirangmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9855088866, 9855076640, which is on the card.",
+   "seen_on": "http://raksirangmun.gov.np/"
+  },
+  {
+   "id": "lg-ramaroshanmun",
+   "kind": "phone changed",
+   "detail": "The official list has 097-620270; the office's own site shows 9769871400, which is on the card.",
+   "seen_on": "http://ramaroshanmun.gov.np/"
+  },
+  {
+   "id": "lg-ramdhunimun",
+   "kind": "phone changed",
+   "detail": "The official list has 025-562566; the office's own site shows 9852062029, which is on the card.",
+   "seen_on": "https://www.ramdhunimun.gov.np/"
+  },
+  {
+   "id": "lg-ramdhunimun",
+   "kind": "email changed",
+   "detail": "The official list has ramdhunibhasi@gmail.com; the office's own site shows ito.ramdhunimun@gmail.com, which is on the card.",
+   "seen_on": "https://www.ramdhunimun.gov.np/"
+  },
+  {
+   "id": "lg-ramechhapmun",
+   "kind": "phone changed",
+   "detail": "The official list has 048-400012; the office's own site shows 9854043528, which is on the card.",
+   "seen_on": "http://ramechhapmun.gov.np/"
+  },
+  {
+   "id": "lg-ramgopalpurmun",
+   "kind": "email changed",
+   "detail": "The official list has info@ramgopalpurmun.gov.np; the office's own site shows ito.ramgopalpurmun@gmail.com, ramgopalpurmun@gmail.com, which is on the card.",
+   "seen_on": "https://ramgopalpurmun.gov.np/"
+  },
+  {
+   "id": "lg-ramnagarmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9854050522, 9854072898, which is on the card.",
+   "seen_on": "http://ramnagarmun.gov.np/"
+  },
+  {
+   "id": "lg-ramprasadraimun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows ९८५२०७३८८८, which is on the card.",
+   "seen_on": "http://ramprasadraimun.gov.np/"
+  },
+  {
+   "id": "lg-rampurmun",
+   "kind": "phone changed",
+   "detail": "The official list has 075-400475; the office's own site shows ०७५-४००४५७, ०७५-४००१४५, which is on the card.",
+   "seen_on": "http://rampurmun.gov.np/"
+  },
+  {
+   "id": "lg-raptimun",
+   "kind": "email changed",
+   "detail": "The official list has contact@raptimun.gov.np; the office's own site shows rraptimunicipality42@gmail.com, which is on the card.",
+   "seen_on": "http://raptimun.gov.np/"
+  },
+  {
+   "id": "lg-raptimundang",
+   "kind": "email changed",
+   "detail": "The official list has raptiruralmunicipality@gmail.com; the office's own site shows info@raptimundang.gov.np, which is on the card.",
+   "seen_on": "https://raptimundang.gov.np/"
+  },
+  {
+   "id": "lg-ratuwamaimun",
+   "kind": "phone changed",
+   "detail": "The official list has 021-414052; the office's own site shows ९८५२०३७०३९, ९८५२०९९१०१, ९८४०६४७५६६, ९८५२००४१०६, which is on the card.",
+   "seen_on": "http://ratuwamaimun.gov.np/"
+  },
+  {
+   "id": "lg-rawabesimun",
+   "kind": "email changed",
+   "detail": "The official list has info@rawabesimun.gov.np; the office's own site shows rawabesigaupalika@gmail.com, which is on the card.",
+   "seen_on": "http://rawabesimun.gov.np/"
+  },
+  {
+   "id": "lg-resungamun",
+   "kind": "email changed",
+   "detail": "The official list has info@resungamun.gov.np; the office's own site shows resungamungulmi@gmail.com, which is on the card.",
+   "seen_on": "http://resungamun.gov.np/"
+  },
+  {
+   "id": "lg-ribdikotmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9857078307, which is on the card.",
+   "seen_on": "http://ribdikotmun.gov.np/"
+  },
+  {
+   "id": "lg-rishingmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows ९८५-६०६२३०३, which is on the card.",
+   "seen_on": "http://rishingmun.gov.np/"
+  },
+  {
+   "id": "lg-rongmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9852642021, which is on the card.",
+   "seen_on": "http://rongmun.gov.np/"
+  },
+  {
+   "id": "lg-rongmun",
+   "kind": "email changed",
+   "detail": "The official list has info@rongmun.gov.np; the office's own site shows rongruralmun@gmail.com, which is on the card.",
+   "seen_on": "http://rongmun.gov.np/"
+  },
+  {
+   "id": "lg-rupakotmajhuwagadhimun",
+   "kind": "phone changed",
+   "detail": "The official list has 036-420683; the office's own site shows ०३६-४२०२०४, which is on the card.",
+   "seen_on": "http://rupakotmajhuwagadhimun.gov.np/"
+  },
+  {
+   "id": "lg-sakhuwaprasaunimun",
+   "kind": "email changed",
+   "detail": "The official list has info@sakhuwaprasaunimun.gov.np; the office's own site shows ito.sakhuwaprasaunimun@gmail.com, which is on the card.",
+   "seen_on": "http://sakhuwaprasaunimun.gov.np/"
+  },
+  {
+   "id": "lg-sammarimaimun",
+   "kind": "email changed",
+   "detail": "The official list has sammarimairm@gmail.com; the office's own site shows info@sammarimaimun.gov.np, which is on the card.",
+   "seen_on": "https://sammarimaimun.gov.np/"
+  },
+  {
+   "id": "lg-sandakpurmun",
+   "kind": "email changed",
+   "detail": "The official list has sandakpurrm@gmail.com; the office's own site shows sandakpurmun@gmail.com, which is on the card.",
+   "seen_on": "http://sandakpurmun.gov.np/"
+  },
+  {
+   "id": "lg-sanfebagarmun",
+   "kind": "email changed",
+   "detail": "The official list has sanfebagarmun@gmail.com; the office's own site shows info@sanfebagarmun.gov.np, which is on the card.",
+   "seen_on": "http://sanfebagarmun.gov.np"
+  },
+  {
+   "id": "lg-sangurigadhimun",
+   "kind": "phone changed",
+   "detail": "The official list has 025-400086; the office's own site shows ०२५४०००५८, which is on the card.",
+   "seen_on": "https://sangurigadhimun.gov.np/"
+  },
+  {
+   "id": "lg-sannitrivenimun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9848377077, which is on the card.",
+   "seen_on": "http://sannitrivenimun.gov.np"
+  },
+  {
+   "id": "lg-satyawatimun",
+   "kind": "email changed",
+   "detail": "The official list has info@satyawatimun.gov.np; the office's own site shows satyawatigaunpalika@gmail.com, which is on the card.",
+   "seen_on": "http://satyawatimun.gov.np/"
+  },
+  {
+   "id": "lg-shaaradamun",
+   "kind": "phone changed",
+   "detail": "The official list has 088-520438; the office's own site shows 088520338, which is on the card.",
+   "seen_on": "http://shaaradamun.gov.np/"
+  },
+  {
+   "id": "lg-shaaradamun",
+   "kind": "email changed",
+   "detail": "The official list has info@shaaradamun.gov.np; the office's own site shows ito.shaaradamun@gmail.com, which is on the card.",
+   "seen_on": "http://shaaradamun.gov.np/"
+  },
+  {
+   "id": "lg-shailungmun",
+   "kind": "phone changed",
+   "detail": "The official list has 049-419507; the office's own site shows 049-430001, which is on the card.",
+   "seen_on": "http://shailungmun.gov.np/"
+  },
+  {
+   "id": "lg-shantinagarmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9857824554, which is on the card.",
+   "seen_on": "https://shantinagarmun.gov.np/"
+  },
+  {
+   "id": "lg-shephoksundomun",
+   "kind": "phone changed",
+   "detail": "The official list has 087-550162; the office's own site shows ९८५८३९०११६, which is on the card.",
+   "seen_on": "https://shephoksundomun.gov.np/"
+  },
+  {
+   "id": "lg-shephoksundomun",
+   "kind": "email changed",
+   "detail": "The official list has ito.shephoksundomun1@gmail.com; the office's own site shows ito.shephoksundomin1@gmail.com, which is on the card.",
+   "seen_on": "https://shephoksundomun.gov.np/"
+  },
+  {
+   "id": "lg-shikharmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9848703537, which is on the card.",
+   "seen_on": "https://shikharmun.gov.np/"
+  },
+  {
+   "id": "lg-shivanathmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9858785919, which is on the card.",
+   "seen_on": "http://shivanathmun.gov.np/"
+  },
+  {
+   "id": "lg-shuddhodhanmunrupandehi",
+   "kind": "email changed",
+   "detail": "The official list has info@shuddhodhanmunrupandehi.gov.np; the office's own site shows shuddhodhanrum@gmail.com, which is on the card.",
+   "seen_on": "http://shuddhodhanmunrupandehi.gov.np/"
+  },
+  {
+   "id": "lg-siddhalekmun",
+   "kind": "email changed",
+   "detail": "The official list has sidhalekhruralmun@gmail.com; the office's own site shows info@siddhalekmun.gov.np, which is on the card.",
+   "seen_on": "http://siddhalekmun.gov.np/"
+  },
+  {
+   "id": "lg-siddharthanagarmun",
+   "kind": "phone changed",
+   "detail": "The official list has 071-520292; the office's own site shows 071-570292, which is on the card.",
+   "seen_on": "https://siddharthanagarmun.gov.np/"
+  },
+  {
+   "id": "lg-siddhicharanmun",
+   "kind": "email changed",
+   "detail": "The official list has info@siddhicharanmun.gov.np; the office's own site shows siddhicharanmunicipality@gmail.com, which is on the card.",
+   "seen_on": "http://www.siddhicharanmun.gov.np/"
+  },
+  {
+   "id": "lg-simkotmun",
+   "kind": "phone changed",
+   "detail": "The official list has 087-680094; the office's own site shows ९८५८३२०१९२, which is on the card.",
+   "seen_on": "http://simkotmun.gov.np/"
+  },
+  {
+   "id": "lg-simtamun",
+   "kind": "email changed",
+   "detail": "The official list has simtagaupalikaskt@gmail.com; the office's own site shows ito.simtamun@gmail.com, which is on the card.",
+   "seen_on": "http://simtamun.gov.np/"
+  },
+  {
+   "id": "lg-sinjamun",
+   "kind": "email changed",
+   "detail": "The official list has info@sinjamun.gov.np; the office's own site shows ito.sinjamun@gmail.com, which is on the card.",
+   "seen_on": "http://sinjamun.gov.np/"
+  },
+  {
+   "id": "lg-sirahamun",
+   "kind": "email changed",
+   "detail": "The official list has sirahamun2053@gmail.com; the office's own site shows info@sirahamun.gov.np, which is on the card.",
+   "seen_on": "http://sirahamun.gov.np/"
+  },
+  {
+   "id": "lg-siranchowkmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows ९८५६०१००४९, which is on the card.",
+   "seen_on": "https://siranchowkmun.gov.np/"
+  },
+  {
+   "id": "lg-sisnemun",
+   "kind": "email changed",
+   "detail": "The official list has info@sisnemun.gov.np; the office's own site shows sisnermun@gmail.com, ito.sisnemun@gmail.com, which is on the card.",
+   "seen_on": "http://sisnemun.gov.np/"
+  },
+  {
+   "id": "lg-solududhkundamun",
+   "kind": "email changed",
+   "detail": "The official list has info@solududhkundamun.gov.np; the office's own site shows solududhkundamun@gmail.com, which is on the card.",
+   "seen_on": "https://solududhkundamun.gov.np/"
+  },
+  {
+   "id": "lg-sunaryamun",
+   "kind": "email changed",
+   "detail": "The official list has surnayagaupalika@gmail.com; the office's own site shows ito.surnayamun@gmail.com, which is on the card.",
+   "seen_on": "http://sunaryamun.gov.np/"
+  },
+  {
+   "id": "lg-sunawarshimun",
+   "kind": "email changed",
+   "detail": "The official list has info@sunawarshimun.gov.np; the office's own site shows sunawarshimun@gmail.com, which is on the card.",
+   "seen_on": "http://sunawarshimun.gov.np/"
+  },
+  {
+   "id": "lg-sundarbazarmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 066-402226, which is on the card.",
+   "seen_on": "http://sundarbazarmun.gov.np/"
+  },
+  {
+   "id": "lg-sundarbazarmun",
+   "kind": "email changed",
+   "detail": "The official list has sundarbazarmun@gmail.com; the office's own site shows info@sundarbazarmun.gov.np, which is on the card.",
+   "seen_on": "http://sundarbazarmun.gov.np/"
+  },
+  {
+   "id": "lg-sunilsmritimun",
+   "kind": "phone changed",
+   "detail": "The official list has 086-401170; the office's own site shows 086401152/70, which is on the card.",
+   "seen_on": "http://sunilsmritimun.gov.np/"
+  },
+  {
+   "id": "lg-sunilsmritimun",
+   "kind": "email changed",
+   "detail": "The official list has info@sunilsmritimun.gov.np; the office's own site shows ssrminfo@gmail.com, which is on the card.",
+   "seen_on": "http://sunilsmritimun.gov.np/"
+  },
+  {
+   "id": "lg-sunkoshimunokhaldhunga",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows ९८५२८८७८००, ९८५२८८७७९९, which is on the card.",
+   "seen_on": "http://sunkoshimunokhaldhunga.gov.np/"
+  },
+  {
+   "id": "lg-sunkoshimunokhaldhunga",
+   "kind": "email changed",
+   "detail": "The official list has info@sunkoshimunokhaldhunga.gov.np; the office's own site shows sunkoshee@gmail.com, which is on the card.",
+   "seen_on": "http://sunkoshimunokhaldhunga.gov.np/"
+  },
+  {
+   "id": "lg-sunkoshimunsindhuli",
+   "kind": "email changed",
+   "detail": "The official list has info@sunkoshimunsindhuli.gov.np; the office's own site shows sunkoshimunsindhuli@gmail.com, which is on the card.",
+   "seen_on": "http://sunkoshimunsindhuli.gov.np/"
+  },
+  {
+   "id": "lg-sunkoshimunsindhupalchowk",
+   "kind": "email changed",
+   "detail": "The official list has info@sunkoshimunsindhupalchowk.gov.np; the office's own site shows sunkoshiruralmun@gmail.com, which is on the card.",
+   "seen_on": "http://sunkoshimunsindhupalchowk.gov.np/"
+  },
+  {
+   "id": "lg-sunwalmun",
+   "kind": "phone changed",
+   "detail": "The official list has 078570110; the office's own site shows 9857638111, which is on the card.",
+   "seen_on": "https://sunwalmun.gov.np/"
+  },
+  {
+   "id": "lg-suryagadhimun",
+   "kind": "phone changed",
+   "detail": "The official list has 010-680042; the office's own site shows ९८५१३१६२५८, which is on the card.",
+   "seen_on": "http://suryagadhimun.gov.np/"
+  },
+  {
+   "id": "lg-sustamun",
+   "kind": "phone changed",
+   "detail": "The official list has 078506000; the office's own site shows 9857082320, which is on the card.",
+   "seen_on": "https://sustamun.gov.np/"
+  },
+  {
+   "id": "lg-sustamun",
+   "kind": "email changed",
+   "detail": "The official list has sustagaunpalika@gmail.com; the office's own site shows icto.sustamun@gmail.com, which is on the card.",
+   "seen_on": "https://sustamun.gov.np/"
+  },
+  {
+   "id": "lg-swargadwarimun",
+   "kind": "phone changed",
+   "detail": "The official list has 086-400117; the office's own site shows 086590011, which is on the card.",
+   "seen_on": "http://swargadwarimun.gov.np/"
+  },
+  {
+   "id": "lg-swargadwarimun",
+   "kind": "email changed",
+   "detail": "The official list has info@swargadwarimun.gov.np; the office's own site shows swargadwarimunicipality01@gmail.com, which is on the card.",
+   "seen_on": "http://swargadwarimun.gov.np/"
+  },
+  {
+   "id": "lg-tadimun",
+   "kind": "phone changed",
+   "detail": "The official list has 010-630006; the office's own site shows ९७६७२३१९१८, which is on the card.",
+   "seen_on": "http://tadimun.gov.np/"
+  },
+  {
+   "id": "lg-tajakotmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9858038199, which is on the card.",
+   "seen_on": "http://tajakotmun.gov.np/"
+  },
+  {
+   "id": "lg-tamakoshimun",
+   "kind": "email changed",
+   "detail": "The official list has info@tamakoshimun.gov.np; the office's own site shows ito.tamakoshimun@gmail.com, which is on the card.",
+   "seen_on": "http://tamakoshimun.gov.np/"
+  },
+  {
+   "id": "lg-tamankholamun",
+   "kind": "email changed",
+   "detail": "The official list has info@tamankholamun.gov.np; the office's own site shows ito.tamankholamun@gmail.com, which is on the card.",
+   "seen_on": "https://tamankholamun.gov.np/"
+  },
+  {
+   "id": "lg-tarakeshwormunnuwakot",
+   "kind": "email changed",
+   "detail": "The official list has info@tarakeshwormun.gov.np; the office's own site shows ittarakeshwormun@gmail.com, which is on the card.",
+   "seen_on": "http://tarakeshwormunnuwakot.gov.np/"
+  },
+  {
+   "id": "lg-temalmun",
+   "kind": "email changed",
+   "detail": "The official list has temalmun2@gmail.com; the office's own site shows info@temalmun.gov.np, which is on the card.",
+   "seen_on": "http://temalmun.gov.np/"
+  },
+  {
+   "id": "lg-thakremun",
+   "kind": "phone changed",
+   "detail": "The official list has 01-0415098; the office's own site shows 010415108, which is on the card.",
+   "seen_on": "http://thakremun.gov.np/"
+  },
+  {
+   "id": "lg-thakremun",
+   "kind": "email changed",
+   "detail": "The official list has info@thakremun.gov.np; the office's own site shows thakre.mun@gmail.com, which is on the card.",
+   "seen_on": "http://thakremun.gov.np/"
+  },
+  {
+   "id": "lg-thantikandhmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9858060955, which is on the card.",
+   "seen_on": "http://thantikandhmun.gov.np/"
+  },
+  {
+   "id": "lg-thantikandhmun",
+   "kind": "email changed",
+   "detail": "The official list has thatikandh.rmp@gmail.com; the office's own site shows info@thatikandhmun.gov.np, which is on the card.",
+   "seen_on": "http://thantikandhmun.gov.np/"
+  },
+  {
+   "id": "lg-thasangmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows ९८५७६५०४१२, ९८५७६५०६६१, which is on the card.",
+   "seen_on": "http://thasangmun.gov.np/"
+  },
+  {
+   "id": "lg-thulibherimun",
+   "kind": "phone changed",
+   "detail": "The official list has 087-551013; the office's own site shows ०८७-५५१०१४, which is on the card.",
+   "seen_on": "https://www.thulibherimun.gov.np/"
+  },
+  {
+   "id": "lg-thulungdudhkoshimun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9852866123, which is on the card.",
+   "seen_on": "https://thulungdudhkoshimun.gov.np/"
+  },
+  {
+   "id": "lg-thulungdudhkoshimun",
+   "kind": "email changed",
+   "detail": "The official list has info@thulungdudhkoshimun.gov.np; the office's own site shows thulungdudhkoshirm@gmail.com, which is on the card.",
+   "seen_on": "https://thulungdudhkoshimun.gov.np/"
+  },
+  {
+   "id": "lg-tikapurmun",
+   "kind": "phone changed",
+   "detail": "The official list has 091-560118; the office's own site shows ०९१-५६०८१६, which is on the card.",
+   "seen_on": "http://tikapurmun.gov.np/"
+  },
+  {
+   "id": "lg-tilamun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9858322861, which is on the card.",
+   "seen_on": "http://tilamun.gov.np/"
+  },
+  {
+   "id": "lg-tilathikoiladimun",
+   "kind": "email changed",
+   "detail": "The official list has info@tilathikoiladimun.gov.np; the office's own site shows tilathikoiladigp@gmail.com, ito.tilathikoiladimun@gmail.com, which is on the card.",
+   "seen_on": "http://tilathikoiladimun.gov.np/"
+  },
+  {
+   "id": "lg-tokhamun",
+   "kind": "phone changed",
+   "detail": "The official list has 01-4385013; the office's own site shows 01-4985013, which is on the card.",
+   "seen_on": "http://tokhamun.gov.np/"
+  },
+  {
+   "id": "lg-tripurasundarimunsindhupalchowk",
+   "kind": "phone changed",
+   "detail": "The official list has 01-6201663; the office's own site shows ९७६५२०२६५०, ९८४१४२९७३२, which is on the card.",
+   "seen_on": "http://tripurasundarimunsindhupalchowk.gov.np/"
+  },
+  {
+   "id": "lg-trivenimunrolpa",
+   "kind": "email changed",
+   "detail": "The official list has info@trivenimunrolpa.gov.np; the office's own site shows trmrolpa@gmail.com, ito.trmrolpa@gmail.com, which is on the card.",
+   "seen_on": "http://trivenimunrolpa.gov.np/"
+  },
+  {
+   "id": "lg-trivenimunsalyan",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9857844600, which is on the card.",
+   "seen_on": "http://trivenimunsalyan.gov.np/"
+  },
+  {
+   "id": "lg-triyugamun",
+   "kind": "email changed",
+   "detail": "The official list has triyuga.mun@gmail.com; the office's own site shows ito.triyugamun@gmail.com, which is on the card.",
+   "seen_on": "http://triyugamun.gov.np/"
+  },
+  {
+   "id": "lg-tumwewamun",
+   "kind": "email changed",
+   "detail": "The official list has info@tumwewamun.gov.np; the office's own site shows tumbewa.gaunpalika@gmail.com, which is on the card.",
+   "seen_on": "http://tumwewamun.gov.np/"
+  },
+  {
+   "id": "lg-turmakhadmun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9851424003, 9851424004, which is on the card.",
+   "seen_on": "http://turmakhadmun.gov.np"
+  },
+  {
+   "id": "lg-tyamkemaiyummun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9852082995, which is on the card.",
+   "seen_on": "http://tyamkemaiyummun.gov.np/"
+  },
+  {
+   "id": "lg-udayapurgadhimun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 9852835278, which is on the card.",
+   "seen_on": "http://udayapurgadhimun.gov.np/"
+  },
+  {
+   "id": "lg-umakundamun",
+   "kind": "phone changed",
+   "detail": "The official list has 046-691927; the office's own site shows 9854043240, which is on the card.",
+   "seen_on": "http://umakundamun.gov.np/"
+  },
+  {
+   "id": "lg-umakundamun",
+   "kind": "email changed",
+   "detail": "The official list has info@umakundamun.gov.np; the office's own site shows ito.umakundamun@gmail.com, which is on the card.",
+   "seen_on": "http://umakundamun.gov.np/"
+  },
+  {
+   "id": "lg-urlabarimun",
+   "kind": "phone changed",
+   "detail": "The official list has 021540459; the office's own site shows ०२१-५४३६९८, ०२१-५४३५१८, ०२१-५४२०००, which is on the card.",
+   "seen_on": "http://urlabarimun.gov.np/"
+  },
+  {
+   "id": "lg-urlabarimun",
+   "kind": "email changed",
+   "detail": "The official list has info@urlabarimun.gov.np; the office's own site shows urlabarinagarpalika@gmail.com, which is on the card.",
+   "seen_on": "http://urlabarimun.gov.np/"
+  },
+  {
+   "id": "lg-uttargayamun",
+   "kind": "phone changed",
+   "detail": "The official list has an older mobile number; the office's own site shows 010-592777, which is on the card.",
+   "seen_on": "https://www.uttargayamun.gov.np/"
   }
  ]
 }

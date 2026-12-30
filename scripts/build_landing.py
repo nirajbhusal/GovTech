@@ -25,14 +25,18 @@ def main():
         data = json.load(f)
     meta, offices = data["meta"], data["offices"]
     read_on = d.nice_date(meta["read_on"])
-    n_live = sum(1 for o in offices if o["status"] == "live")
-    n_lines = len(d.phone_rows(offices))
+    n_live = sum(1 for o in offices if o["matched"])
+    n_lines = meta["numbers"]
+    kinds = meta.get("groups", {})
     poll, _ = d.poll_section()
     poll = poll.replace('id="poll"', 'id="poll" data-landing="1"')
     levels = "".join(
         f'<a class="lv" href="directory/?level={key}"><span class="ico c-{key}">{d.ICON[key]}</span><span><b>{E(short)}</b>'
-        f'<i lang="ne">{ne}</i></span><span class="n">{sum(1 for o in offices if o["cat"] == key)}</span></a>'
+        f'<i lang="ne">{ne}</i></span><span class="n">{sum(1 for o in offices if o["cat"] == key and o["group"] not in kinds)}</span></a>'
         for key, short, ne, title, desc in d.CATS)
+    n_units = sum(1 for o in offices if o["group"] in kinds)
+    levels += (f'<a class="lv" href="directory/district-offices.html"><span class="ico c-district">{d.ICON["district"]}</span><span><b>In the districts</b>'
+               f'<i lang="ne">जिल्लास्थित कार्यालय</i></span><span class="n">{n_units}</span></a>')
     desc = ("GovTech Nepal builds open-source technology for Nepal's public sector. Here: the Nepal Government Directory, "
             "with websites, phone numbers and focal persons of government offices.")
     nav_poll = '<a class="lnk" href="#poll">Poll</a>' if poll else ""
@@ -44,10 +48,11 @@ def main():
 <title>GovTech Nepal · Open-source technology for public service</title>
 <meta name="description" content="{E(desc)}">
 <meta property="og:site_name" content="GovTech Nepal"><meta property="og:title" content="GovTech Nepal"><meta property="og:description" content="{E(desc)}"><meta property="og:type" content="website">
+<meta property="og:image" content="https://nirajbhusal.github.io/GovTech/directory/assets/share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="GovTech Nepal: Government directory of Nepal"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0B1530">
-<link rel="icon" href="directory/assets/mark.svg" type="image/svg+xml">
+<link rel="icon" href="directory/assets/mark.svg?v=p1" type="image/svg+xml">
 <link rel="preload" href="directory/assets/fonts/Mukta-Regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="directory/directory.css">
+<link rel="stylesheet" href="directory/directory.css?v=p1">
 <link rel="stylesheet" href="landing.css">
 <script>try{{var t=localStorage.getItem('gtn-theme');if(t)document.documentElement.setAttribute('data-theme',t)}}catch(e){{}}</script>
 </head>
@@ -55,7 +60,7 @@ def main():
 {d.SPRITE}
 <a class="skip" href="#work">Skip to the projects</a>
 <header class="top"><div class="wrap bar">
-  <a class="brand" href="./" aria-label="GovTech Nepal, home">{d.MARK}<span class="wm"><span class="wm-en">GovTech <span>Nepal</span></span><span class="wm-ne" lang="ne">गभटेक नेपाल</span></span></a>
+  <a class="brand" href="./" aria-label="GovTech Nepal, home">{d.LOGO}</a>
   <div class="tools"><a class="lnk" href="directory/">Directory</a>{nav_poll}<a class="lnk" href="{SITE}">GovTech Nepal home</a><a class="lnk" href="{GITHUB}" rel="noopener" target="_blank">GitHub</a>
   <button class="theme-btn" type="button" aria-pressed="false" aria-label="Dark mode" title="Toggle dark mode">{d.ICON["moon"]}</button></div>
 </div></header>
@@ -90,7 +95,7 @@ def main():
     <div class="f-head"><span class="ico big c-federal">{d.ICON["federal"]}</span>
       <div><p class="tagline">Live <span class="dot"></span> checked {read_on}</p>
       <h2>Nepal Government Directory</h2><p class="f-ne" lang="ne">नेपाल सरकारका कार्यालय, सम्पर्क व्यक्ति र टेलिफोन निर्देशिका</p></div></div>
-    <p class="f-lead">Websites, phone numbers, spokespersons, information officers, complaint channels and social media of government offices, each copied from the office's own site.</p>
+    <p class="f-lead">Websites, phone numbers, spokespersons, information officers, complaint channels and social media of government offices, copied from the offices' own sites and from official lists.</p>
     <ul class="f-stats"><li><b>{len(offices)}</b><span>offices listed</span></li><li><b>{n_live}</b><span>read live on their own site</span></li>
       <li><b>{meta["people"]}</b><span>named focal persons</span></li><li><b>{n_lines}</b><span>phone lines</span></li></ul>
     <div class="levels">{levels}</div>
@@ -107,8 +112,8 @@ def main():
 </main>
 
 <footer class="foot"><div class="wrap fbar">
-  <a class="brand sm" href="./">{d.MARK}<span class="wm"><span class="wm-en">GovTech <span>Nepal</span></span></span></a>
-  <p>GovTech Nepal · Gati <span class="sep">|</span> Niraj Bhusal</p>
+  <a class="brand sm" href="./" aria-label="GovTech Nepal">{d.LOGO}</a>
+  <p>GovTech Nepal <span class="sep">|</span> Niraj Bhusal</p>
   <p class="muted">Open-source technology for public service.</p>
 </div></footer>
 <script src="landing.js" defer></script>{'<script src="directory/poll.js" defer></script>' if poll else ''}

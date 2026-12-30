@@ -4,26 +4,27 @@ An open directory of Nepal government offices by GovTech Nepal: websites, phone 
 
 GovTech Nepal is an independent community project. This is not a Government of Nepal website.
 
-## What is in it (checked 28 Dec 2026)
+## What is in it (checked 28 and 29 Dec 2026)
 
 | Level | Listed | Read live | From an official list | Not confirmed |
 |---|---|---|---|---|
 | Federal government | 25 | 25 | 0 | 0 |
-| Departments, offices and missions abroad | 175 | 59 | 116 | 0 |
+| Departments, offices and missions abroad | 172 | 138 | 34 | 0 |
 | Commissions and constitutional bodies | 18 | 17 | 0 | 1 |
 | Authorities, regulators and services | 23 | 23 | 0 | 0 |
-| Provincial governments | 80 | 77 | 0 | 3 |
-| District offices | 236 | 229 | 7 | 0 |
-| Local governments | 753 | 21 | 732 | 0 |
-| **Total** | **1310** | **451** | **855** | **4** |
+| Provincial governments | 80 | 76 | 1 | 3 |
+| District and area administration offices, coordination committees | 236 | 226 | 10 | 0 |
+| Offices of ministries and departments in the districts | 2010 | 524 | 1486 | 0 |
+| Local governments | 753 | 460 | 293 | 0 |
+| **Total** | **3317** | **1489** | **1824** | **4** |
 
 - **Read live**: the office's own site opened on the read date and the contacts were copied from it.
-- **From an official list**: the address, and for many local levels a phone and email, come from an official page that opened: the province portal for provincial ministries, a district office's or district coordination committee's site for that district's offices and local levels, the Bagmati and Koshi lists of local levels, and a ministry's own list or links for departments. The office's own site has not been read yet.
+- **From an official list**: all of the card, or the part its note names (the office's own site leaves it out). The address, and for many local levels a phone and email, come from an official page that opened: the province portal for provincial ministries, a district office's or district coordination committee's site for that district's offices and local levels, the Bagmati and Koshi lists of local levels, and a ministry's own list or links for departments.
 - **Not confirmed**: the site did not open. The address comes from a web search and no contact is shown.
 
 ## The rule
 
-Every contact is copied from the office's own website as the office writes it. Nothing is filled in from memory or from other directories. If it could not be read, it is left empty and marked.
+Every contact is copied as written from the office's own website, or from the official list its card names. Nothing is filled in from memory or from unofficial directories. If it could not be read, it is left empty and marked.
 
 Ministry names follow the national portal, nepal.gov.np, as read on 28 Dec 2026. Names in Nepali are as each office writes them. An English name is the site's own where it shows one; otherwise it is an unofficial translation (`name_en_source: "translation"`, a star on the page).
 
@@ -34,7 +35,7 @@ Ministry names follow the national portal, nepal.gov.np, as read on 28 Dec 2026.
 - `data/offices.csv`, `data/people.csv`, `data/phones.csv`: the same data as tables. `phones.csv` is the telephone directory.
 - `data/cards.json`, `data/cards.csv`: one card per office, every card with the same fields in the same order (see "One card for every office" below).
 - `data/districts.json`: for each of the 77 districts, its province, its district office, its coordination committee, its area and border administration offices and its local levels by kind. Use it for filters by district.
-- `data/changes.json`: offices that merged, moved to a new address, were renamed or changed an officer, each with the page that shows it.
+- `data/changes.json`: offices that merged, moved to a new address, were renamed, changed an officer, or whose own site shows another phone or email than the official list, each with the page that shows it.
 - `data/research/*.json`, `data/research/dao/*.jsonl`, `data/research/prov/*.jsonl`: what was read from each site, with the exact text each value came from. `spotcheck.json` is a second, independent read of 12 offices; all 12 matched.
 - `scripts/merge.py`: builds `data/` from `data/research/`.
 - `scripts/build.py`: builds `index.html` from `data/directory.json`.
@@ -67,15 +68,26 @@ python3 -m http.server 8000   # then open http://localhost:8000
 - Added in the same pass: the own contact block of 72 district coordination committees (13 of them had no entry or no contact before), the staff pages of 80 area and border administration offices, and the fax line of the district offices that show one.
 - The numbers of each check are in `meta.second_read` in `data/directory.json`; what was read is in `data/research/verify/` and `data/research/aao/`.
 
+## Offices in the districts (since 29 Dec 2026)
+
+- `district-offices.html` and the records whose `group` is named in `meta.groups` of `data/directory.json`: district-level offices of ministries and departments. The list comes from the parent body's own page (`data/research/units/lists/`), and each office's own site or page is read where it opens (`data/research/units/read/`). In so far, 2,010 offices in 32 groups: customs, inland revenue, treasury, land administration, survey, transport, courts, government attorneys, police, traffic police, prisons, immigration, post, election, health, hospitals, Ayurveda, electricity, telecom, roads, water, urban development, forests, national parks, agriculture, food quality, industry, statistics and the regional offices of national bodies.
+- Not found on an official page: education units in the districts, transport offices of Sudurpashchim, division forest offices and health offices of Karnali, and several provinces' agriculture offices.
+
+## Read on 29 Dec 2026
+
+- 82 more departments, companies, embassies and consulates were read on their own sites, and 22 of the 28 local levels in Kapilvastu, Arghakhanchi and Bajhang that were known by name only. 23 of these records were then compared with the live pages a second time: no stored phone or email was wrong.
+- Taken off the list: the embassy in South Africa and the consulate in San Francisco, which closed, and the Nepal Intermodal Transport Development Board, which was merged into Nepal Transit and Warehousing. `data/changes.json` gives the notice for each.
+- No link is shown for two offices: one listed address now leads to an unrelated site, and one site carries a stranger's message.
+
 ## Not in yet
 
 - Contacts of 4 offices whose sites did not open: Muslim Commission; Office of the Province Head, Karnali Province; Ministry of Industry, Tourism, Forest and Environment, Karnali Province; Ministry of Internal Affairs and Law, Karnali Province.
-- Websites and contacts of 28 local levels in Kapilvastu, Arghakhanchi and Bajhang, listed by name from the district office's page. All 753 local levels are listed, 718 with a phone or email.
-- Contacts of 116 departments, offices and missions abroad whose own sites were not read or did not open. They are listed with their websites.
-- Bodies that a ministry names without a website, such as land revenue offices and child correction homes, and the offices under ministries whose sites show no list of their bodies.
+- Contacts of 7 local levels, whose official list gives none or whose own site shows a certificate warning. All 753 local levels are listed with a website, 746 with a phone or email.
+- Contacts of 30 departments, offices and missions abroad whose own sites did not open or could not be read safely.
+- Bodies that a ministry names without a website, such as child correction homes, and the offices under ministries whose sites show no list of their bodies.
 - Karnali's province portal did not open, so the seven Karnali ministries found by search may not be the full set. Contacts of 2 provincial ministries are missing.
 - Contacts of 6 area administration offices whose own sites did not open. The district coordination committees of 5 districts, whose sites answer with an error: Arghakhanchi, Bajhang, Kapilvastu, Rukum West, Sunsari.
-- English names of local levels. They are listed with the Nepali name the official list gives.
+- Own-site contacts of 123 local levels: their sites showed a certificate warning, did not open or showed only an old copy. On 170 more, the site opened but leaves out the phone or email, so that part comes from the official list.
 
 ## Corrections
 
