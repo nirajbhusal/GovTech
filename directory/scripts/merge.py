@@ -13,7 +13,7 @@ Rules kept here on purpose:
 - status: "live"   = the office's own site opened and was read on READ_ON
           "listed" = the address, and sometimes a phone and email, come from an official page that opened (named in found_via); the office's own site was not opened
           "unconfirmed" = the address comes from a web search only; the site did not open from our reader, so no contact is shown
-- English names: taken from the site when it shows one (name_en_source "site"); otherwise an unofficial translation ("translation").
+- English names: taken from the site when it shows one (name_en_source "site"); otherwise from an official list ("list", local levels) or an unofficial translation ("translation").
 """
 import csv, glob, json, os, re, sys
 
@@ -239,21 +239,34 @@ NOTES = {
 }
 
 
+def whole(t):
+    """The dial target of one whole number: a short code, a toll-free line, a mobile, a landline with its area code, or a
+    foreign number with its country code. Anything else, like +977 and a landline without its area code, gives "": it would
+    ring somewhere else."""
+    d = re.sub(r"[\s\-+.]", "", t)
+    if not d.isdigit():
+        return ""
+    if d.startswith("00977"):
+        t, d = "+" + d[2:], d[2:]
+    if t.strip().startswith("+") or (d.startswith("977") and len(d) >= 10):
+        # many sites write +977-01-...; the dial link drops that extra 0, the text on the page stays as written
+        d = re.sub(r"^9770", "977", d)
+        if d.startswith("977"):
+            return "+" + d if re.fullmatch(r"977([1-9]\d{7}|9[678]\d{8})", d) else ""
+        return "+" + d if 9 <= len(d) <= 13 else ""
+    # 1618 before an area code and number is the telecom's recorded notice line of that number
+    if re.fullmatch(r"\d{3,5}|0[1-9]\d{7}|9[678]\d{8}|1(66|80|81)0\d{7}|16180[1-9]\d{7}", d):
+        return d
+    return ""
+
+
 def tel_href(s):
-    """A tel: target only when the written number is one plain number. Otherwise no link."""
+    """A tel: target only when the written number can be dialled as it stands. Of a run of lines, like 01-4117192-199, the first."""
     t = (s or "").translate(DEV)
     if re.search(r"[A-Za-z/,;(]", t):
         return ""
-    digits = re.sub(r"[\s\-+.]", "", t)
-    if not digits.isdigit() or not (3 <= len(digits) <= 13):
-        return ""
-    if t.strip().startswith("+") or (digits.startswith("977") and len(digits) >= 10):
-        # many sites write +977-01-...; the dial link drops that extra 0, the text on the page stays as written
-        return "+" + re.sub(r"^9770", "977", digits)
-    # dialable as written: short codes, toll-free 1660/1810 numbers, mobiles (98.., 97..), and landlines written with their area code (0..)
-    if len(digits) <= 5 or digits.startswith("0") or (len(digits) == 10 and digits[0] == "9") or (len(digits) >= 10 and digits[0] == "1"):
-        return digits
-    return ""  # a landline written without its area code: show it, do not link it
+    run = re.fullmatch(r"(.*\d)\s*-\s*\d{1,3}\s*", t)
+    return whole(t) if not run else ((whole(run.group(1)) if len(re.sub(r"\D", "", run.group(1))) >= 9 else "") or whole(t))
 
 
 def clean(s):
@@ -931,27 +944,6 @@ def digits_of(s):
     return re.sub(r"\D", "", clean(s).translate(DEV))
 
 
-def apply_local_names(offices):
-    """Fill only generic labels, after all own-site reads and before building cards."""
-    with open(os.path.join(R, "local", "english-names.csv"), encoding="utf-8", newline="") as f:
-        names = {}
-        for row in csv.DictReader(f):
-            if row["id"] in names or row["source"] not in ("site", "post", "atlas"):
-                raise ValueError("Check English name evidence for " + row["id"])
-            names[row["id"]] = row
-    for o in offices:
-        if o["cat"] != "local" or o["name_en_source"] != "translation":
-            continue
-        if o["name_en"] != o["group"] + " in " + o["district"] + " district":
-            continue
-        row = names.get(o["id"])
-        if not row or any(row[k] != o[k] for k in ("district", "group", "name_ne")):
-            continue  # review a renamed or reclassified office before reusing an old label
-        o["name_en"] = row["name_en"] + ", " + o["district"]
-        if row["source"] == "site":
-            o["name_en_source"] = "site"
-
-
 def finalize(offices):
     """Apply the second read, add the committee and area office contacts, fix merged and moved offices,
     and give every office the same card. Returns (offices, changes, check)."""
@@ -1234,7 +1226,17 @@ def finalize(offices):
     by = {o["id"]: o for o in offices}
     # 4d. offices known from a list only, read on their own website since
     own_site.apply(by, changes, base, area_of, tel_href)
-    apply_local_names(offices)
+
+    # an office abroad: a number without its country code rings somewhere in Nepal, so it is shown without a link
+    for o in offices:
+        if re.search("nepalembassy|nepalconsulate|nepalmission", o["id"]):
+            for p in o["phones"] + o["toll_free"] + o["people"]:
+                p["tel"] = p["tel"] if p["tel"].startswith("+") else ""
+    # a two or three digit extra beside a whole number is the end of a second line, not a number to dial
+    for o in offices:
+        if o["id"] == "d-dcckavre":
+            for p in o["phones"]:
+                p["tel"] = "" if p["tel"] == "247" else p["tel"]
 
     # 5. one card for every office: the same keys in the same order, empty where nothing is confirmed
     def who(o, role):
@@ -1338,7 +1340,7 @@ def main():
         "card_format": ["name", "name_en", "kind", "location", "location_from", "district", "province", "phone", "toll_free", "fax", "whatsapp", "email", "website",
                         "office_head", "spokesperson", "information_officer", "grievance", "status", "source", "read_on", "share_text"],
         "numbers": sum(len(o["phones"]) + len(o["toll_free"]) + sum(1 for p in o["people"] if p["phone"]) for o in offices),
-        "method": "Every contact was copied from the office's own website, opened live on the read date. Offices whose site did not open carry no contact and are marked not confirmed. Local levels, and the offices each ministry links, are listed from official pages named with each entry.",
+        "method": "Contacts come from the office's own website where it opened on the read date, and otherwise from an official list named with the entry. An office is matched when its own site was read and nothing on its card comes from a list.",
     }
     # the card of every office lives in its own file, so directory.json keeps its size
     cards = [dict({"id": o["id"], "category": o["cat"]}, **o.pop("card")) for o in offices]

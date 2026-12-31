@@ -95,7 +95,7 @@ def main():
     <div class="f-head"><span class="ico big c-federal">{d.ICON["federal"]}</span>
       <div><p class="tagline">Live <span class="dot"></span> checked {read_on}</p>
       <h2>Nepal Government Directory</h2><p class="f-ne" lang="ne">नेपाल सरकारका कार्यालय, सम्पर्क व्यक्ति र टेलिफोन निर्देशिका</p></div></div>
-    <p class="f-lead">Websites, phone numbers, spokespersons, information officers, complaint channels and social media of government offices, each copied from the office's own site.</p>
+    <p class="f-lead">Websites, phone numbers, spokespersons, information officers, complaint channels and social media of government offices, copied from the offices' own sites and from official lists.</p>
     <ul class="f-stats"><li><b>{len(offices)}</b><span>offices listed</span></li><li><b>{n_live}</b><span>read live on their own site</span></li>
       <li><b>{meta["people"]}</b><span>named focal persons</span></li><li><b>{n_lines}</b><span>phone lines</span></li></ul>
     <div class="levels">{levels}</div>

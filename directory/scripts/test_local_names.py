@@ -1,52 +1,70 @@
-"""Offline checks for the local government English labels."""
+"""Offline tests for local level English names and their sources."""
 
 import csv
+import shutil
 import unittest
 from pathlib import Path
+from tempfile import TemporaryDirectory
+from unittest.mock import patch
 
-import merge
+import reads
 
 
 def placeholder(row):
-    return dict(id=row["id"], cat="local", group=row["group"], district=row["district"],
-                name_ne=row["name_ne"], name_en_source="translation",
-                name_en=row["group"] + " in " + row["district"] + " district")
+    return dict(id=row["id"], cat="local", group=row["kind"], district=row["district"],
+                name_ne=row["name_ne"], name_en_source="translation", status="listed",
+                name_en=row["kind"] + " in " + row["district"] + " district", phones=[])
 
 
 class LocalNames(unittest.TestCase):
-    @classmethod
-    def setUpClass(cls):
-        with (Path(merge.R) / "local" / "english-names.csv").open(encoding="utf-8", newline="") as f:
-            cls.rows = list(csv.DictReader(f))
+    def setUp(self):
+        # Isolate the list fallback from site reads and keep generated files out of the checkout.
+        tmp = TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        path = Path(reads.R) / "english-names.csv"
+        shutil.copy(path, tmp.name)
+        with path.open(encoding="utf-8", newline="") as f:
+            self.rows = list(csv.DictReader(f))
+        local = patch.object(reads, "R", tmp.name)
+        local.start()
+        self.addCleanup(local.stop)
 
-    def test_evidence_and_attribution(self):
-        offices = [placeholder(row) for row in self.rows]
-        merge.apply_local_names(offices)
-        for o, row in zip(offices, self.rows):
-            with self.subTest(office=o["id"]):
-                self.assertTrue(row["name_en"] and row["evidence"])
-                self.assertEqual(o["name_en"], row["name_en"] + ", " + row["district"])
-                if row["source"] == "site":
-                    self.assertEqual(o["name_en_source"], "site")
-                else:
-                    self.assertRegex(row["code"], r"^[0-9]{5}$")
-                    self.assertIn(".gov.np/", row["evidence"])
-                    self.assertEqual(o["name_en_source"], "translation")
+    def apply(self, offices):
+        by = {o["id"]: o for o in offices}
+        reads.apply(by, [], None, {}, None)
+        return by
 
-    def test_leave_other_names_and_changed_offices_alone(self):
-        original = placeholder(self.rows[0])
-        for changes in ({"id": "another"}, {"cat": "district"}, {"name_ne": "नयाँ नाम"},
-                        {"name_en": "Already named"}, {"name_en_source": "site"},
-                        {"district": "New", "name_en": original["group"] + " in New district"},
-                        {"group": "Town", "name_en": "Town in " + original["district"] + " district"}):
-            with self.subTest(changes=changes):
-                office = dict(original, **changes)
-                merge.apply_local_names([office])
-                self.assertEqual(office, dict(original, **changes))
+    def test_list_names_match_exported_cards(self):
+        offices = self.apply([placeholder(row) for row in self.rows])
+        self.assertTrue(offices)
+        self.assertEqual(len(offices), len(self.rows), "Duplicate ID in english-names.csv")
+        cards = Path(__file__).resolve().parents[1] / "data" / "cards.csv"
+        with cards.open(encoding="utf-8-sig", newline="") as f:
+            local = {c["id"]: c for c in csv.DictReader(f) if c["category"] == "local"}
+        for oid, office in offices.items():
+            with self.subTest(office=oid):
+                card = local[oid]
+                self.assertEqual(office["name_en_source"], "list")
+                self.assertEqual((office["name_ne"], office["district"], office["group"], office["name_en"]),
+                                 (card["name"], card["district"], card["kind"], card["name_en"]))
+
+    def test_site_name_wins(self):
+        office = placeholder(self.rows[0])
+        office.update(name_en_source="site", name_en="Office's own spelling")
+        self.apply([office])
+        self.assertEqual((office["name_en_source"], office["name_en"]), ("site", "Office's own spelling"))
+
+    def test_changed_identity_stops_the_merge(self):
+        for field in ("name_ne", "district", "group"):
+            with self.subTest(field=field):
+                office = placeholder(self.rows[0])
+                office[field] += " changed"
+                with self.assertRaisesRegex(SystemExit, "english-names.csv no longer fits"):
+                    self.apply([office])
 
     def test_same_name_in_two_districts(self):
         offices = [placeholder(r) for r in self.rows if r["name_en"] == "Bishnupur Rural Municipality"]
-        merge.apply_local_names(offices)
+        self.apply(offices)
         self.assertEqual({o["name_en"] for o in offices}, {
             "Bishnupur Rural Municipality, Saptari", "Bishnupur Rural Municipality, Siraha"})
 

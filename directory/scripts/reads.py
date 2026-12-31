@@ -1,10 +1,12 @@
 """Second reading of offices that were known from an official list only (29 Dec 2026 on).
 
 data/research/local/read-2026-12-29.jsonl        one line per office whose own website was read
+data/research/local/read-2026-12-30.jsonl        offices read again after a visitor sent a correction; this reading replaces the earlier one
+data/research/local/english-names.csv            English names of local levels whose site shows none, from official lists
 data/research/local/not-opened-2026-12-29.jsonl  the ones that did not open, with the reason
 The office's own site wins over the list. What the site does not show stays from the list, and the card says so.
 """
-import json, os, re
+import csv, json, os, re
 import units
 
 R = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "research", "local")
@@ -59,7 +61,8 @@ def apply(by, changes, base, area_of, tel_href):
                     p["label"], p["number"] = m.group(1).strip(" .:"), m.group(2)
                 p["number"] = tidy(p["number"], area_of.get(o["district"], ""))
                 p["tel"] = tel_href(p["number"])
-    for r in lines("read-2026-12-29.jsonl"):
+    again = {r["key"]: r for r in lines("read-2026-12-30.jsonl")}
+    for r in [x for x in lines("read-2026-12-29.jsonl") if x["key"] not in again] + list(again.values()):
         o = by.get(r["key"])
         if not o or o["status"] == "live" or r["key"] in OLD_COPY:
             continue
@@ -101,7 +104,7 @@ def apply(by, changes, base, area_of, tel_href):
         if not (phones or r["emails"] or any(x[2] or x[3] or x[0] for x in staff)):
             o["note"] = (o["note"] + " The office's site opened on 29 December 2026 but shows no phone, email or officer, so the contacts here are the official list's.").strip()
             continue  # nothing on the site to match with
-        lst = {"key": r["key"], "name_ne": o["name_ne"], "website": o["website"], "listed_phones": [[p["label"], p["number"]] for p in o["phones"]],
+        lst = {"key": r["key"], "name_ne": o["name_ne"], "website": r["url"] if r["key"] in again else o["website"], "listed_phones": [[p["label"], p["number"]] for p in o["phones"]],
                "listed_emails": [e["email"] for e in o["emails"]], "source": (o["sources"] or [""])[0]}
         rec, note = units.raw(lst, r, True, "", [])
         rec["fax"] = "" if broken(rec["fax"]) else rec["fax"]
@@ -109,6 +112,8 @@ def apply(by, changes, base, area_of, tel_href):
         old_p, old_e = [p["number"] for p in o["phones"]], [e["email"] for e in o["emails"]]
         for k in ("address", "phones", "fax", "toll_free", "emails", "people", "complaints", "whatsapp", "viber", "social", "latest_date_seen", "read_on"):
             o[k] = n[k]
+        if r["key"] in again:
+            o["read_on"] = "2026-12-30"
         new_p = {tail(p["number"]) for p in o["phones"]}
         gone = [x for x in old_p if tail(x) not in new_p]
         if gone and r["phones"]:
@@ -122,15 +127,33 @@ def apply(by, changes, base, area_of, tel_href):
         en = en.title() if en == en.lower() else en
         if "गाउँपालिका" in o["name_ne"] and "municipality" in en.lower() and "rural" not in en.lower():
             en = re.sub(r"Municipality", "Rural Municipality", en, flags=re.I)  # the site's English title drops the word
-        if o["name_en_source"] == "translation" and re.fullmatch(r"[A-Za-z .,'()-]{6,70}", en) and re.search(r"municipality|palika|office|trust", en, re.I):
-            o["name_en"], o["name_en_source"] = en.strip(" ,") + (", " + o["district"] if o["cat"] == "local" and o["district"] and o["district"].lower() not in en.lower() else ""), "site"
+        if o["name_en_source"] == "translation" and re.fullmatch(r"[A-Za-z .,'()-]{6,70}", en) and re.search(r"municipality|metropolitan|palika|office|trust", en, re.I):
+            o["name_en"], o["name_en_source"] = en.strip(" ,") + (", " + o["district"] if o["cat"] == "local" and o["district"] and "etropolitan" not in o["group"] and not re.search(r"\b" + o["district"] + r"\b", en, re.I) else ""), "site"
+        o["name_en"] = re.sub(r"\b(\w+) \1\b", r"\1", o["name_en"])  # "Gaunpalika Gaunpalika"
         note = note.replace("comes from the parent office's list", "comes from the official list").replace("come from the parent office's list", "come from the official list")
         o["note"] = (n["note"] + " " + note).strip()
         o["keywords"] = (o.get("keywords", "") + " " + units.re.sub(r"\s+", " ", r["name_ne"] + " " + r["title"])).strip()
     for f in lines("not-opened-2026-12-29.jsonl"):
         o = by.get(f["key"])
-        if o and o["status"] != "live" and "29 December" not in o["note"] and "certificate warning" not in o["note"]:
+        if o and f["key"] not in again and o["status"] != "live" and "29 December" not in o["note"] and "certificate warning" not in o["note"]:
             o["note"] = (o["note"] + " " + WHY[f["why"]]).strip()
+    # a local level without an English name of its own: the federal affairs ministry's list, matched by Nepali name, kind and district
+    with open(os.path.join(R, "english-names.csv"), encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            o = by.get(r["id"])
+            if o and o["name_en_source"] == "translation":
+                if (o["name_ne"], o["district"], o["group"]) != (r["name_ne"], r["district"], r["kind"]):
+                    raise SystemExit(f"english-names.csv no longer fits {o['id']}: {o['name_ne']}, {o['district']}, {o['group']}")
+                o["name_en"], o["name_en_source"] = r["name_en"] + ("" if "etropolitan" in o["group"] or re.search(r"\b" + o["district"] + r"\b", r["name_en"]) else ", " + o["district"]), "list"
+    for oid, en in (("o-dofe", "Department of Foreign Employment"), ("o-fmtc", "Food Management and Trading Company Limited")):
+        if oid in by:
+            by[oid]["name_en"] = en  # the site's own title has a slip, or is all in capitals
+    for oid in ("lg-aathbiskotmun", "iro-large-taxpayers", "iro-medium-taxpayers"):
+        for q in (by[oid]["people"] if oid in by else []):  # a chief tax or education officer under the office's own head
+            if "office_head" in q["roles"] and not re.search("प्रशास|प्रसाश", q["role_as_written"]):
+                q["roles"] = [x for x in q["roles"] if x != "office_head"] or ["grievance_officer"]
+    if "hos-tanahun" in by:
+        by["hos-tanahun"]["read_on"] = "2026-12-29"  # opened again that day: phone, email and both officers are the same
     for o in by.values():
         # matched: read on the office's own site, and nothing on the card comes from a list
         o["matched"] = bool(o["status"] == "live" and o["id"] not in NOT_OWN and "official list" not in o["note"] and "parent office's list" not in o["note"]

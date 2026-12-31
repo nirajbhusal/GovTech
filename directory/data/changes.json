@@ -1,5 +1,5 @@
 {
- "read_on": "2026-12-29",
+ "read_on": "2026-12-30",
  "changes": [
   {
    "id": "daoramechhap",
@@ -1816,7 +1816,7 @@
   {
    "id": "lg-namobuddhamun",
    "kind": "phone changed",
-   "detail": "The official list has 011-404031; the office's own site shows 011-408031, 404068, which is on the card.",
+   "detail": "The official list has 011-404031; the office's own site shows 011-408031, 011-404068, which is on the card.",
    "seen_on": "https://namobuddhamun.gov.np/"
   },
   {
@@ -2592,6 +2592,18 @@
    "kind": "phone changed",
    "detail": "The official list has an older mobile number; the office's own site shows 010-592777, which is on the card.",
    "seen_on": "https://www.uttargayamun.gov.np/"
+  },
+  {
+   "id": "bharatpur",
+   "kind": "phone changed",
+   "detail": "The official list has 056-525879; the office's own site shows ०५६-५१०१६७, which is on the card.",
+   "seen_on": "https://bharatpur.gov.np/"
+  },
+  {
+   "id": "bharatpur",
+   "kind": "email changed",
+   "detail": "The official list has bmc@ntc.net.np; the office's own site shows info@bharatpurmun.gov.np, which is on the card.",
+   "seen_on": "https://bharatpur.gov.np/"
   }
  ]
 }
