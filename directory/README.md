@@ -48,6 +48,26 @@ python3 scripts/build.py
 python3 -m http.server 8000   # then open http://localhost:8000
 ```
 
+## Recheck office contacts
+
+From the repository root, give the script one or more office IDs from `directory/data/directory.json`. The first command makes live requests. The tests run offline.
+
+```
+python3 directory/scripts/verify_contacts.py daolamjung ird
+python3 -m unittest discover -s directory/scripts -p test_verify_contacts.py
+```
+
+The script reads only the selected offices' recorded HTTPS sources on their own `.gov.np` host. It checks office phones, toll-free lines and emails on entries marked `live`. It skips individual staff details. Requests are sequential, at least two seconds apart per host, with certificate checks, a 10-second socket timeout, a 2 MiB page limit and no redirects or retries.
+
+Each output line is a JSON object. The `fields` keys use zero-based positions in the office record. A matching field points to the page where the value appeared.
+
+- `matched` means all office contacts checked appeared in the HTML text. A match alone cannot establish who answers the number or whether the information is current.
+- `review` means a value was absent, needs manual review (such as a short code), or the card is partly based on a list. If the note does not identify which fields came from a list, the script skips the partial card.
+- `inconclusive` means a source was unavailable or unsuitable and at least one comparable value is still unconfirmed.
+- `skipped` means the office has no eligible source or comparable contact, or has yet to be read directly.
+
+Open the source before suggesting a correction. A site may split a number across elements or load contacts with JavaScript. The script leaves the directory and its verification dates unchanged.
+
 ## One card for every office
 
 `data/cards.json` gives each of the offices the same card. A field with nothing confirmed is an empty string, never a guess.
