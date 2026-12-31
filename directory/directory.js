@@ -8,6 +8,52 @@
   function norm(s) {
     return (s || '').toLowerCase().replace(/[०-९]/g, function (c) { return DEV[c]; }).replace(/\s+/g, ' ').trim();
   }
+
+  // Compare whole words in office names when literal search misses. These keys
+  // are for matching only, never for displaying or translating a name.
+  var roman = {
+    अ:'a', आ:'a', इ:'i', ई:'i', उ:'u', ऊ:'u', ऋ:'ri', ए:'e', ऐ:'ai', ओ:'o', औ:'au',
+    क:'k', ख:'kh', ग:'g', घ:'gh', ङ:'ng', च:'ch', छ:'chh', ज:'j', झ:'jh', ञ:'n',
+    ट:'t', ठ:'th', ड:'d', ढ:'dh', ण:'n', त:'t', थ:'th', द:'d', ध:'dh', न:'n',
+    प:'p', फ:'ph', ब:'b', भ:'bh', म:'m', य:'y', र:'r', ल:'l', व:'v',
+    श:'sh', ष:'sh', स:'s', ह:'h',
+    'ा':'a', 'ि':'i', 'ी':'i', 'ु':'u', 'ू':'u', 'ृ':'ri', 'े':'e', 'ै':'ai',
+    'ो':'o', 'ौ':'au', 'ं':'n', 'ँ':'n'
+  };
+  function romanKey(s) {
+    // Speakers vary in how they write vowels (karyalaya/karyalay), v/b/w and sh/s.
+    return s.replace(/aa+/g, 'a').replace(/ee+/g, 'i').replace(/oo+/g, 'u')
+      .replace(/sh/g, 's').replace(/chh/g, 'ch').replace(/swor/g, 'swar')
+      .replace(/[vw]/g, 'b').replace(/^bidhyut$/, 'bidyut').replace(/^gaun/, 'gau')
+      .replace(/ll/g, 'l').replace(/(.)a/g, '$1');
+  }
+  function nameKeys(el) {
+    var heading = el.querySelector('h4, th a');
+    var name = heading ? heading.textContent.replace(/[\u200c\u200d]/g, '').replace(/ाे/g, 'ो') : '';
+    // Some compounds are also typed as separate words, or vice versa.
+    name = name.replace(/(गाउँ|नगर|महानगर|उपमहानगर)पालिका/g, '$& $1 पालिका')
+      .replace(/लोक\s+सेवा/g, '$& लोकसेवा').replace(/परिचयपत्र/g, '$& परिचय पत्र');
+    var words = name.match(/[\u0900-\u094f]+/g) || [];
+    return words.map(function (word) {
+      return romanKey(word.replace(/./g, function (c) { return roman[c] || ''; }));
+    });
+  }
+  // Only words not matched by the Nepali heading still need a literal match.
+  function literalTerms(value) {
+    var words = norm(value).split(' ').filter(Boolean);
+    var keys = words.map(function (word) {
+      var key = /^[a-z]{3,}$/.test(word) ? romanKey(word) : '';
+      return key.length >= 2 ? key : '';
+    });
+    if (!keys.some(Boolean)) return function () { return words; };
+    return function (el) {
+      if (!el._nameKeys) el._nameKeys = nameKeys(el);
+      return words.filter(function (word, i) {
+        return !keys[i] || el._nameKeys.indexOf(keys[i]) === -1;
+      });
+    };
+  }
+
   var q = doc.getElementById('q'), prov = doc.getElementById('prov'), live = doc.getElementById('live'),
       count = doc.getElementById('count'), empty = doc.getElementById('empty');
   var chips = [].slice.call(doc.querySelectorAll('.chip'));
@@ -28,10 +74,10 @@
   }
 
   function apply() {
-    var terms = norm(q.value).split(' ').filter(Boolean), p = prov.value, onlyLive = live.checked;
+    var termsFor = literalTerms(q.value), p = prov.value, onlyLive = live.checked;
     var shown = 0, shownRows = 0, i;
-    for (i = 0; i < cards.length; i++) { var ok = matches(cards[i], terms, p, onlyLive); cards[i].hidden = !ok; if (ok) shown++; }
-    for (i = 0; i < rows.length; i++) { var ok2 = matches(rows[i], terms, p, onlyLive); rows[i].hidden = !ok2; if (ok2) shownRows++; }
+    for (i = 0; i < cards.length; i++) { var ok = matches(cards[i], termsFor(cards[i]), p, onlyLive); cards[i].hidden = !ok; if (ok) shown++; }
+    for (i = 0; i < rows.length; i++) { var ok2 = matches(rows[i], termsFor(rows[i]), p, onlyLive); rows[i].hidden = !ok2; if (ok2) shownRows++; }
     for (i = 0; i < groups.length; i++) groups[i].hidden = !groups[i].querySelector('.card:not([hidden])');
     for (i = 0; i < cats.length; i++) cats[i].hidden = !cats[i].querySelector('.card:not([hidden])');
     empty.hidden = shown !== 0;
