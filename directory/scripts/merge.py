@@ -865,6 +865,27 @@ def build():
         if final:
             rec["website"] = final
 
+    # ----- local levels read later on their own site: that read replaces the bare listing. A phone that only the official list
+    #       gives is kept, and the list stays among the sources
+    local_by_id = {o["id"]: o for o in offices if o["cat"] == "local"}
+    for r in load_lines("local/live/*.jsonl"):
+        rec = local_by_id.get(r["id"])
+        if rec is None or not r.get("opened"):
+            continue
+        listed_phones, listed_sources = rec["phones"], rec["sources"]
+        rec["website"] = norm_url(r["website"])  # the address that opened; the listed one can be older
+        enrich(rec, r)
+        rec["note"] = (rec["note"] + " " + clean(r.get("note"))).strip()
+        def digits(p):  # the lists sometimes drop the first 0 of the area code
+            return re.sub(r"\D", "", p["number"].translate(DEV)).lstrip("0")
+
+        have = {digits(p) for p in rec["phones"]}
+        kept = [p for p in listed_phones if digits(p) not in have]
+        if kept:
+            rec["phones"] = rec["phones"] + kept
+            rec["sources"] = rec["sources"] + [u for u in listed_sources if u not in rec["sources"]]
+            rec["note"] = (rec["note"] + " " + ", ".join(p["number"] for p in kept) + " comes from the official list, not the office's own site.").strip()
+
     def add_office(group, name, url, src):
         name, url = clean(name), norm_url(clean(url))
         h = host_of(url)
