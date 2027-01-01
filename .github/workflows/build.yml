@@ -1,0 +1,26 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Merge research into data
+        run: python3 directory/scripts/merge.py
+      - name: Build directory pages
+        run: python3 directory/scripts/build.py
+      - name: Build landing page
+        run: python3 scripts/build_landing.py
+      - name: Check generated pages exist
+        run: test -s index.html && test -s directory/index.html && test -s directory/district-offices.html
+" instructions">
+CI workflow that verifies the build pipeline.

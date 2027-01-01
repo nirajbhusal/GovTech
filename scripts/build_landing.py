@@ -61,7 +61,8 @@ def main():
 <a class="skip" href="#work">Skip to the projects</a>
 <header class="top"><div class="wrap bar">
   <a class="brand" href="./" aria-label="GovTech Nepal, home">{d.LOGO}</a>
-  <div class="tools"><a class="lnk" href="{LIST}{EN}">Directory</a><a class="lnk" href="{SITE}">GovTech Nepal home</a><a class="lnk" href="{GITHUB}" rel="noopener" target="_blank">GitHub</a>
+  <div class="tools"><nav class="nav-links"><a class="lnk" href="{LIST}{EN}">Directory</a><a class="lnk" href="{SITE}">GovTech Nepal home</a><a class="lnk" href="{GITHUB}" rel="noopener" target="_blank">GitHub</a></nav>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">&#9776;</button>
   <button class="theme-btn" type="button" aria-pressed="false" aria-label="Dark mode" title="Toggle dark mode">{d.ICON["moon"]}</button></div>
 </div></header>
 

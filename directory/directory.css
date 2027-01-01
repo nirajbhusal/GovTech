@@ -44,11 +44,13 @@ ul{padding:0;list-style:none}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
 .brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;color:var(--text)}
 .brand .logo{height:40px;width:auto;flex:none}
-.tools{display:flex;align-items:center;gap:.4rem 1.1rem}
+.tools{display:flex;align-items:center;gap:.4rem 1.1rem;position:relative}
+.nav-links{display:flex;align-items:center;gap:.4rem 1.1rem}
+.menu-btn{display:none;width:2.3rem;height:2.3rem;align-items:center;justify-content:center;background:none;border:1px solid var(--line);border-radius:999px;color:var(--text);cursor:pointer;font-size:1.1rem;line-height:1}
 .lnk{color:var(--text);text-decoration:none;font-weight:500;font-size:.98rem;white-space:nowrap}
 .lnk:hover{text-decoration:underline}
 .theme-btn{width:2.3rem;height:2.3rem;display:inline-flex;align-items:center;justify-content:center;background:none;border:1px solid var(--line);border-radius:999px;color:var(--text);cursor:pointer}
-@media (max-width:620px){.lnk{display:none}}
+@media (max-width:620px){.nav-links{display:none}.menu-btn{display:inline-flex}.tools.open .nav-links{display:flex;flex-direction:column;position:absolute;top:100%;right:0;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:.5rem;gap:.15rem;min-width:12rem;box-shadow:var(--shadow);z-index:50}.tools.open .nav-links .lnk{display:block;padding:.45rem .7rem;border-radius:8px;white-space:normal}.tools.open .nav-links .lnk:hover{background:var(--bg-alt)}}
 
 /* hero */
 .hero{background:#0B1530;color:#F7F5F0;padding:2.4rem 0 0;position:relative;overflow:hidden;
@@ -207,6 +209,17 @@ html:not(.js) .view,html:not(.js) .count{display:none}
 .js .phones-view{display:none}
 .js.v-phones .phones-view{display:block}
 .js.v-phones #cards,.js.v-phones .legend{display:none}
+.js .services-view{display:none}
+.js.v-services .services-view{display:block}
+.js.v-services #cards,.js.v-services .legend,.js.v-services .phones-view{display:none}
+.services-view{padding-top:2rem;padding-bottom:3rem}
+.services-view h2{font-size:1.55rem;font-weight:600;margin-bottom:.5rem}
+.services-view .grid{margin-top:1rem}
+.card.service{border-top:3px solid var(--primary)}
+.card.service ol.steps,.card.service ul.docs{margin:.4rem 0 .6rem 1.2rem;padding:0}
+.card.service ol.steps li,.card.service ul.docs li{margin:.25rem 0;font-size:.9rem}
+.card.service .line{margin:.5rem 0}
+.card.service .line a{margin-right:.6rem}
 .phones-view h2{font-size:1.55rem;font-weight:600}
 .phones-view h2 [lang=ne]{font-weight:500;color:var(--muted);font-size:1.2rem;margin-left:.3rem}
 .tblwrap{overflow-x:auto;margin-top:1rem;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
@@ -270,4 +283,13 @@ tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
 @media print{.find,.top .tools,.quick,.legend,.hero-art{display:none}.card{break-inside:avoid;box-shadow:none}.js .phones-view{display:block}}
 
 .jump{margin:14px 0 0}.jump a{display:inline-flex;align-items:center;gap:8px;color:#fff;font-weight:600;text-decoration:underline;text-underline-offset:4px}.jump svg{width:20px;height:20px;flex:none}
+.back-to-top{position:fixed;bottom:1.2rem;right:1.2rem;width:2.6rem;height:2.6rem;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--text);font-size:1.2rem;line-height:1;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .2s ease;z-index:40}
+.back-to-top.show{opacity:1;pointer-events:auto}
+.back-to-top:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 #cards .card{content-visibility:auto;contain-intrinsic-size:auto 320px}
+
+/* language toggle */
+.ui-ne { display: none; }
+html[data-lang="ne"] .ui-en { display: none; }
+html[data-lang="ne"] .ui-ne { display: inline; }
+.lang-btn { font: inherit; font-size: .9rem; font-weight: 600; padding: .3rem .7rem; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--text); cursor: pointer; margin-left: .4rem; }
