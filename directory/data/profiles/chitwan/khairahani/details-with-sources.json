@@ -1,0 +1,380 @@
+{
+ "id": "lg-khairahanimun",
+ "name_ne": "खैरहनी नगरपालिका, चितवन",
+ "read_on": "2026-12-28",
+ "wards": 13,
+ "population": {
+  "total": 67385,
+  "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/",
+  "year": "census 2078 BS",
+  "male": 32331,
+  "female": 35053,
+  "households": 16395,
+  "note": "Male and female add up to 67,384, one less than the total the municipality gives."
+ },
+ "area_sq_km": 85.57,
+ "office": {
+  "address": "खैरहनी, चितवन, बागमती प्रदेश, नेपाल",
+  "phone": "056-582006",
+  "email": "info@khairahanimun.gov.np",
+  "source": [
+   "https://khairahanimun.gov.np/contact-us/",
+   "https://khairahanikrishi.gov.np/contact-us"
+  ],
+  "staff_listed_on_site": 52,
+  "staff_source": "https://khairahanimun.gov.np/our-team/",
+  "staff_note": "Counted from the staff page, 3 pages of 20, 20 and 12 names. Ward, school and health staff may not be on it, so this is not the full number of employees."
+ },
+ "ward_offices": [
+  {
+   "ward": 1,
+   "address": "तरकारी चोक, खैरहनी",
+   "email": "Khairahaniward1@gmail.com"
+  },
+  {
+   "ward": 2,
+   "address": "चैनपुर",
+   "email": "Khairahaniward2@gmail.com"
+  },
+  {
+   "ward": 3,
+   "address": "गोठश्वर",
+   "email": "khairahani3@gmail.com"
+  },
+  {
+   "ward": 4,
+   "address": "गणेश चोक, चैनपुर",
+   "email": "Khairahaniward4@gmail.com"
+  },
+  {
+   "ward": 5,
+   "address": "खैरहनी चोक",
+   "email": "Khairahaniward05@gmail.com"
+  },
+  {
+   "ward": 6,
+   "address": "खैरहनी",
+   "email": "Khairahaniward6@gmail.com"
+  },
+  {
+   "ward": 7,
+   "address": "खैरहनी, चितवन",
+   "email": "Khairahaniward7@gmail.com"
+  },
+  {
+   "ward": 8,
+   "address": "खैरहनी, रेडक्रस भवन पछाडी",
+   "email": "Khairahaniward08@gmail.com"
+  },
+  {
+   "ward": 9,
+   "address": "सिमलटाडी, खैरहनी",
+   "email": "Khairahaniward9@gmail.com"
+  },
+  {
+   "ward": 10,
+   "address": "कठार, खैरहनी",
+   "email": "Khairahaniward10@gmail.com"
+  },
+  {
+   "ward": 11,
+   "address": "सुन्डी, खैरहनी",
+   "email": "Khairahaniward11@gmail.com"
+  },
+  {
+   "ward": 12,
+   "address": "सिसहानी, खैरहनी",
+   "email": "Khairahaniward12@gmail.com"
+  },
+  {
+   "ward": 13,
+   "address": "गवै, खैरहनी",
+   "email": "Khairahaniward13@gmail.com"
+  }
+ ],
+ "ward_offices_source": "https://khairahanimun.gov.np/list-all-ward/",
+ "leadership": {
+  "elected": [
+   {
+    "post": "नगर प्रमुख",
+    "name": "शशि कुमार खनिया",
+    "party": "नेपाली कांग्रेस"
+   },
+   {
+    "post": "नगर उप-प्रमुख",
+    "name": "कविता उप्रेती",
+    "party": "नेकपा (एमाले)"
+   },
+   {
+    "post": "वडा अध्यक्ष",
+    "ward": 1,
+    "name": "नवराज भुसाल"
+   },
+   {
+    "post": "वडा अध्यक्ष",
+    "ward": 2,
+    "name": "रोहिणी प्रसाद उप्रेती"
+   },
+   {
+    "post": "वडा अध्यक्ष",
+    "ward": 3,
+    "name": "पूर्ण बहादुर गुरुङ"
+   },
+   {
+    "post": "वडा अध्यक्ष",
+    "ward": 4,
+    "name": "वेद बहादुर अधिकारी"
+   },
+   {
+    "post": "वडा अध्यक्ष",
+    "ward": 5,
+    "name": "छत्रनाथ सुवेदी"
+   },
+   {
+    "post": "वडा अध्यक्ष",
+    "ward": 6,
+    "name": "कमल प्रसाद न्यौपाने"
+   },
+   {
+    "post": "वडा अध्यक्ष",
+    "ward": 7,
+    "name": "मनेजर महतो"
+   },
+   {
+    "post": "वडा अध्यक्ष",
+    "ward": 8,
+    "name": "शंकर कंडेल"
+   },
+   {
+    "post": "वडा अध्यक्ष",
+    "ward": 9,
+    "name": "बन्धु राम महतो"
+   },
+   {
+    "post": "वडा अध्यक्ष",
+    "ward": 10,
+    "name": "चन्द्र बिक्रम चौधरी"
+   },
+   {
+    "post": "वडा अध्यक्ष",
+    "ward": 11,
+    "name": "दिपेन्द्र कुमार दराई"
+   },
+   {
+    "post": "वडा अध्यक्ष",
+    "ward": 12,
+    "name": "केदारनाथ पन्त"
+   },
+   {
+    "post": "वडा अध्यक्ष",
+    "ward": 13,
+    "name": "कुल प्रसाद भुसाल"
+   }
+  ],
+  "elected_source": [
+   "https://khairahanimun.gov.np/elected-representatives-list/",
+   "https://khairahanimun.gov.np/list-all-ward/"
+  ],
+  "party_source": [
+   "https://election.ekantipur.com/pradesh-3/district-chitwan/khairahani?lng=nep",
+   "https://www.dcnepal.com/2022/05/362044/"
+  ],
+  "party_note": "The party each was elected with in 2079 BS.",
+  "in_office_since_bs": "2079-02-07",
+  "term_years": 5,
+  "term_ends_bs": "2084 Baisakh or Jestha (reports give days from 2084-01-30 to 2084-02-06)",
+  "term_source": [
+   "https://www.gorkhapatraonline.com/news/232365",
+   "https://www.onlinekhabar.com/2026/11/2061167/election-commission-understands-parties-mood-regarding-local-and-provincial-elections"
+  ],
+  "appointed": [
+   {
+    "post": "प्रमुख प्रशासकीय अधिकृत",
+    "name": "सुशीला अधिकारी"
+   },
+   {
+    "post": "सूचना/गुनासो सुन्ने अधिकारी",
+    "name": "दामोदर अधिकारी"
+   }
+  ],
+  "appointed_source": "https://khairahanimun.gov.np/our-team/",
+  "appointed_note": "Civil servants can be moved at any time; there is no fixed term."
+ },
+ "education": {
+  "community_schools": 27,
+  "private_schools": 21,
+  "schools_total": 48,
+  "montessori_centres": 5,
+  "colleges_and_campuses": 4,
+  "year": "2081 BS",
+  "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (tables 3.10 and 3.11, printed pages 79-80)",
+  "second_source": "https://khairahanimun.gov.np/content/26/city-education-plan-khairhani-municipality-2083-2092/ (27 community, 21 private, 4 campuses; 2082 BS data)",
+  "list": "khairahani-schools.csv",
+  "note": "The education plan also counts one religious or special school. It says ward 2 has no private school; the profile lists Little Heaven there."
+ },
+ "health": {
+  "government_hospital": 1,
+  "private_hospital_or_nursing_home": 1,
+  "health_posts": 3,
+  "basic_health_service_centres": 9,
+  "birthing_centre": 1,
+  "ambulance": 1,
+  "year": "2081/82 BS",
+  "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (table 4.8, printed page 97)",
+  "institutions": [
+   {
+    "name_ne": "आधारभूत स्वास्थ्य सेवा केन्द्र वडा नं १",
+    "ward": 1
+   },
+   {
+    "name_ne": "चैनपुर स्वास्थ्य चौकी",
+    "ward": null
+   },
+   {
+    "name_ne": "आधारभूत स्वास्थ्य सेवा केन्द्र वडा नं ३",
+    "ward": 3
+   },
+   {
+    "name_ne": "आधारभूत स्वास्थ्य सेवा केन्द्र वडा नं ४",
+    "ward": 4
+   },
+   {
+    "name_ne": "आधारभूत स्वास्थ्य सेवा केन्द्र वडा नं ५",
+    "ward": 5
+   },
+   {
+    "name_ne": "खैरहनी नगर अस्पताल",
+    "ward": null
+   },
+   {
+    "name_ne": "आधारभूत स्वास्थ्य सेवा केन्द्र वडा नं ७",
+    "ward": 7
+   },
+   {
+    "name_ne": "आधारभूत स्वास्थ्य सेवा केन्द्र वडा नं ८",
+    "ward": 8
+   },
+   {
+    "name_ne": "आधारभूत स्वास्थ्य सेवा केन्द्र वडा नं ९",
+    "ward": 9
+   },
+   {
+    "name_ne": "कठार स्वास्थय चौकी",
+    "ward": null
+   },
+   {
+    "name_ne": "आधारभूत स्वास्थ्य सेवा केन्द्र वडा नं ११",
+    "ward": 11
+   },
+   {
+    "name_ne": "कुमरोज स्वास्थय चौकी",
+    "ward": null
+   },
+   {
+    "name_ne": "आधारभूत स्वास्थ्य सेवा केन्द्र वडा नं १३",
+    "ward": 13
+   }
+  ],
+  "institutions_source": "https://khairahanimun.gov.np/pages/description-of-health-institutions/",
+  "institutions_note": "The page gives the same email for all 13, so no email is recorded."
+ },
+ "police": {
+  "wards_with_a_police_office_or_post": 4,
+  "year": "census 2078 BS community data",
+  "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (table 7.5, printed page 129)",
+  "offices": [
+   {
+    "name_ne": "ईलाका प्रहरी कार्यालय, खैरहनी",
+    "phones": [
+     "056-582099",
+     "9855066665"
+    ],
+    "source": "https://bagmati.nepalpolice.gov.np/contact/subordinates-office-contact-number/"
+   },
+   {
+    "name_ne": "प्रहरी चौकी, चैनपुर",
+    "phones": [
+     "9855015099"
+    ],
+    "source": "https://bagmati.nepalpolice.gov.np/contact/subordinates-office-contact-number/"
+   }
+  ],
+  "note": "The number counts wards, not offices."
+ },
+ "fire": {
+  "fire_engine_phone": "9855082650",
+  "source": "https://khairahanimun.gov.np/contact-us/",
+  "note": "The municipality lists one fire engine. No page read gives a number of fire stations."
+ },
+ "land_use": {
+  "parts": [
+   {
+    "key": "agriculture",
+    "name_ne": "कृषि क्षेत्र",
+    "percent": 68.8,
+    "sq_km_calculated": 58.87
+   },
+   {
+    "key": "forest",
+    "name_ne": "वन जंगल",
+    "percent": 9.8,
+    "sq_km_calculated": 8.39
+   },
+   {
+    "key": "shrub",
+    "name_ne": "झाडी क्षेत्र",
+    "percent": 7.4,
+    "sq_km_calculated": 6.33
+   },
+   {
+    "key": "grassland",
+    "name_ne": "घाँसे मैदान",
+    "percent": 1.0,
+    "sq_km_calculated": 0.86
+   },
+   {
+    "key": "water",
+    "name_ne": "पानीखोलाले ढाकेको क्षेत्र",
+    "percent": 2.4,
+    "sq_km_calculated": 2.05
+   },
+   {
+    "key": "rock_and_sand",
+    "name_ne": "ढुङ्गा तथा बालुवाले ढाकेको क्षेत्र",
+    "percent": 10.5,
+    "sq_km_calculated": 8.98
+   }
+  ],
+  "percent_sum": 99.9,
+  "farming_households": 10022,
+  "farmed_land_hectares": 4163.8,
+  "source": "https://khairahanimun.gov.np/content/10/objective-description-of-khairhani-municipality/ (printed page 1)",
+  "note": "The source gives percentages and no year; sq km is calculated here from 85.57."
+ },
+ "other_government_offices_to_read": [
+  {
+   "name_ne": "मालपोत कार्यालय, खैरहनी",
+   "website": "https://khairahani.dolma.gov.np/office/khairahani",
+   "email": "khairahani@dolma.gov.np",
+   "listed_on": "https://molcfaga.gov.np/pages/details-of-information-officers-and-grievance-hearing-department-of-land-management-and-archive-1192610533/"
+  },
+  {
+   "name_ne": "नापी कार्यालय, खैरहनी",
+   "listed_on": "https://molcfaga.gov.np/pages/details-of-information-officers-and-grievance-hearing-survey-department-1192610532/",
+   "email": "khairahani@dos.gov.np"
+  },
+  {
+   "name_ne": "हुलाक कार्यालय, खैरहनी नगरपालिका, पर्सा",
+   "listed_on": "https://chitwan.nepalpost.gov.np/pages/our-offices/",
+   "address": "खैरहनी न.पा.-८",
+   "phone": "056-494263",
+   "email": "postofficekhairahani.chitwan@gmail.com"
+  },
+  {
+   "name_ne": "खैरहनी सव-डिभिजन वन कार्यालय, पर्सा",
+   "listed_on": "https://dfochitwan.gov.np/about-us/%E0%A4%B8%E0%A4%B5-%E0%A4%A1%E0%A4%BF%E0%A4%AD%E0%A4%BF%E0%A4%9C%E0%A4%A8-%E0%A4%B5%E0%A4%A8-%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A4%AF/"
+  }
+ ],
+ "other_offices_note": "These pages did not open on the read date. The office contacts come from a search engine's copy of the official pages and need confirming. Officers' names and mobiles are left out.",
+ "people_list": "khairahani-people.csv"
+}
